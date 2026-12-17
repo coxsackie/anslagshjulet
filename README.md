@@ -67,7 +67,7 @@ Stäng av med Ctrl + C.
 | `src/lib/schedule.ts` | Texterna om när program öppnar och stänger |
 | `src/lib/filter.ts` | Filtrering, sökning och sortering i webbläsaren |
 
-Dagar kvar, kalendrar och RSS räknas fram när sajten byggs. Därför ska den byggas om varje dag när den är publicerad. Den färdiga sajten är ungefär 190 MB, mest kalendrar.
+Dagar kvar, kalendrar och RSS räknas fram när sajten byggs. Därför byggs den om varje natt av GitHub Actions (`.github/workflows/publicera.yml`), som också bygger och publicerar vid varje ändring på main. Den färdiga sajten är ungefär 190 MB, mest kalendrar.
 
 ## Ändra en uppgift för hand
 

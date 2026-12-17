@@ -1,0 +1,64 @@
+# Bygger sajten och lägger ut den på GitHub Pages (anslagshjulet.se).
+# Körs vid varje ändring på main, varje natt (så att "stänger inom 60 dagar" och liknande stämmer)
+# och när man trycker på "Run workflow" under fliken Actions.
+name: Publicera
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '15 2 * * *' # 03.15 svensk vintertid
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  bygg:
+    runs-on: ubuntu-latest
+    env:
+      TZ: Europe/Stockholm
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npm run build # validerar datan först och stoppar vid fel
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+
+  publicera:
+    needs: bygg
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
+
+  # Larm: misslyckas om agenten har varit tyst i mer än nio dagar. GitHub mejlar då ägaren.
+  # Sajten publiceras ändå.
+  agentlarm:
+    runs-on: ubuntu-latest
+    env:
+      TZ: Europe/Stockholm
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run check-agent

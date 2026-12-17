@@ -1,6 +1,5 @@
-# Sajtens adress. Vid domänbyte ändras bara de här två raderna (och filen public/CNAME läggs till).
-# Vid publicering på GitHub Pages: url = https://<användare>.github.io och base = /anslagshjulet
-url: http://localhost:4321
+# Sajtens adress. Domänen anges också under Settings → Pages i GitHub.
+url: https://anslagshjulet.se
 base: /
 # true = en rad högst upp på varje sida säger att sajten är en betaversion. Sätt till false när sajten är färdigtestad.
 beta: true

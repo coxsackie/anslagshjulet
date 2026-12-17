@@ -1,0 +1,48 @@
+id: F174
+slug: nyckelfonden-region-orebro-lan-lokala-forskningsanslag
+fields:
+  - medicin-halsa
+funder: nyckelfonden-region-orebro-lan
+name: Lokala forskningsanslag
+subject: Klinisk forskning; vård; hälsa
+eligibility: Lokal anknytning och projektkrav enligt fonden.
+career_level: Doktorand; disputerad enligt stödform
+geography: Örebro; USÖ
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Varierar mellan utlysningar
+notes: Även särskilda donationsfonder finns; detaljer kan kräva intern information.
+dates:
+  opens_text: Se årets utlysning
+  closes_text: Se årets utlysning
+  basis: Finansieringskälla identifierad i regionens lista
+  status: Okänd / per utlysning
+  opens_months: []
+  opens_precision: null
+  closes_months: []
+  closes_precision: null
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Doktorand
+    - Alla disputerade
+  topics:
+    - Öppet ämne inom medicin och hälsa
+    - Klinisk forskning och behandlingsstudier
+  support_type: Projekt / drift
+  funder_type: Region / ALF
+  geo_level: Regional
+  profession_requirement: null
+  institutions: []
+  regions:
+    - orebro-lan
+status: Aktiv
+sources:
+  - K172
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-04-23
+evidence: []
+status_history: []

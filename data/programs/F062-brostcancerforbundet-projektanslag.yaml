@@ -1,0 +1,58 @@
+id: F062
+slug: brostcancerforbundet-projektanslag
+fields:
+  - medicin-halsa
+funder: brostcancerforbundet
+name: Projektanslag
+subject: Patientnära bröstcancerforskning
+eligibility: Sökandekrav enligt aktuell projektutlysning.
+career_level: Disputerad; etablerad
+geography: Sverige
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Varierar mellan utlysningar
+notes: Skilj projekt från forskarmånader.
+dates:
+  opens_text: "Nästa: slutet av februari 2027"
+  closes_text: 7 juni 2026; nästa deadline ej verifierad
+  basis: 2026 deadline; 2027 öppningsmånad
+  status: Senaste omgång passerad – nästa ej bekräftad
+  opens_months:
+    - 2
+  opens_precision: month
+  closes_months:
+    - 6
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Etablerad
+    - Alla disputerade
+  topics:
+    - Cancer
+    - Kvinnohälsa och reproduktion
+    - Klinisk forskning och behandlingsstudier
+  support_type: Projekt / drift
+  funder_type: Insamlings- / patientorganisation
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K063
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-01-04
+evidence:
+  - field: tags.support_type
+    old: Lön / karriär / stipendium
+    new: Projekt / drift
+    date: 2026-12-15
+    by: human
+    quote: Bröstcancerförbundet utlyser 2026 års ansökningsomgång för forskningsprojekt om patientnära bröstcancerforskning.
+    url: https://brostcancerforbundet.se/om-oss/ansokan-for-forskare/forskningsprojekt/
+    note: Godkänt av Fotis 2026-12-15. Stödformen rättad efter vad källan säger att pengarna går till.
+status_history: []

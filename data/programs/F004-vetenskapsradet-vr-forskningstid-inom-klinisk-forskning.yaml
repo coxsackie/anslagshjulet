@@ -1,0 +1,49 @@
+id: F004
+slug: vetenskapsradet-vr-forskningstid-inom-klinisk-forskning
+fields:
+  - medicin-halsa
+funder: vetenskapsradet-vr
+name: Forskningstid inom klinisk forskning
+subject: Klinisk medicin och hälsa
+eligibility: Kliniskt verksam forskare; högst 10 år efter disputation enligt utlysningens beräkning.
+career_level: Disputerad kliniker
+geography: Sverige
+amount: 1 510 000 / 1 680 000 / 1 850 000 SEK/år
+amount_type: Schablon
+duration: 2–6 år
+notes: Nivån beror på omfattningen; verifiera tjänstgöringskrav.
+dates:
+  opens_text: 11 februari
+  closes_text: 17 mars
+  basis: Datum gäller 2026; nästa omgång måste bekräftas
+  status: Återkommande period – ej bekräftad för nästa omgång
+  opens_months:
+    - 2
+  opens_precision: month
+  closes_months:
+    - 3
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Kliniskt verksam
+    - Alla disputerade
+  topics:
+    - Öppet ämne inom medicin och hälsa
+    - Klinisk forskning och behandlingsstudier
+  support_type: Lön / karriär / stipendium
+  funder_type: Statlig finansiär
+  geo_level: Nationell
+  profession_requirement: unclear
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K004
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-01-04
+evidence: []
+status_history: []

@@ -1,0 +1,50 @@
+id: F035
+slug: ingabritt-och-arne-lundbergs-forskningsstiftelse-forskningsutrustning
+fields:
+  - medicin-halsa
+funder: ingabritt-och-arne-lundbergs-forskningsstiftelse
+name: Forskningsutrustning
+subject: Cancer; njursjukdom; ortopedi
+eligibility: Forskningsverksamhet enligt stiftelsens ämnes- och geografiska prioriteringar.
+career_level: Disputerad; etablerad
+geography: Sverige
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Utrustningsanslag
+notes: Utrustning, inte personligt försörjningsstipendium.
+dates:
+  opens_text: 1 februari
+  closes_text: 15 juni
+  basis: Årlig period enligt finansiären; kontrollera årets datum
+  status: Återkommande period – ej bekräftad för nästa omgång
+  opens_months:
+    - 2
+  opens_precision: month
+  closes_months:
+    - 6
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Etablerad
+    - Alla disputerade
+  topics:
+    - Cancer
+    - Rörelseorgan, reumatologi och hud
+    - Njure, mage och tarm
+  support_type: Utrustning / infrastruktur
+  funder_type: Privat stiftelse
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K038
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-01-04
+evidence: []
+status_history: []

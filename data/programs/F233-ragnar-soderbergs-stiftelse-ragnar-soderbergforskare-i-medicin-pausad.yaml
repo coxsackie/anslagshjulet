@@ -1,0 +1,47 @@
+id: F233
+slug: ragnar-soderbergs-stiftelse-ragnar-soderbergforskare-i-medicin-pausad
+fields:
+  - medicin-halsa
+funder: ragnar-soderbergs-stiftelse
+name: Ragnar Söderbergforskare i medicin (pausad)
+subject: Medicin inkl. livsvetenskap
+eligibility: När programmet var aktivt krävdes doktorsexamen 4–6 år före 1 januari ansökningsåret och verksamhet vid svenskt lärosäte.
+career_level: Tidig självständig forskare
+geography: Svenskt lärosäte
+amount: 8 000 000 SEK/5 år (när programmet var aktivt)
+amount_type: Fast belopp
+duration: 5 år
+notes: Stiftelsen anger att satsningen pågick 2012–2018 och nu är pausad. Medicin stöds i dag främst via Swedish Foundations' Starting Grant (F217). Med för att spara sökandes tid.
+dates:
+  opens_text: Pausad
+  closes_text: Pausad
+  basis: Programmet pausat; ingen aktuell utlysning
+  status: Pausad
+  opens_months: []
+  opens_precision: null
+  closes_months: []
+  closes_precision: null
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Tidig forskare
+  topics:
+    - Öppet ämne inom medicin och hälsa
+    - Grundforskning och livsvetenskap
+  support_type: Lön / karriär / stipendium
+  funder_type: Privat stiftelse
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Pausad
+sources:
+  - K282
+  - K283
+source_status: Centrala villkor kontrollerade
+last_checked: 2026-12-10
+checked_by: import
+next_check: 2027-12-10
+evidence: []
+status_history: []

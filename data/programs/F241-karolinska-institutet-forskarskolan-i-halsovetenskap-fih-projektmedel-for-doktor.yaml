@@ -1,0 +1,48 @@
+id: F241
+slug: karolinska-institutet-forskarskolan-i-halsovetenskap-fih-projektmedel-for-doktor
+fields:
+  - medicin-halsa
+funder: karolinska-institutet-forskarskolan-i-halsovetenskap-fih
+name: Projektmedel för doktorander (start HT 2027)
+subject: Hälso- och vårdvetenskap
+eligibility: Forskare vid KI söker delfinansiering för ny doktorand i sitt projekt.
+career_level: Doktorand via handledare
+geography: Karolinska Institutet
+amount: Ca 50 % av doktorandlön under 4 år (som KID-finansiering)
+amount_type: Andel av lön
+duration: 4 år
+notes: Upp till 14 doktorander. Obligatoriska baskurser under de första 1,5 åren.
+dates:
+  opens_text: 17 augusti 2026
+  closes_text: 28 september 2026
+  basis: Datum gäller 2026; nästa omgång måste bekräftas
+  status: Senaste omgång passerad – nästa ej bekräftad
+  opens_months:
+    - 8
+  opens_precision: month
+  closes_months:
+    - 9
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Doktorand
+  topics:
+    - Omvårdnad och vårdvetenskap
+  support_type: Lön / karriär / stipendium
+  funder_type: Lärosäte (lokala medel)
+  geo_level: Lokal / regional
+  profession_requirement: null
+  institutions:
+    - karolinska-institutet
+  regions: []
+status: Aktiv
+sources:
+  - K295
+source_status: Centrala villkor kontrollerade
+last_checked: 2026-12-10
+checked_by: import
+next_check: 2027-04-18
+evidence: []
+status_history: []

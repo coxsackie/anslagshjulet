@@ -1,0 +1,58 @@
+id: F019
+slug: stiftelsen-for-strategisk-forskning-ssf-framtidens-forskningsledare
+fields:
+  - medicin-halsa
+funder: stiftelsen-for-strategisk-forskning-ssf
+name: Framtidens forskningsledare
+subject: Medicin; naturvetenskap; teknik med strategisk relevans
+eligibility: Framstående unga forskningsledare; karriärfönster enligt aktuell omgång.
+career_level: Tidig självständig forskare
+geography: Sverige
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: 5 år
+notes: Inte årlig utlysning. 240 MSEK är total programbudget, inte individuellt anslag.
+dates:
+  opens_text: 23 april 2024
+  closes_text: 27 augusti 2024
+  basis: "FFL-9: ansökan 2024, finansiering 2025–2030"
+  status: Senaste omgång passerad – nästa ej bekräftad
+  opens_months:
+    - 4
+  opens_precision: month
+  closes_months:
+    - 8
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+  recurrence: irregular
+tags:
+  career:
+    - Tidig forskare
+  topics:
+    - Öppet ämne inom medicin och hälsa
+    - Medicinteknik och innovation
+    - Grundforskning och livsvetenskap
+  support_type: Projekt / drift
+  funder_type: Privat stiftelse
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K018
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2026-12-17
+evidence:
+  - field: dates.recurrence
+    old: null
+    new: irregular
+    date: 2026-12-15
+    by: human
+    quote: The present Call concerns the 9th generation of Future Research Leaders since the program started in the year 2000
+    url: https://strategiska.se/forskning/pagaende-forskning/framtidens-forskningsledare-9/
+    note: Godkänt av Fotis 2026-12-15. Ingen etablerad årlig utlysning; inga framtida händelser ska beräknas.
+status_history: []

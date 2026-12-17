@@ -1,0 +1,59 @@
+---
+import Text from '../layouts/Text.astro';
+import { loadDataset } from '../lib/data.ts';
+import { todayInSweden } from '../lib/schedule.ts';
+import { loadSite } from '../lib/site.ts';
+import { slugify } from '../lib/slug.ts';
+import { loadVocabulary } from '../lib/vocabulary.ts';
+
+const today = todayInSweden();
+const data = loadDataset();
+const programs = data.programs.map((p) => p.data).filter((p) => p.status !== 'Avslutad');
+const { agent_active: agent } = loadSite();
+const statuses = loadVocabulary().source_statuses.map((value) => ({ value, count: programs.filter((p) => p.source_status === value).length }));
+const overdue = programs.filter((p) => p.next_check < today).length;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+<Text
+  title="Källor och metod"
+  description="Så samlas uppgifterna på Anslagshjulet in, kontrolleras och uppdateras, och så skiljer vi på bekräftade datum och återkommande perioder."
+  lead="Varje program har minst en källa, oftast finansiärens egen webbplats. På programmets sida ser du källan, när den senast kontrollerades och hur väl uppgifterna är kontrollerade."
+>
+  <p><a class="button" href={`${base}/kallor`}>Se alla {data.sources.length} källor</a></p>
+
+  <h2>Så läser du datumen</h2>
+  <dl class="rows">
+    <div><dt>Bekräftat datum</dt><dd>Finansiären har publicerat dag, månad och år. Ritas heldraget.</dd></div>
+    <div><dt>Återkommande period</dt><dd>Programmet brukar öppna eller stänga då, men nästa omgång är inte bekräftad. Ritas streckat och skrivs ”brukar öppna i mars”.</dd></div>
+    <div><dt>Beräknat</dt><dd>Vi har räknat fram datumet, till exempel ”Börja förbereda” tre månader före öppning.</dd></div>
+    <div><dt>Ej verifierat</dt><dd>Vi har inte hittat uppgiften i en öppen källa. Vi gissar aldrig.</dd></div>
+  </dl>
+
+  <h2>Belopp och behörighet</h2>
+  <p>Belopp visas som text, tillsammans med vad de avser. De räknas aldrig om till en annan valuta eller till ett snittbelopp. När det är oklart vem som får söka står det på programmet, i stället för att vi döljer det för någon.</p>
+
+  <h2>Hur väl uppgifterna är kontrollerade</h2>
+  <dl class="rows">
+    {statuses.map((s) => <div><dt><a href={`${base}/program?kalla=${slugify(s.value)}`}>{s.count} program</a></dt><dd>{s.value}</dd></div>)}
+  </dl>
+
+  <h2>Så uppdateras uppgifterna</h2>
+  <p>Varje program har ett datum för nästa kontroll, som helst ligger före nästa öppning. {overdue > 0 && `Just nu har ${overdue} program passerat sin planerade kontroll. Det står på programmets sida.`}</p>
+  {agent ? (
+    <>
+      <p>Två AI-agenter går varje vecka igenom program som står på tur och källor som har ändrats. För varje ändring krävs ett ordagrant citat från källan. Ett separat program kontrollerar att citatet verkligen finns på sidan innan ändringen publiceras. Agenterna läser sidan var för sig och måste vara överens. Annars ligger den gamla uppgiften kvar.</p>
+      <p>Ändringar som klarar kontrollen publiceras automatiskt och märks ”Uppdaterad automatiskt”. Ingen människa granskar dem i förväg. Program raderas aldrig.</p>
+    </>
+  ) : (
+    <p>Ändringar föreslås med hjälp av AI och godkänns av en människa innan de publiceras. Vi förbereder en AI-agent som ska kontrollera källorna regelbundet, men den är inte igång än.</p>
+  )}
+  <ul>
+    <li>När en uppgift har ändrats utifrån en källa visas ett citat från källan på programmets sida.</li>
+    <li>Är uppgifterna äldre än tolv månader visas en varning.</li>
+    <li>Program tas aldrig bort. De markeras som pausade eller avslutade, så att gamla länkar fungerar.</li>
+    <li>Sidor som kräver inloggning används inte.</li>
+  </ul>
+
+  <h2>Följ ändringarna</h2>
+  <p>Nya och ändrade program finns i ett <a href={`${base}/rss/alla-program.xml`}>RSS-flöde</a>. Du kan också <a href={`${base}/ladda-ner`}>ladda ner all data</a>.</p>
+</Text>

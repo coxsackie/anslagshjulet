@@ -1,0 +1,77 @@
+id: F176
+slug: syskonen-perssons-donationsfond-forskningsanslag
+fields:
+  - medicin-halsa
+funder: syskonen-perssons-donationsfond
+name: Forskningsanslag
+subject: Klinisk forskning; vård; hälsa
+eligibility: Läkare vid Östersunds sjukhus enligt fondens anvisningar.
+career_level: Doktorand; disputerad enligt stödform
+geography: Östersunds sjukhus
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Enligt beslut
+notes: 300 000 SEK är hela tillgängliga potten, inte individuellt normalbelopp.
+dates:
+  opens_text: 1 september
+  closes_text: 15 oktober 2026
+  basis: Utlysning för 2027
+  status: Senaste omgång passerad – nästa ej bekräftad
+  opens_months:
+    - 9
+  opens_precision: month
+  closes_months:
+    - 10
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career: &a1
+    - Doktorand
+    - Alla disputerade
+    - Läkare
+  topics:
+    - Öppet ämne inom medicin och hälsa
+    - Klinisk forskning och behandlingsstudier
+  support_type: Projekt / drift
+  funder_type: Privat stiftelse
+  geo_level: Lokal / regional
+  profession_requirement: exclusive
+  institutions: []
+  regions:
+    - jamtland-harjedalen
+status: Aktiv
+sources:
+  - K175
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-05-19
+evidence:
+  - field: tags.profession_requirement
+    old: null
+    new: exclusive
+    date: 2026-12-15
+    by: human
+    quote: kan sökas av läkare verksamma vid Östersunds sjukhus
+    url: https://vardgivarwebb.regionjh.se/kompetens-utveckling--forskning/forskning/forskningsmedel/syskonen-perssons-donationsfond
+    note: Godkänt av Fotis 2026-12-15. Yrkeskravet kontrollerat mot källan.
+  - field: tags.career
+    old:
+      - Doktorand
+      - Alla disputerade
+    new: *a1
+    date: 2026-12-15
+    by: human
+    quote: kan sökas av läkare verksamma vid Östersunds sjukhus
+    url: https://vardgivarwebb.regionjh.se/kompetens-utveckling--forskning/forskning/forskningsmedel/syskonen-perssons-donationsfond
+    note: "Godkänt av Fotis 2026-12-15. Karriärtaggen Läkare tillagd: källan kräver läkare."
+  - field: tags.geo_level
+    old: Nationell
+    new: Lokal / regional
+    date: 2026-12-15
+    by: human
+    quote: läkare verksamma vid Östersunds sjukhus
+    url: https://vardgivarwebb.regionjh.se/kompetens-utveckling--forskning/forskning/forskningsmedel/syskonen-perssons-donationsfond
+    note: Godkänt av Fotis 2026-12-15. Geografisk nivå rättad efter källans geografi.
+status_history: []

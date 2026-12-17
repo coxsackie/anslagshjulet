@@ -1,0 +1,49 @@
+id: F043
+slug: barncancerfonden-projektanslag
+fields:
+  - medicin-halsa
+funder: barncancerfonden
+name: Projektanslag
+subject: Barncancer
+eligibility: Forskargrupper; fullständiga krav i ansökningssystemet Alva.
+career_level: Disputerad; etablerad
+geography: Sverige
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Varierar mellan utlysningar
+notes: Kliniska prövningar och medicinteknik har separata utlysningar.
+dates:
+  opens_text: Sommar/höst; exakt öppning ej verifierad
+  closes_text: 9 september 2026
+  basis: Datum gäller 2026; nästa omgång måste bekräftas
+  status: Senaste omgång passerad – nästa ej bekräftad
+  opens_months:
+    - 6
+  opens_precision: season
+  closes_months:
+    - 9
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Etablerad
+    - Alla disputerade
+  topics:
+    - Cancer
+    - Barn och unga
+  support_type: Projekt / drift
+  funder_type: Insamlings- / patientorganisation
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K046
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-02-16
+evidence: []
+status_history: []

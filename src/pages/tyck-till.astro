@@ -1,0 +1,55 @@
+---
+import { FEEDBACK_KINDS } from '../../config/feedback.ts';
+import Text from '../layouts/Text.astro';
+import { loadDataset } from '../lib/data.ts';
+import { loadSite } from '../lib/site.ts';
+
+const { contact_email: email, url } = loadSite();
+const data = loadDataset();
+const funders = new Map(data.funders.map((f) => [f.id, f.name]));
+// Bara namnen behövs, för att fylla i ämnesraden när man kommer från "Rapportera fel" på en programsida.
+const programs = Object.fromEntries(data.programs.map(({ data: p }) => [p.id, { name: `${funders.get(p.funder)}: ${p.name} (${p.id})`, slug: p.slug }]));
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+/** Ämnesrad och början på mejlet. Besökaren ser och kan ändra allt innan något skickas. */
+const mailto = (subject: string, body: string) => `mailto:${email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+const BODY = 'Program eller sida: \nLänk till finansiärens sida: \n\n';
+---
+<Text
+  title="Tyck till"
+  description="Rapportera ett fel, tipsa om ett program som saknas, föreslå en förbättring eller berätta vad som fungerar bra."
+  lead="Har du hittat ett fel, saknar du ett program eller har du ett förslag? Berätta gärna också vad som fungerar bra."
+>
+  <p class="address">Skriv till <a href={`mailto:${email}`}>{email}</a></p>
+
+  <h2>Vad gäller det?</h2>
+  <p>Välj, så öppnas ett mejl med ämnesraden ifylld.</p>
+  <ul class="kinds" id="kinds" data-programs={JSON.stringify(programs)} data-email={email} data-site={`${url.replace(/\/$/, '')}${base}`}>
+    {FEEDBACK_KINDS.map((k) => <li><a class="kind" data-kind={k.value} data-label={k.label} href={mailto(`Anslagshjulet: ${k.label}`, BODY)}>{k.label}</a></li>)}
+  </ul>
+
+  <p class="hint">Gäller det en uppgift eller ett nytt program går det fortare att kontrollera med en länk till finansiärens egen sida.</p>
+  <p class="hint">Mejlet går till Fotios Papadopoulos. Inget sparas på sajten. <a href={`${base}/integritet`}>Så hanteras dina uppgifter</a></p>
+</Text>
+
+<script>
+  // Från "Rapportera fel" på en programsida: /tyck-till?program=F038
+  const list = document.querySelector<HTMLElement>('#kinds')!;
+  const id = new URLSearchParams(location.search).get('program');
+  const program = id ? JSON.parse(list.dataset.programs!)[id] : undefined;
+  if (program) {
+    for (const a of list.querySelectorAll<HTMLAnchorElement>('a.kind')) {
+      const subject = `Anslagshjulet: ${a.dataset.label} – ${program.name}`;
+      const body = `Program: ${program.name}\nProgramsida: ${list.dataset.site}/program/${program.slug}\nLänk till finansiärens sida: \n\n`;
+      a.href = `mailto:${list.dataset.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    }
+    list.querySelector<HTMLAnchorElement>('[data-kind=fel]')!.focus();
+  }
+</script>
+
+<style>
+  .address { margin-top: 32px; font-size: 1.125rem; font-weight: 600; }
+  .kinds { display: flex; flex-wrap: wrap; gap: 12px; margin: 16px 0 32px; padding: 0; list-style: none; }
+  .kind { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border: 1px solid var(--text); border-radius: 999px; color: var(--text); text-decoration: none; font-weight: 600; }
+  .kind:hover, .kind:focus-visible { background: var(--text); color: var(--surface); }
+  .hint { font-size: 0.875rem; color: var(--text-muted); margin-top: 12px; }
+</style>

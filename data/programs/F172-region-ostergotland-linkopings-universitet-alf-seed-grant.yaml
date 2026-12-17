@@ -1,0 +1,101 @@
+id: F172
+slug: region-ostergotland-linkopings-universitet-alf-seed-grant
+fields:
+  - medicin-halsa
+funder: region-ostergotland-linkopings-universitet
+name: ALF; Seed Grant
+subject: Klinisk forskning; vård; hälsa
+eligibility: Disputerad forskare med föreskriven anknytning till LiU eller sydöstra sjukvårdsregionen.
+career_level: Doktorand; disputerad enligt stödform
+geography: Östergötland / sydöstra sjukvårdsregionen
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Varierar mellan utlysningar
+notes: Seed Grant har särskilda krav för yngre forskare.
+dates:
+  opens_text: 1 januari 2027
+  closes_text: 11 februari 2027 kl. 14.00
+  basis: Publicerad omgång 2027
+  status: Bekräftad kommande deadline
+  opens_months:
+    - 1
+  opens_precision: month
+  closes_months:
+    - 2
+  closes_precision: month
+  next_opening: 2027-01-01
+  next_deadline: 2027-02-11
+tags:
+  career:
+    - Doktorand
+    - Alla disputerade
+  topics:
+    - Öppet ämne inom medicin och hälsa
+    - Klinisk forskning och behandlingsstudier
+  support_type: Projekt / drift
+  funder_type: Region / ALF
+  geo_level: Regional
+  profession_requirement: null
+  institutions:
+    - linkopings-universitet
+  regions:
+    - ostergotland
+status: Aktiv
+sources:
+  - K171
+source_status: Delvis kontrollerad
+last_checked: 2026-12-16
+checked_by: agent
+next_check: 2027-01-14
+evidence:
+  - field: dates.opens_text
+    old: 1 januari
+    new: 1 januari 2027
+    date: 2026-12-16
+    by: human
+    quote: Ansökningsperioden är 1 januari–11 februari 2027, klockan 14.00.
+    url: https://www.regionostergotland.se/ro/det-har-gor-vi/forskning/for-dig-som-forskar/ansok-om-forskningsmedel
+    note: Godkänt av Fotis 2026-12-16. Hittat av agenterna i torrkörningen.
+  - field: dates.closes_text
+    old: 11 februari 2026
+    new: 11 februari 2027 kl. 14.00
+    date: 2026-12-16
+    by: human
+    quote: Ansökningsperioden är 1 januari–11 februari 2027, klockan 14.00.
+    url: https://www.regionostergotland.se/ro/det-har-gor-vi/forskning/for-dig-som-forskar/ansok-om-forskningsmedel
+    note: Godkänt av Fotis 2026-12-16. Hittat av agenterna i torrkörningen.
+  - field: dates.basis
+    old: Datum gäller 2026; nästa omgång måste bekräftas
+    new: Publicerad omgång 2027
+    date: 2026-12-16
+    by: human
+    quote: Ansökningsperioden är 1 januari–11 februari 2027, klockan 14.00.
+    url: https://www.regionostergotland.se/ro/det-har-gor-vi/forskning/for-dig-som-forskar/ansok-om-forskningsmedel
+    note: Godkänt av Fotis 2026-12-16. Hittat av agenterna i torrkörningen.
+  - field: dates.status
+    old: Senaste omgång passerad – nästa ej bekräftad
+    new: Bekräftad kommande deadline
+    date: 2026-12-16
+    by: human
+    quote: Ansökningsperioden är 1 januari–11 februari 2027, klockan 14.00.
+    url: https://www.regionostergotland.se/ro/det-har-gor-vi/forskning/for-dig-som-forskar/ansok-om-forskningsmedel
+    note: Godkänt av Fotis 2026-12-16. Hittat av agenterna i torrkörningen.
+  - field: dates.next_opening
+    old: null
+    new: 2027-01-01
+    date: 2026-12-16
+    by: human
+    quote: Ansökningsperioden är 1 januari–11 februari 2027, klockan 14.00.
+    url: https://www.regionostergotland.se/ro/det-har-gor-vi/forskning/for-dig-som-forskar/ansok-om-forskningsmedel
+    note: Godkänt av Fotis 2026-12-16. Hittat av agenterna i torrkörningen.
+  - field: dates.next_deadline
+    old: null
+    new: 2027-02-11
+    date: 2026-12-16
+    by: human
+    quote: Ansökningsperioden är 1 januari–11 februari 2027, klockan 14.00.
+    url: https://www.regionostergotland.se/ro/det-har-gor-vi/forskning/for-dig-som-forskar/ansok-om-forskningsmedel
+    note: Godkänt av Fotis 2026-12-16. Hittat av agenterna i torrkörningen.
+status_history:
+  - date: 2026-12-16
+    note: "Omgång 2026: stängde 11 februari. Nästa omgång införd."

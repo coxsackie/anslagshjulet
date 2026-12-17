@@ -1,0 +1,101 @@
+id: F085
+slug: svensk-sjukskoterskeforening-projektmedel
+fields:
+  - medicin-halsa
+funder: svensk-sjukskoterskeforening
+name: Projektmedel
+subject: Omvårdnad; klinisk utveckling
+eligibility: Sjuksköterskor som bedriver forskning, utveckling eller inleder forskarutbildning; medlemsvillkor gäller.
+career_level: Doktorand; sjuksköterska; disputerad
+geography: Sverige
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Projekt
+notes: Sök via föreningens medlemssida.
+dates:
+  opens_text: Ej verifierat
+  closes_text: 4 mars 2027 kl. 14
+  basis: Publicerad omgång 2027; föregående omgång stängde 15 oktober 2026
+  status: Bekräftad kommande deadline
+  opens_months: []
+  opens_precision: null
+  closes_months: &a1
+    - 3
+    - 10
+  closes_precision: month
+  next_opening: null
+  next_deadline: 2027-03-04
+tags:
+  career:
+    - Doktorand
+    - Vårdprofession
+    - Alla disputerade
+  topics:
+    - Omvårdnad och vårdvetenskap
+    - Klinisk forskning och behandlingsstudier
+  support_type: Projekt / drift
+  funder_type: Privat stiftelse
+  geo_level: Nationell
+  profession_requirement: exclusive
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K091
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-03-18
+evidence:
+  - field: tags.profession_requirement
+    old: unclear
+    new: exclusive
+    date: 2026-12-15
+    by: human
+    quote: Vara sjuksköterska som bedriver forskning eller utvecklingsarbete
+    url: https://swenurse.se/fonder-och-stipendier/projektmedel/svensk-sjukskoterskeforenings-projektmedel
+    note: Godkänt av Fotis 2026-12-15. Yrkeskravet kontrollerat mot källan.
+  - field: dates.closes_text
+    old: 15 oktober 2026 kl. 14
+    new: 4 mars 2027 kl. 14
+    date: 2026-12-15
+    by: human
+    quote: Skicka in ansökan senast 4 mars 2027, kl. 14.00.
+    url: https://swenurse.se/fonder-och-stipendier/projektmedel/svensk-sjukskoterskeforenings-projektmedel
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+  - field: dates.basis
+    old: Datum gäller 2026; nästa omgång måste bekräftas
+    new: Publicerad omgång 2027; föregående omgång stängde 15 oktober 2026
+    date: 2026-12-15
+    by: human
+    quote: Skicka in ansökan senast 4 mars 2027, kl. 14.00.
+    url: https://swenurse.se/fonder-och-stipendier/projektmedel/svensk-sjukskoterskeforenings-projektmedel
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+  - field: dates.status
+    old: Senaste omgång passerad – nästa ej bekräftad
+    new: Bekräftad kommande deadline
+    date: 2026-12-15
+    by: human
+    quote: Skicka in ansökan senast 4 mars 2027, kl. 14.00.
+    url: https://swenurse.se/fonder-och-stipendier/projektmedel/svensk-sjukskoterskeforenings-projektmedel
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+  - field: dates.closes_months
+    old:
+      - 10
+    new: *a1
+    date: 2026-12-15
+    by: human
+    quote: Skicka in ansökan senast 4 mars 2027, kl. 14.00.
+    url: https://swenurse.se/fonder-och-stipendier/projektmedel/svensk-sjukskoterskeforenings-projektmedel
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+  - field: dates.next_deadline
+    old: null
+    new: 2027-03-04
+    date: 2026-12-15
+    by: human
+    quote: Skicka in ansökan senast 4 mars 2027, kl. 14.00.
+    url: https://swenurse.se/fonder-och-stipendier/projektmedel/svensk-sjukskoterskeforenings-projektmedel
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+status_history:
+  - date: 2026-12-15
+    note: "Omgång 2026: stängde 15 oktober kl. 14. Nästa omgång införd."

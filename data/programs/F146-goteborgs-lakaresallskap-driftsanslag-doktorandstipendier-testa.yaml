@@ -1,0 +1,59 @@
+id: F146
+slug: goteborgs-lakaresallskap-driftsanslag-doktorandstipendier-testa
+fields:
+  - medicin-halsa
+funder: goteborgs-lakaresallskap
+name: Driftsanslag; doktorandstipendier; TESTA
+subject: Medicinsk forskning
+eligibility: Professions-, medlems- och anknytningskrav enligt respektive kategori.
+career_level: Före doktorandstart; doktorand; disputerad
+geography: Göteborg / enligt stödform
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: 1–2 år eller kortare stipendium
+notes: TESTA-stipendiet har löpande ansökan; använd Researchweb för aktuella villkor.
+dates:
+  opens_text: TESTA löpande; övriga per utlysning
+  closes_text: Per stödform
+  basis: Offentlig lista kontrollerad
+  status: Löpande ansökan
+  opens_months: []
+  opens_precision: null
+  closes_months: []
+  closes_precision: null
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Student
+    - Doktorand
+    - Alla disputerade
+  topics:
+    - Öppet ämne inom medicin och hälsa
+  support_type: Lön / karriär / stipendium
+  funder_type: Privat stiftelse
+  geo_level: Lokal / regional
+  profession_requirement: unclear
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K141
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-04-23
+evidence:
+  - field: tags.profession_requirement
+    old: null
+    new: unclear
+    date: 2026-12-15
+    by: human
+    note: Godkänt av Fotis 2026-12-15. Yrkeskravet är inte klarlagt i källan.
+  - field: tags.geo_level
+    old: Nationell
+    new: Lokal / regional
+    date: 2026-12-15
+    by: human
+    note: Godkänt av Fotis 2026-12-15. Geografisk nivå rättad efter källans geografi.
+status_history: []

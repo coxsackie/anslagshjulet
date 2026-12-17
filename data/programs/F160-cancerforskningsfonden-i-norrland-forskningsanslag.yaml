@@ -1,0 +1,53 @@
+id: F160
+slug: cancerforskningsfonden-i-norrland-forskningsanslag
+fields:
+  - medicin-halsa
+funder: cancerforskningsfonden-i-norrland
+name: Forskningsanslag
+subject: Cancer
+eligibility: Forskningsanknytning enligt fondens aktuella anvisningar.
+career_level: Forskare
+geography: Norra Sverige
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Ej verifierat i offentlig källa
+notes: Detaljerade belopp och karriärkrav behöver läsas i ansökningssystemet.
+dates:
+  opens_text: 1 september
+  closes_text: 5 november 2026
+  basis: Ansökan 2026 för bidrag 2027
+  status: Senaste omgång passerad – nästa ej bekräftad
+  opens_months:
+    - 9
+  opens_precision: month
+  closes_months:
+    - 11
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Alla disputerade
+  topics:
+    - Cancer
+  support_type: Lön / karriär / stipendium
+  funder_type: Insamlings- / patientorganisation
+  geo_level: Lokal / regional
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K158
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-05-19
+evidence:
+  - field: tags.geo_level
+    old: Nationell
+    new: Lokal / regional
+    date: 2026-12-15
+    by: human
+    note: Godkänt av Fotis 2026-12-15. Geografisk nivå rättad efter källans geografi.
+status_history: []

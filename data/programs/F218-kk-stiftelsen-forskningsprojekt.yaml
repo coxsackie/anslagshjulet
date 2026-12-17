@@ -1,0 +1,56 @@
+id: F218
+slug: kk-stiftelsen-forskningsprojekt
+fields:
+  - medicin-halsa
+funder: kk-stiftelsen
+name: Forskningsprojekt
+subject: Tillämpad forskning; hälsa/medicinteknik inom programmens ramar
+eligibility: Behörigt lärosäte och näringslivssamverkan enligt programvillkor.
+career_level: Forskare; konsortium
+geography: Behöriga nya universitet och högskolor
+amount: Varierar mellan utlysningar
+amount_type: Ej standardiserat
+duration: Varierar mellan utlysningar
+notes: Vanligen organisationsansökan, inte personligt stipendium.
+dates:
+  opens_text: Höstomgång enligt årets kalender
+  closes_text: Per program
+  basis: 2026 års utlysningar identifierade
+  status: Okänd / per utlysning
+  opens_months:
+    - 9
+  opens_precision: season
+  closes_months: []
+  closes_precision: null
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Konsortium/organisation
+    - Alla disputerade
+  topics:
+    - Medicinteknik och innovation
+  support_type: Projekt / drift
+  funder_type: Privat stiftelse
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K233
+  - K234
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-05-19
+evidence:
+  - field: tags.support_type
+    old: Lön / karriär / stipendium
+    new: Projekt / drift
+    date: 2026-12-15
+    by: human
+    quote: får forskare och näringsliv möjlighet att tillsammans utveckla ny kunskap
+    url: https://www.kks.se/program/forskningsprojekt/
+    note: Godkänt av Fotis 2026-12-15. Stödformen rättad efter vad källan säger att pengarna går till.
+status_history: []

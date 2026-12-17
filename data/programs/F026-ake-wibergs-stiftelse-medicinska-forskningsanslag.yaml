@@ -1,0 +1,60 @@
+id: F026
+slug: ake-wibergs-stiftelse-medicinska-forskningsanslag
+fields:
+  - medicin-halsa
+funder: ake-wibergs-stiftelse
+name: Medicinska forskningsanslag
+subject: Basal och klinisk medicin
+eligibility: Självständig gruppledare inom karriärfönstret.
+career_level: Disputerad högst 10 år
+geography: Sverige
+amount: Vanligen 400 000–600 000 SEK/år
+amount_type: Publicerat normalintervall
+duration: 1 år; förnyelse högst 3 år
+notes: Ett större särskilt anslag kan också utses.
+dates:
+  opens_text: Juni; kontrollera årets start
+  closes_text: Vanligen 15 september; förlängt till 17 september 2026
+  basis: Normalperiod + bekräftat undantag 2026
+  status: Senaste omgång passerad – nästa ej bekräftad
+  opens_months:
+    - 6
+  opens_precision: month
+  closes_months:
+    - 9
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Tidig forskare
+  topics: &a1
+    - Klinisk forskning och behandlingsstudier
+    - Grundforskning och livsvetenskap
+    - Öppet ämne inom medicin och hälsa
+  support_type: Projekt / drift
+  funder_type: Privat stiftelse
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K024
+  - K025
+source_status: Centrala villkor kontrollerade
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-02-16
+evidence:
+  - field: tags.topics
+    old:
+      - Klinisk forskning och behandlingsstudier
+      - Grundforskning och livsvetenskap
+    new: *a1
+    date: 2026-12-15
+    by: human
+    quote: Åke Wibergs Stiftelse stödjer medicinsk forskning i Sverige
+    url: https://ake-wiberg.se/medicin-anslag
+    note: "Godkänt av Fotis 2026-12-15. Ämnestagg tillagd: källan begränsar inte ämnet inom medicin."
+status_history: []

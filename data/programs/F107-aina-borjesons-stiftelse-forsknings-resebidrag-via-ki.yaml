@@ -1,0 +1,75 @@
+id: F107
+slug: aina-borjesons-stiftelse-forsknings-resebidrag-via-ki
+fields:
+  - medicin-halsa
+funder: aina-borjesons-stiftelse
+name: Forsknings-/resebidrag via KI
+subject: Logopedi
+eligibility: KI-doktorand eller KI-anknuten disputerad; yngre prioriteras.
+career_level: Doktorand; disputerad
+geography: Karolinska Institutet
+amount: 60 000–90 000 SEK
+amount_type: Publicerat normalintervall
+duration: Enligt beslut
+notes: null
+dates:
+  opens_text: 6 januari
+  closes_text: 20 januari
+  basis: Datum gäller 2026; nästa omgång måste bekräftas
+  status: Återkommande period – ej bekräftad för nästa omgång
+  opens_months:
+    - 1
+  opens_precision: month
+  closes_months:
+    - 1
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+  recurrence: biennial
+  next_year: 2028
+tags:
+  career:
+    - Doktorand
+    - Alla disputerade
+  topics:
+    - Syn, hörsel och kommunikation
+  support_type: Projekt / drift
+  funder_type: Privat stiftelse
+  geo_level: Lokal / regional
+  profession_requirement: null
+  institutions:
+    - karolinska-institutet
+  regions: []
+status: Aktiv
+sources:
+  - K113
+source_status: Centrala villkor kontrollerade
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2026-12-10
+evidence:
+  - field: tags.support_type
+    old: Resa / vistelse
+    new: Projekt / drift
+    date: 2026-12-15
+    by: human
+    quote: utlyser forskningsbidrag ur Aina Börjesons stiftelse
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/aina-borjesons-stiftelse
+    note: Godkänt av Fotis 2026-12-15. Stödformen rättad efter vad källan säger att pengarna går till.
+  - field: dates.recurrence
+    old: null
+    new: biennial
+    date: 2026-12-15
+    by: human
+    quote: Utlysningen öppnar vartannat år, nästa utlysning sker 2028.
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/aina-borjesons-stiftelse
+    note: Godkänt av Fotis 2026-12-15. Utlyses vartannat år.
+  - field: dates.next_year
+    old: null
+    new: 2028
+    date: 2026-12-15
+    by: human
+    quote: Utlysningen öppnar vartannat år, nästa utlysning sker 2028.
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/aina-borjesons-stiftelse
+    note: Godkänt av Fotis 2026-12-15. Nästa utlysningsår enligt källan.
+status_history: []

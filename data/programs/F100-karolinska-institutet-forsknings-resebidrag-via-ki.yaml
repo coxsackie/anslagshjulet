@@ -1,0 +1,119 @@
+id: F100
+slug: karolinska-institutet-forsknings-resebidrag-via-ki
+fields:
+  - medicin-halsa
+funder: karolinska-institutet
+name: Forsknings-/resebidrag via KI
+subject: Forskning; kongress- och forskningsresor
+eligibility: KI-doktorand eller anställd/anknuten forskare; doktorander och postdoktorer prioriteras.
+career_level: Doktorand; disputerad
+geography: Karolinska Institutet
+amount: Europa högst 10 000 SEK; övriga världen 17 000 SEK; digitalt 8 000 SEK
+amount_type: Tak
+duration: Resa
+notes: Fyra resebidragsomgångar.
+dates:
+  opens_text: 5 januari 2027
+  closes_text: 19 januari 2027 kl. 14
+  basis: Publicerad omgång 2027 (period 1); fler omgångar brukar öppna i april, augusti och oktober
+  status: Bekräftad kommande deadline
+  opens_months: &a1
+    - 1
+  opens_precision: month
+  closes_months:
+    - 1
+  closes_precision: month
+  next_opening: 2027-01-05
+  next_deadline: 2027-01-19
+tags:
+  career:
+    - Doktorand
+    - Alla disputerade
+  topics:
+    - Öppet ämne inom medicin och hälsa
+  support_type: Resa / vistelse
+  funder_type: Lärosäte (lokala medel)
+  geo_level: Lokal / regional
+  profession_requirement: null
+  institutions:
+    - karolinska-institutet
+  regions: []
+status: Aktiv
+sources:
+  - K106
+source_status: Centrala villkor kontrollerade
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2026-12-10
+evidence:
+  - field: dates.opens_months
+    old:
+      - 1
+      - 4
+      - 8
+      - 10
+    new: *a1
+    date: 2026-12-15
+    by: human
+    quote: 5 – 19 januari 2027.
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/ki-resebidrag-period-1-inkl-digitala-arrangemang
+    note: Godkänt av Fotis 2026-12-15. Bara första omgången visas tills övriga är kontrollerade.
+  - field: dates.opens_text
+    old: Januari / april / augusti / oktober
+    new: 5 januari 2027
+    date: 2026-12-15
+    by: human
+    quote: 5 – 19 januari 2027. Ansökan öppnar klockan 10.00 den 5 januari och stänger klockan 14.00 den 19 januari
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/ki-resebidrag-period-1-inkl-digitala-arrangemang
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+  - field: dates.next_opening
+    old: null
+    new: 2027-01-05
+    date: 2026-12-15
+    by: human
+    quote: 5 – 19 januari 2027. Ansökan öppnar klockan 10.00 den 5 januari och stänger klockan 14.00 den 19 januari
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/ki-resebidrag-period-1-inkl-digitala-arrangemang
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+  - field: dates.closes_text
+    old: "Första omgången: 20 januari 2026"
+    new: 19 januari 2027 kl. 14
+    date: 2026-12-15
+    by: human
+    quote: 5 – 19 januari 2027. Ansökan öppnar klockan 10.00 den 5 januari och stänger klockan 14.00 den 19 januari
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/ki-resebidrag-period-1-inkl-digitala-arrangemang
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+  - field: dates.basis
+    old: Datum gäller 2026; nästa omgång måste bekräftas
+    new: Publicerad omgång 2027 (period 1); fler omgångar brukar öppna i april, augusti och oktober
+    date: 2026-12-15
+    by: human
+    quote: 5 – 19 januari 2027. Ansökan öppnar klockan 10.00 den 5 januari och stänger klockan 14.00 den 19 januari
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/ki-resebidrag-period-1-inkl-digitala-arrangemang
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+  - field: dates.status
+    old: Senaste omgång passerad – nästa ej bekräftad
+    new: Bekräftad kommande deadline
+    date: 2026-12-15
+    by: human
+    quote: 5 – 19 januari 2027. Ansökan öppnar klockan 10.00 den 5 januari och stänger klockan 14.00 den 19 januari
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/ki-resebidrag-period-1-inkl-digitala-arrangemang
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+  - field: dates.next_deadline
+    old: null
+    new: 2027-01-19
+    date: 2026-12-15
+    by: human
+    quote: 5 – 19 januari 2027. Ansökan öppnar klockan 10.00 den 5 januari och stänger klockan 14.00 den 19 januari
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/ki-resebidrag-period-1-inkl-digitala-arrangemang
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+  - field: notes
+    old: Fyra resebidragsomgångar; start i första omgången 6 januari.
+    new: Fyra resebidragsomgångar.
+    date: 2026-12-15
+    by: human
+    quote: 5 – 19 januari 2027. Ansökan öppnar klockan 10.00 den 5 januari och stänger klockan 14.00 den 19 januari
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/ki-resebidrag-period-1-inkl-digitala-arrangemang
+    note: Godkänt av Fotis 2026-12-15. Startdatumet i anteckningen gällde 2026.
+status_history:
+  - date: 2026-12-15
+    note: "Omgång 2026: 6 januari–20 januari. Nästa omgång införd."

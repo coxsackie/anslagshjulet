@@ -1,0 +1,49 @@
+id: F083
+slug: familjen-kamprads-stiftelse-forskningsanslag
+fields:
+  - medicin-halsa
+funder: familjen-kamprads-stiftelse
+name: Forskningsanslag
+subject: Äldres livskvalitet; samhällsnytta
+eligibility: Disputerad huvudsökande enligt årets ämnesinriktning.
+career_level: Disputerad; etablerad
+geography: Svenskt lärosäte
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Varierar mellan utlysningar
+notes: Implementeringsanslag har separat omgång och andra villkor.
+dates:
+  opens_text: Första tisdagen i september
+  closes_text: Se årets utlysning
+  basis: Återkommande öppningsregel
+  status: Okänd / per utlysning
+  opens_months:
+    - 9
+  opens_precision: month
+  closes_months: []
+  closes_precision: null
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Etablerad
+    - Alla disputerade
+  topics:
+    - Äldre och geriatrik
+    - Folkhälsa, arbetsliv och välfärd
+  support_type: Projekt / drift
+  funder_type: Privat stiftelse
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K088
+  - K089
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-05-19
+evidence: []
+status_history: []

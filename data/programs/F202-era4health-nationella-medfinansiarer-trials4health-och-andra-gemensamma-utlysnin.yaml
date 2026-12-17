@@ -1,0 +1,48 @@
+id: F202
+slug: era4health-nationella-medfinansiarer-trials4health-och-andra-gemensamma-utlysnin
+fields:
+  - medicin-halsa
+funder: era4health-nationella-medfinansiarer
+name: Trials4Health och andra gemensamma utlysningar
+subject: Kliniska studier; prevention; translation
+eligibility: Behörighet styrs av call och deltagande nationella finansiärer.
+career_level: Disputerad; senior; konsortium
+geography: Internationellt
+amount: Varierar mellan utlysningar
+amount_type: Ej standardiserat
+duration: Varierar mellan utlysningar
+notes: Kontrollera att Sverige deltar i exakt den utlysning och ämnesdel som projektet avser.
+dates:
+  opens_text: Per transnationell utlysning
+  closes_text: Per transnationell utlysning
+  basis: 2026-utlysning identifierad
+  status: Okänd / per utlysning
+  opens_months: []
+  opens_precision: null
+  closes_months: []
+  closes_precision: null
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Senior
+    - Konsortium/organisation
+    - Alla disputerade
+  topics:
+    - Folkhälsa, arbetsliv och välfärd
+    - Klinisk forskning och behandlingsstudier
+  support_type: Projekt / drift
+  funder_type: EU / europeiskt partnerskap
+  geo_level: Europa
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K212
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-04-23
+evidence: []
+status_history: []

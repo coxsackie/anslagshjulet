@@ -1,0 +1,56 @@
+id: F184
+slug: region-vastmanland-karriarstod-ny-satsning
+fields:
+  - medicin-halsa
+funder: region-vastmanland
+name: Karriärstöd – ny satsning
+subject: Klinisk forskning; vård; hälsa
+eligibility: Karriär- och anknytningskrav enligt den nya utlysningen.
+career_level: Doktorand; disputerad enligt stödform
+geography: Västmanland
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Varierar mellan utlysningar
+notes: Inte etablerad årlig cykel ännu.
+dates:
+  opens_text: 2026; exakt öppning ej verifierad
+  closes_text: 31 oktober 2026
+  basis: Första omgången 2026
+  status: Senaste omgång passerad – nästa ej bekräftad
+  opens_months: []
+  opens_precision: null
+  closes_months:
+    - 10
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+  recurrence: irregular
+tags:
+  career:
+    - Doktorand
+    - Alla disputerade
+  topics:
+    - Öppet ämne inom medicin och hälsa
+    - Klinisk forskning och behandlingsstudier
+  support_type: Lön / karriär / stipendium
+  funder_type: Region / ALF
+  geo_level: Regional
+  profession_requirement: null
+  institutions: []
+  regions:
+    - vastmanland
+status: Aktiv
+sources:
+  - K184
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-03-18
+evidence:
+  - field: dates.recurrence
+    old: null
+    new: irregular
+    date: 2026-12-15
+    by: human
+    note: Godkänt av Fotis 2026-12-15. Ingen etablerad årlig utlysning; inga framtida händelser ska beräknas. Se anteckningen.
+status_history: []

@@ -1,0 +1,100 @@
+id: F038
+slug: cancerfonden-projekt
+fields:
+  - medicin-halsa
+funder: cancerfonden
+name: Projekt
+subject: Cancer
+eligibility: Projektledare med doktorsexamen minst 2 år; minst 20 % anställning vid svenskt lärosäte eller vårdgivare enligt riktlinjerna.
+career_level: Disputerad; etablerad
+geography: Sverige
+amount: 1 / 1,5 / 2 / 2,5 / 3 MSEK per år
+amount_type: Budgetnivåer
+duration: Vanligen 3 år
+notes: Valbara budgetnivåer; egen lön ingår inte i projektbidraget.
+dates:
+  opens_text: 3 mars 2027
+  closes_text: 15 april 2027
+  basis: Publicerad omgång 2027
+  status: Bekräftad kommande deadline
+  opens_months:
+    - 3
+  opens_precision: month
+  closes_months:
+    - 4
+  closes_precision: month
+  next_opening: 2027-03-03
+  next_deadline: 2027-04-15
+tags:
+  career:
+    - Etablerad
+    - Alla disputerade
+  topics:
+    - Cancer
+  support_type: Projekt / drift
+  funder_type: Insamlings- / patientorganisation
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K042
+  - K043
+  - K044
+source_status: Centrala villkor kontrollerade
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-02-01
+evidence:
+  - field: dates.opens_text
+    old: Vår; 2027 mars
+    new: 3 mars 2027
+    date: 2026-12-15
+    by: human
+    quote: "Medel för forskningsprojekt. Ansökningsperiod: 3 mars - 15 april 2027"
+    url: https://www.cancerfonden.se/forskning/for-forskare/sok-anslag-for-forskare
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+  - field: dates.next_opening
+    old: null
+    new: 2027-03-03
+    date: 2026-12-15
+    by: human
+    quote: "Medel för forskningsprojekt. Ansökningsperiod: 3 mars - 15 april 2027"
+    url: https://www.cancerfonden.se/forskning/for-forskare/sok-anslag-for-forskare
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+  - field: dates.closes_text
+    old: 16 april 2026; april 2027 anges utan exakt datum
+    new: 15 april 2027
+    date: 2026-12-15
+    by: human
+    quote: "Medel för forskningsprojekt. Ansökningsperiod: 3 mars - 15 april 2027"
+    url: https://www.cancerfonden.se/forskning/for-forskare/sok-anslag-for-forskare
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+  - field: dates.basis
+    old: 2026 deadline + preliminär 2027-period
+    new: Publicerad omgång 2027
+    date: 2026-12-15
+    by: human
+    quote: "Medel för forskningsprojekt. Ansökningsperiod: 3 mars - 15 april 2027"
+    url: https://www.cancerfonden.se/forskning/for-forskare/sok-anslag-for-forskare
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+  - field: dates.status
+    old: Senaste omgång passerad – nästa ej bekräftad
+    new: Bekräftad kommande deadline
+    date: 2026-12-15
+    by: human
+    quote: "Medel för forskningsprojekt. Ansökningsperiod: 3 mars - 15 april 2027"
+    url: https://www.cancerfonden.se/forskning/for-forskare/sok-anslag-for-forskare
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+  - field: dates.next_deadline
+    old: null
+    new: 2027-04-15
+    date: 2026-12-15
+    by: human
+    quote: "Medel för forskningsprojekt. Ansökningsperiod: 3 mars - 15 april 2027"
+    url: https://www.cancerfonden.se/forskning/for-forskare/sok-anslag-for-forskare
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+status_history:
+  - date: 2026-12-15
+    note: "Omgång 2026: stängde 16 april. Nästa omgång införd."

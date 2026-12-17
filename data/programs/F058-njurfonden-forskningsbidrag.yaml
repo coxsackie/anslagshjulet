@@ -1,0 +1,48 @@
+id: F058
+slug: njurfonden-forskningsbidrag
+fields:
+  - medicin-halsa
+funder: njurfonden
+name: Forskningsbidrag
+subject: Njursjukdom; njurtransplantation
+eligibility: Disputerad forskare eller doktorand med handledare; njurcancer omfattas inte.
+career_level: Doktorand via handledare; disputerad
+geography: Sverige
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: 1 år; högst 3 tilldelningar enligt villkor
+notes: Fonden publicerar total utdelning; detta är inte belopp per forskare.
+dates:
+  opens_text: Juni
+  closes_text: 30 september
+  basis: Datum gäller 2026; nästa omgång måste bekräftas
+  status: Återkommande period – ej bekräftad för nästa omgång
+  opens_months:
+    - 6
+  opens_precision: month
+  closes_months:
+    - 9
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Doktorand
+    - Alla disputerade
+  topics:
+    - Njure, mage och tarm
+  support_type: Projekt / drift
+  funder_type: Insamlings- / patientorganisation
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K058
+source_status: Primärkälla; vissa fält återstår
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-02-16
+evidence: []
+status_history: []

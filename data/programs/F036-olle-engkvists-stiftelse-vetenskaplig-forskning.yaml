@@ -1,0 +1,58 @@
+id: F036
+slug: olle-engkvists-stiftelse-vetenskaplig-forskning
+fields:
+  - medicin-halsa
+funder: olle-engkvists-stiftelse
+name: Vetenskaplig forskning
+subject: Grundforskning; medicin; hjärnans funktioner
+eligibility: Forskningsprojekt enligt stiftelsens anvisningar; nyfikenhetsdriven forskning prioriteras.
+career_level: Disputerad; etablerad
+geography: Sverige
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Varierar mellan utlysningar
+notes: Hög vetenskaplig risk kan vara meriterande.
+dates:
+  opens_text: Se ansökningssystemet
+  closes_text: Se ansökningssystemet
+  basis: Ingen tid verifierad
+  status: Okänd / per utlysning
+  opens_months: []
+  opens_precision: null
+  closes_months: []
+  closes_precision: null
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Etablerad
+    - Alla disputerade
+  topics: &a1
+    - Hjärna, nervsystem och demens
+    - Grundforskning och livsvetenskap
+    - Öppet ämne inom medicin och hälsa
+  support_type: Projekt / drift
+  funder_type: Privat stiftelse
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K039
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-04-23
+evidence:
+  - field: tags.topics
+    old:
+      - Hjärna, nervsystem och demens
+      - Grundforskning och livsvetenskap
+    new: *a1
+    date: 2026-12-15
+    by: human
+    quote: Stiftelsen har möjlighet att stödja alla typer av vetenskaplig forskning
+    url: https://oes.se/att-ansoka/ansokan-vetenskaplig-forskning/
+    note: "Godkänt av Fotis 2026-12-15. Ämnestagg tillagd: källan begränsar inte ämnet inom medicin."
+status_history: []

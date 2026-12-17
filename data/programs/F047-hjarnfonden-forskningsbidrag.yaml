@@ -1,0 +1,115 @@
+id: F047
+slug: hjarnfonden-forskningsbidrag
+fields:
+  - medicin-halsa
+funder: hjarnfonden
+name: Forskningsbidrag
+subject: Hjärnan; nervsystemet; psykiatri
+eligibility: Forskargrupper inom Hjärnfondens ämnesområden.
+career_level: Disputerad; etablerad
+geography: Sverige
+amount: 800 000–1 300 000 SEK/år
+amount_type: Publicerat intervall
+duration: 1–3 år
+notes: Besked om beviljade bidrag ges i juni 2027.
+dates:
+  opens_text: 18 januari 2027
+  closes_text: 15 februari 2027 kl. 17.00
+  basis: Publicerad omgång 2027
+  status: Bekräftad kommande deadline
+  opens_months:
+    - 1
+  opens_precision: month
+  closes_months:
+    - 2
+  closes_precision: month
+  next_opening: 2027-01-18
+  next_deadline: 2027-02-15
+tags:
+  career:
+    - Etablerad
+    - Alla disputerade
+  topics:
+    - Hjärna, nervsystem och demens
+    - Psykiatri, psykologi och beroende
+  support_type: Projekt / drift
+  funder_type: Insamlings- / patientorganisation
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K047
+source_status: Centrala villkor kontrollerade
+last_checked: 2026-12-16
+checked_by: agent
+next_check: 2027-01-18
+evidence:
+  - field: dates.opens_text
+    old: 19 januari
+    new: 18 januari 2027
+    date: 2026-12-16
+    by: human
+    quote: "ansökningsperioden för år 2027 pågår från den 18 januari till och med den 15 februari 2027."
+    url: https://www.hjarnfonden.se/forskning/for-forskare/
+    note: "Godkänt av Fotis 2026-12-16. Nästa omgång enligt finansiärens sida."
+  - field: dates.closes_text
+    old: 16 februari 2026
+    new: 15 februari 2027 kl. 17.00
+    date: 2026-12-16
+    by: human
+    quote: "Observera att sista ansökningsdag är den 15 februari kl. 17.00."
+    url: https://www.hjarnfonden.se/forskning/for-forskare/hjarnfondens-utlysning-av-forskningsbidrag/
+    note: "Godkänt av Fotis 2026-12-16. Nästa omgång enligt finansiärens sida."
+  - field: dates.basis
+    old: Datum gäller 2026; nästa omgång måste bekräftas
+    new: Publicerad omgång 2027
+    date: 2026-12-16
+    by: human
+    quote: "ansökningsperioden för år 2027 pågår från den 18 januari till och med den 15 februari 2027."
+    url: https://www.hjarnfonden.se/forskning/for-forskare/
+    note: "Godkänt av Fotis 2026-12-16. Nästa omgång enligt finansiärens sida."
+  - field: dates.status
+    old: Senaste omgång passerad – nästa ej bekräftad
+    new: Bekräftad kommande deadline
+    date: 2026-12-16
+    by: human
+    quote: "ansökningsperioden för år 2027 pågår från den 18 januari till och med den 15 februari 2027."
+    url: https://www.hjarnfonden.se/forskning/for-forskare/
+    note: "Godkänt av Fotis 2026-12-16. Nästa omgång enligt finansiärens sida."
+  - field: dates.next_opening
+    old: null
+    new: 2027-01-18
+    date: 2026-12-16
+    by: human
+    quote: "ansökningsperioden för år 2027 pågår från den 18 januari till och med den 15 februari 2027."
+    url: https://www.hjarnfonden.se/forskning/for-forskare/
+    note: "Godkänt av Fotis 2026-12-16. Nästa omgång enligt finansiärens sida."
+  - field: dates.next_deadline
+    old: null
+    new: 2027-02-15
+    date: 2026-12-16
+    by: human
+    quote: "ansökningsperioden för år 2027 pågår från den 18 januari till och med den 15 februari 2027."
+    url: https://www.hjarnfonden.se/forskning/for-forskare/
+    note: "Godkänt av Fotis 2026-12-16. Nästa omgång enligt finansiärens sida."
+  - field: notes
+    old: Nästa öppning anges till januari 2027; exakt datum behöver bekräftas.
+    new: Besked om beviljade bidrag ges i juni 2027.
+    date: 2026-12-16
+    by: human
+    quote: "Besked om beviljade bidrag ges i juni 2027."
+    url: https://www.hjarnfonden.se/forskning/for-forskare/
+    note: "Godkänt av Fotis 2026-12-16. Den gamla texten sade att datumet inte var bekräftat."
+  - field: amount
+    old: 600 000–1 000 000 SEK/år
+    new: 800 000–1 300 000 SEK/år
+    date: 2026-12-16
+    by: human
+    quote: Hjärnfondens forskningsbidrag uppgår vanligtvis till mellan 800 000 och 1 300 000 kronor per år och delas ut för ett, två eller tre år.
+    url: https://www.hjarnfonden.se/forskning/for-forskare/
+    note: Godkänt av Fotis 2026-12-16. Hittat av agenterna i torrkörningen.
+status_history:
+  - date: 2026-12-16
+    note: "Omgång 2026: stängde 16 februari. Nästa omgång införd."

@@ -1,0 +1,47 @@
+id: F153
+slug: anna-cederbergs-stiftelse-liu-resebidrag
+fields:
+  - medicin-halsa
+funder: anna-cederbergs-stiftelse-liu
+name: Resebidrag
+subject: Medicinsk forskning
+eligibility: Sökandekrav enligt lokal fakultetsanvisning.
+career_level: Doktorand; disputerad enligt villkor
+geography: Medicinsk fakultet; lokal hantering vid LiU
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Resa
+notes: Samma stiftelse kan administreras separat vid olika medicinska fakulteter.
+dates:
+  opens_text: Löpande
+  closes_text: Före resa
+  basis: Löpande ansökan enligt LiU
+  status: Löpande ansökan
+  opens_months: []
+  opens_precision: null
+  closes_months: []
+  closes_precision: null
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Doktorand
+    - Alla disputerade
+  topics:
+    - Öppet ämne inom medicin och hälsa
+  support_type: Resa / vistelse
+  funder_type: Lärosäte (lokala medel)
+  geo_level: Lokal / regional
+  profession_requirement: null
+  institutions:
+    - linkopings-universitet
+  regions: []
+status: Aktiv
+sources:
+  - K150
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-04-23
+evidence: []
+status_history: []

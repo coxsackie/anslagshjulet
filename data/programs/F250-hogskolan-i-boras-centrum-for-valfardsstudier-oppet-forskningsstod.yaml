@@ -1,0 +1,81 @@
+id: F250
+slug: hogskolan-i-boras-centrum-for-valfardsstudier-oppet-forskningsstod
+fields:
+  - medicin-halsa
+funder: hogskolan-i-boras-centrum-for-valfardsstudier
+name: Öppet forskningsstöd
+subject: Ledning, styrning och organisering av välfärden
+eligibility: Forskare vid Högskolan i Borås.
+career_level: Forskare
+geography: Högskolan i Borås
+amount: 750 000 SEK
+amount_type: Publicerat belopp
+duration: Avslutas senast 30 juni året efter projektstart
+notes: Används till en avgränsad analys- eller forskningsuppgift.
+dates:
+  opens_text: Februari; exakt datum ej verifierat
+  closes_text: April; exakt datum ej verifierat
+  basis: Årlig period enligt finansiären; kontrollera årets datum
+  status: Återkommande period – ej bekräftad för nästa omgång
+  opens_months:
+    - 2
+  opens_precision: month
+  closes_months:
+    - 4
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Alla disputerade
+  topics:
+    - Folkhälsa, arbetsliv och välfärd
+    - Vårdsystem och organisation
+  support_type: Projekt / drift
+  funder_type: Lärosäte (lokala medel)
+  geo_level: Lokal / regional
+  profession_requirement: null
+  institutions:
+    - hogskolan-i-boras
+  regions: []
+status: Aktiv
+sources:
+  - K153
+source_status: Primärkälla; vissa fält återstår
+last_checked: 2026-12-16
+checked_by: human
+next_check: 2027-01-15
+evidence:
+  - field: eligibility
+    old: null
+    new: Forskare vid Högskolan i Borås.
+    date: 2026-12-16
+    by: human
+    quote: "Centrum för välfärdsstudier (CVS) utlyser årligen ett öppet forskningsstöd som kan sökas av forskare vid Högskolan i Borås."
+    url: https://www.hb.se/forskning/forskningsportal/centrumbildningar/cvs---centrum-for-valfardsstudier/utlysningar/
+    note: "Godkänt av Fotis 2026-12-16. Nytt program."
+  - field: amount
+    old: null
+    new: 750 000 SEK
+    date: 2026-12-16
+    by: human
+    quote: "Forskningsstödet är på 750 000 kronor."
+    url: https://www.hb.se/forskning/forskningsportal/centrumbildningar/cvs---centrum-for-valfardsstudier/utlysningar/
+    note: "Godkänt av Fotis 2026-12-16. Nytt program."
+  - field: dates.opens_text
+    old: null
+    new: Februari; exakt datum ej verifierat
+    date: 2026-12-16
+    by: human
+    quote: "Den öppna utlysningen av forskningsstöd öppnar i februari och har sista datum för ansökan i april"
+    url: https://www.hb.se/forskning/forskningsportal/centrumbildningar/cvs---centrum-for-valfardsstudier/utlysningar/
+    note: "Godkänt av Fotis 2026-12-16. Nytt program."
+  - field: dates.closes_text
+    old: null
+    new: April; exakt datum ej verifierat
+    date: 2026-12-16
+    by: human
+    quote: "Den öppna utlysningen av forskningsstöd öppnar i februari och har sista datum för ansökan i april"
+    url: https://www.hb.se/forskning/forskningsportal/centrumbildningar/cvs---centrum-for-valfardsstudier/utlysningar/
+    note: "Godkänt av Fotis 2026-12-16. Nytt program."
+status_history: []

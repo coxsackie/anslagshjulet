@@ -1,0 +1,47 @@
+id: F010
+slug: forte-etableringsbidrag
+fields:
+  - medicin-halsa
+funder: forte
+name: Etableringsbidrag
+subject: Hälsa; arbetsliv; välfärd
+eligibility: Högst 3 år efter disputation; svensk anställning och minst 50 % forskningstid.
+career_level: Disputerad högst 3 år
+geography: Sverige
+amount: Högst 2 500 000 SEK/2 år eller 3 750 000 SEK/3 år
+amount_type: Tak
+duration: 2–3 år
+notes: Avräkningsbar tid kan påverka behörigheten.
+dates:
+  opens_text: 22 januari
+  closes_text: 19 mars
+  basis: Datum gäller 2026; nästa omgång måste bekräftas
+  status: Återkommande period – ej bekräftad för nästa omgång
+  opens_months:
+    - 1
+  opens_precision: month
+  closes_months:
+    - 3
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Postdok
+  topics:
+    - Folkhälsa, arbetsliv och välfärd
+  support_type: Lön / karriär / stipendium
+  funder_type: Statlig finansiär
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K009
+source_status: Centrala villkor kontrollerade
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2026-12-10
+evidence: []
+status_history: []

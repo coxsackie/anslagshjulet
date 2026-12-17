@@ -1,0 +1,98 @@
+id: F124
+slug: ruth-och-richard-julins-stiftelse-medicinsk-forskning
+fields:
+  - medicin-halsa
+funder: ruth-och-richard-julins-stiftelse
+name: Medicinsk forskning
+subject: Medicin
+eligibility: Disputerad eller doktorand som väntas disputera samma kalenderår; yngre prioriteras.
+career_level: Doktorand i slutskede; disputerad
+geography: Svensk medicinsk fakultet
+amount: 100 000–150 000 SEK
+amount_type: Publicerat normalintervall
+duration: Enligt beslut
+notes: Administreras av KI men omfattar även andra svenska medicinska fakulteter.
+dates:
+  opens_text: 5 januari 2027
+  closes_text: 19 januari 2027 kl. 14.00
+  basis: Publicerad omgång 2027
+  status: Bekräftad kommande deadline
+  opens_months:
+    - 1
+  opens_precision: month
+  closes_months:
+    - 1
+  closes_precision: month
+  next_opening: 2027-01-05
+  next_deadline: 2027-01-19
+tags:
+  career:
+    - Doktorand
+    - Alla disputerade
+  topics:
+    - Öppet ämne inom medicin och hälsa
+  support_type: Projekt / drift
+  funder_type: Privat stiftelse
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K130
+source_status: Centrala villkor kontrollerade
+last_checked: 2026-12-16
+checked_by: agent
+next_check: 2027-06-17
+evidence:
+  - field: dates.opens_text
+    old: 6 januari
+    new: 5 januari 2027
+    date: 2026-12-16
+    by: human
+    quote: Formuläret finns tillgänglig i KI Prisma under ansökningsperioden, 5 – 19 januari 2027. Ansökan öppnar klockan 10.00 den 5 januari och stänger klockan 14.00 den 19 januari
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/ruth-och-richard-julins-stiftelse
+    note: Godkänt av Fotis 2026-12-16. Hittat av agenterna i torrkörningen.
+  - field: dates.closes_text
+    old: 20 januari
+    new: 19 januari 2027 kl. 14.00
+    date: 2026-12-16
+    by: human
+    quote: Formuläret finns tillgänglig i KI Prisma under ansökningsperioden, 5 – 19 januari 2027. Ansökan öppnar klockan 10.00 den 5 januari och stänger klockan 14.00 den 19 januari
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/ruth-och-richard-julins-stiftelse
+    note: Godkänt av Fotis 2026-12-16. Hittat av agenterna i torrkörningen.
+  - field: dates.basis
+    old: Datum gäller 2026; nästa omgång måste bekräftas
+    new: Publicerad omgång 2027
+    date: 2026-12-16
+    by: human
+    quote: Formuläret finns tillgänglig i KI Prisma under ansökningsperioden, 5 – 19 januari 2027. Ansökan öppnar klockan 10.00 den 5 januari och stänger klockan 14.00 den 19 januari
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/ruth-och-richard-julins-stiftelse
+    note: Godkänt av Fotis 2026-12-16. Hittat av agenterna i torrkörningen.
+  - field: dates.status
+    old: Återkommande period – ej bekräftad för nästa omgång
+    new: Bekräftad kommande deadline
+    date: 2026-12-16
+    by: human
+    quote: Formuläret finns tillgänglig i KI Prisma under ansökningsperioden, 5 – 19 januari 2027. Ansökan öppnar klockan 10.00 den 5 januari och stänger klockan 14.00 den 19 januari
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/ruth-och-richard-julins-stiftelse
+    note: Godkänt av Fotis 2026-12-16. Hittat av agenterna i torrkörningen.
+  - field: dates.next_opening
+    old: null
+    new: 2027-01-05
+    date: 2026-12-16
+    by: human
+    quote: Formuläret finns tillgänglig i KI Prisma under ansökningsperioden, 5 – 19 januari 2027. Ansökan öppnar klockan 10.00 den 5 januari och stänger klockan 14.00 den 19 januari
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/ruth-och-richard-julins-stiftelse
+    note: Godkänt av Fotis 2026-12-16. Hittat av agenterna i torrkörningen.
+  - field: dates.next_deadline
+    old: null
+    new: 2027-01-19
+    date: 2026-12-16
+    by: human
+    quote: Formuläret finns tillgänglig i KI Prisma under ansökningsperioden, 5 – 19 januari 2027. Ansökan öppnar klockan 10.00 den 5 januari och stänger klockan 14.00 den 19 januari
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/ruth-och-richard-julins-stiftelse
+    note: Godkänt av Fotis 2026-12-16. Hittat av agenterna i torrkörningen.
+status_history:
+  - date: 2026-12-16
+    note: "Omgång 2026: 6–20 januari. Nästa omgång införd."

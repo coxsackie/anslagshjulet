@@ -1,0 +1,292 @@
+---
+import CalendarLinks from '../../components/CalendarLinks.astro';
+import YearLine from '../../components/YearLine.astro';
+import Base from '../../layouts/Base.astro';
+import { eventsOf } from '../../lib/events.ts';
+import { loadDataset } from '../../lib/data.ts';
+import { amountType, buildAllRows, buildRows, careerLabel, type Row } from '../../lib/listing.ts';
+import { dateStatusOf, daysText, shortDate, todayInSweden, URGENT_DAYS } from '../../lib/schedule.ts';
+import type { Source } from '../../lib/schema.ts';
+import { similarTo } from '../../lib/similar.ts';
+import { loadVocabulary } from '../../lib/vocabulary.ts';
+import { isOutdated, yearPlan } from '../../lib/year.ts';
+
+interface Props {
+  row: Row;
+  sources: Source[];
+  places: { href: string; name: string }[];
+  similar: Row[];
+  today: string;
+}
+
+export function getStaticPaths() {
+  const data = loadDataset();
+  const vocabulary = loadVocabulary();
+  const today = todayInSweden();
+  const listed = buildRows(data, vocabulary, today);
+  const sources = new Map(data.sources.map((s) => [s.id, s]));
+  const institutions = new Map(data.institutions.map((x) => [x.id, { href: `larosate/${x.id}`, name: x.name }]));
+  const regions = new Map(data.regions.map((x) => [x.id, { href: `region/${x.id}`, name: x.name }]));
+
+  return buildAllRows(data, vocabulary, today).map((row) => ({
+    params: { slug: row.program.slug },
+    props: {
+      row, today,
+      sources: row.program.sources.map((id) => sources.get(id)!),
+      places: [...row.program.tags.institutions.map((id) => institutions.get(id)!), ...row.program.tags.regions.map((id) => regions.get(id)!)],
+      similar: similarTo(row, listed, vocabulary),
+    } satisfies Props,
+  }));
+}
+
+const { row, sources, places, similar, today } = Astro.props;
+const { program: p, funder, schedule: { opens, closes }, badges } = row;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const vocabulary = loadVocabulary();
+const capital = (text: string) => text[0].toUpperCase() + text.slice(1);
+const host = (url: string) => new URL(url).hostname.replace(/^www\./, '');
+
+const badgeTags = vocabulary.career_tags.filter((t) => t.kind === 'badge').map((t) => t.value);
+const career = p.tags.career.filter((t) => !badgeTags.includes(t));
+const ended = p.status === 'Avslutad';
+const paused = p.status === 'Pausad';
+const dateStatus = dateStatusOf(p, today);
+const plan = yearPlan(p, today);
+const unconfirmed = plan?.open.some((s) => !s.confirmed);
+const events = eventsOf(p, today);
+const attention = vocabulary.attention.find((a) => a.value === p.attention);
+const planned = p.next_check < today ? 'nästa kontroll var planerad till' : 'nästa kontroll';
+
+// En ändring i flera fält med samma citat visas en gång.
+const quotes = [...new Map(p.evidence.filter((e) => e.quote && e.url).map((e) => [`${e.quote}|${e.url}|${e.date}`, e])).values()];
+const changedBy = { agent: 'Uppdaterad automatiskt' } as Record<string, string>;
+
+const facts = [
+  ['Belopp', p.amount, amountType(p)],
+  ['Bidragsperiod', p.duration],
+  ['Karriärsteg', p.career_level],
+  ['Geografi', p.geography],
+];
+const details = [
+  ['Ämne', p.subject],
+  ['Stödform', p.tags.support_type],
+  ['Finansiärstyp', p.tags.funder_type],
+  ['Geografisk nivå', p.tags.geo_level],
+  ['Programstatus', p.status],
+].filter(([, value]) => value);
+
+const structured = {
+  '@context': 'https://schema.org',
+  '@type': 'MonetaryGrant',
+  identifier: p.id,
+  name: p.name,
+  description: p.eligibility,
+  url: new URL(Astro.url.pathname, Astro.site).href,
+  sameAs: sources[0].url,
+  funder: { '@type': 'Organization', name: funder },
+};
+---
+<Base
+  title={`${p.name} – ${funder} – Anslagshjulet`}
+  description={`${p.name} från ${funder}: vem som kan söka, belopp och när ansökan öppnar och stänger. Ämne: ${p.subject}.`}
+  structured={structured}
+>
+  <div class="wrap page">
+    <nav aria-label="Brödsmulor" class="crumbs">
+      <a href={`${base}/program`}>Alla program</a><span aria-hidden="true">/</span><span aria-current="page">{p.name}</span>
+    </nav>
+
+    <div class="columns">
+      <article>
+        <header>
+          <p class="eyebrow"><a href={`${base}/finansiar/${p.funder}`}>{funder}</a> · {p.id}</p>
+          <h1>{p.name}</h1>
+          <ul class="tags" role="list">
+            {career.map((t) => <li class="dark">{careerLabel(t, vocabulary)}</li>)}
+            {badges.map((t) => <li class="check">{t}</li>)}
+            {p.tags.topics.map((t) => <li>{t}</li>)}
+            <li>{p.tags.support_type}</li>
+          </ul>
+        </header>
+
+        <a class="button narrow" href={sources[0].url} rel="noopener">Läs mer på {host(sources[0].url)}</a>
+
+        {ended && <p class="notice"><strong>Programmet är avslutat.</strong> Sidan finns kvar så att gamla länkar fungerar. Uppgifterna uppdateras inte.</p>}
+        {paused && <p class="notice"><strong>Programmet är pausat.</strong> Det går inte att söka just nu.</p>}
+        {!ended && attention && <p class="notice"><strong>{attention.label}</strong> {attention.text}</p>}
+        {!ended && isOutdated(p.last_checked, today) && (
+          <p class="notice"><strong>Uppgifterna kan vara inaktuella.</strong> De kontrollerades senast {shortDate(p.last_checked)}, för mer än tolv månader sedan.</p>
+        )}
+
+        <dl class="facts">
+          {facts.map(([label, value, type]) => <div><dt>{label}{type && ` · ${type}`}</dt><dd>{value}</dd></div>)}
+        </dl>
+
+        <section>
+          <h2>Vem kan söka?</h2>
+          <p class="prose">{p.eligibility}</p>
+          {p.notes && <p class="prose"><strong>Bra att veta:</strong> {p.notes}</p>}
+        </section>
+
+        <section>
+          <div class="heading">
+            <h2>Ansökningsåret</h2>
+            {!ended && dateStatus !== closes.text && <p class="status">{dateStatus}</p>}
+          </div>
+          {plan && <YearLine plan={plan} today={today} />}
+          {!ended && (
+            <ul class="steps" role="list">
+              {plan?.prepareText && <li class="green">Börja förbereda {plan.prepareText} <span>(beräknat)</span></li>}
+              {opens && <li>{capital(opens.text)}</li>}
+              {closes.kind === 'confirmed'
+                ? <li class:list={{ urgent: closes.daysLeft! <= URGENT_DAYS }}>Sista dag {closes.text} <span>({daysText(closes.daysLeft!)})</span></li>
+                : <li>{closes.text === 'Ej verifierat' ? 'Sista dag: ej verifierat' : capital(closes.text)}</li>}
+              {plan && <li class="now">I dag {shortDate(today)}</li>}
+            </ul>
+          )}
+          {unconfirmed && <p class="hint">Streckad ruta betyder att tiden inte är bekräftad.</p>}
+          <dl class="rows">
+            <div><dt>Öppnar enligt uppgift</dt><dd>{p.dates.opens_text}</dd></div>
+            <div><dt>Stänger enligt uppgift</dt><dd>{p.dates.closes_text}</dd></div>
+            <div><dt>Underlag</dt><dd>{p.dates.basis}</dd></div>
+          </dl>
+        </section>
+
+        {p.status_history.length > 0 && (
+          <section>
+            <h2>Historik</h2>
+            <dl class="rows">{p.status_history.map((h) => <div><dt>{shortDate(h.date)}</dt><dd>{h.note}</dd></div>)}</dl>
+          </section>
+        )}
+
+        <section>
+          <h2>Mer om programmet</h2>
+          <dl class="rows">
+            {details.map(([label, value]) => <div><dt>{label}</dt><dd>{value}</dd></div>)}
+            {places.length > 0 && <div><dt>Lärosäte eller region</dt><dd class="places">{places.map((x) => <a href={`${base}/${x.href}`}>{x.name}</a>)}</dd></div>}
+          </dl>
+        </section>
+
+        {similar.length > 0 && (
+          <section>
+            <h2>Liknande program</h2>
+            <ul class="similar" role="list">
+              {similar.map((s) => (
+                <li><a href={`${base}/program/${s.program.slug}`}>{s.program.name}</a><p>{s.funder}</p><p>{s.program.career_level}</p></li>
+              ))}
+            </ul>
+          </section>
+        )}
+      </article>
+
+      <aside aria-label="Källa och status">
+        <a class="button wide" href={sources[0].url} rel="noopener">Läs mer på {host(sources[0].url)}</a>
+        {events.length > 0 && (
+          <details class="calendar">
+            <summary>Lägg i min kalender</summary>
+            <ul class="events" role="list">{events.map((e) => <li><span>{shortDate(e.date)}</span> {e.label}</li>)}</ul>
+            <p class="hint">Vid prenumeration uppdateras datumen av sig själva.</p>
+            <div><CalendarLinks path={`${base}/program/${p.slug}.ics`} /></div>
+          </details>
+        )}
+        <div class="box">
+          <h2 class="eyebrow">Källa och status</h2>
+          <ul role="list">{sources.map((s) => <li><a href={s.url} rel="noopener">{s.title}</a></li>)}</ul>
+          <p>{p.source_status}</p>
+          <p>Senast kontrollerad {shortDate(p.last_checked)}, {planned} {shortDate(p.next_check)}.</p>
+          {quotes.length > 0 && (
+            <details>
+              <summary>Ändringar med citat från källan ({quotes.length})</summary>
+              {quotes.map((e) => (
+                <figure>
+                  <figcaption>{changedBy[e.by] ?? 'Uppdaterad'} {shortDate(e.date)}</figcaption>
+                  <blockquote cite={e.url}>{e.quote}</blockquote>
+                  <a href={e.url} rel="noopener">{host(e.url!)}</a>
+                </figure>
+              ))}
+            </details>
+          )}
+          <a class="report" href={`${base}/tyck-till?program=${p.id}`}>Rapportera fel</a>
+        </div>
+        <p class="hint">
+          Uppgifterna kan vara ofullständiga eller inaktuella. Kontrollera alltid aktuell utlysning hos finansiären och ditt
+          lärosätes interna tidsfrister. Vi tar inget ansvar för beslut som fattas utifrån sajten.
+        </p>
+      </aside>
+    </div>
+  </div>
+</Base>
+
+<style>
+  .page { padding-block: 24px 64px; overflow-wrap: anywhere; }
+  .crumbs { display: flex; flex-wrap: wrap; align-items: center; gap: 0 8px; margin-bottom: 24px; font-size: 0.875rem; color: var(--text-muted); }
+  .crumbs a { display: inline-flex; align-items: center; min-height: 44px; }
+  .columns { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 48px; align-items: start; }
+  article, section, aside { display: flex; flex-direction: column; min-width: 0; }
+  article { gap: 40px; }
+  section { gap: 14px; }
+  aside { gap: 16px; }
+
+  h1 { margin-block: 12px 18px; font-size: clamp(2.25rem, 5vw, 3.5rem); line-height: 1.04; overflow-wrap: break-word; hyphens: auto; hyphenate-limit-chars: 16 6 6; -webkit-hyphenate-limit-before: 8; -webkit-hyphenate-limit-after: 8; }
+  h2 { font-size: 1.5rem; }
+  ul { list-style: none; margin: 0; padding: 0; }
+  dl, dd, figure, blockquote { margin: 0; }
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; font-size: 0.875rem; }
+  .tags li { padding: 5px 12px; border: 1px solid var(--border); border-radius: 999px; }
+  .tags .dark { background: var(--text); border-color: var(--text); color: var(--surface); }
+  .tags .check { border-color: var(--urgent); color: var(--urgent); }
+  .notice { padding: 16px 20px; border: 1px solid var(--urgent); background: var(--surface); }
+
+  .facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 32px; border-top: 1px solid var(--text); }
+  .facts div { padding-block: 16px; border-bottom: 1px solid var(--line); }
+  .facts dt { margin-bottom: 4px; font-family: var(--font-mono); font-size: 0.75rem; text-transform: uppercase; color: var(--text-muted); }
+  .facts dd { font-size: 1.0625rem; font-weight: 600; }
+  .prose { max-width: 680px; font-size: 1.0625rem; line-height: 1.6; }
+
+  .heading { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 20px; }
+  .status { font-size: 0.875rem; color: var(--text-secondary); }
+  .steps { display: flex; flex-wrap: wrap; gap: 6px 28px; font-family: var(--font-mono); font-size: 0.875rem; }
+  .steps .green { color: var(--green); }
+  .steps .urgent, .steps .now { color: var(--urgent); }
+  .hint { font-size: 0.8125rem; line-height: 1.55; color: var(--text-muted); }
+  .rows { border-top: 1px solid var(--line); font-size: 0.9375rem; }
+  .rows div { display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 2px 20px; padding-block: 10px; border-bottom: 1px solid var(--line); }
+  .rows dt { color: var(--text-muted); }
+
+  .places { display: flex; flex-wrap: wrap; gap: 4px 16px; }
+
+  .similar { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); column-gap: 24px; border-top: 1px solid var(--border); }
+  .similar li { padding-block: 16px; border-bottom: 1px solid var(--border); font-size: 0.875rem; color: var(--text-secondary); }
+  .similar a { display: inline-block; padding-block: 4px; font-size: 1rem; font-weight: 600; color: var(--text); }
+
+  .button { display: flex; align-items: center; justify-content: center; min-height: 48px; padding: 8px 18px; border-radius: 10px; background: var(--accent); color: var(--surface); font-weight: 600; text-align: center; text-decoration: none; }
+  .button:hover { background: var(--urgent); color: var(--surface); }
+  .button.narrow { display: none; }
+  .calendar { border: 1px solid var(--text); border-radius: 10px; }
+  .calendar summary { display: flex; align-items: center; justify-content: center; min-height: 46px; font-weight: 600; list-style: none; }
+  .calendar summary::-webkit-details-marker { display: none; }
+  .calendar[open] summary { border-bottom: 1px solid var(--line); }
+  .calendar > :not(summary) { margin: 14px 18px; }
+  .events { display: flex; flex-direction: column; gap: 8px; font-size: 0.875rem; }
+  .events span { display: block; font-family: var(--font-mono); font-size: 0.8125rem; color: var(--green); }
+  .box { display: flex; flex-direction: column; gap: 12px; padding: 20px; border: 1px solid var(--line); background: var(--surface); font-size: 0.875rem; }
+  .box .eyebrow { font-family: var(--font-mono); font-weight: 400; font-size: 0.75rem; letter-spacing: 0.04em; }
+  .box ul { display: flex; flex-direction: column; gap: 10px; }
+  summary { padding-block: 10px; cursor: pointer; }
+  figure { padding-block: 12px; border-top: 1px solid var(--line); }
+  figcaption { color: var(--text-muted); }
+  blockquote { margin-block: 4px; }
+  blockquote::before { content: '”'; }
+  blockquote::after { content: '”'; }
+  .report { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; border: 1px solid var(--text); border-radius: 10px; text-decoration: none; }
+
+  @media (max-width: 900px) {
+    .columns { grid-template-columns: minmax(0, 1fr); gap: 40px; }
+    .button.narrow { display: flex; }
+    .button.wide { display: none; }
+    article { gap: 32px; }
+  }
+  @media (max-width: 560px) {
+    .facts, .rows div { grid-template-columns: minmax(0, 1fr); }
+  }
+</style>

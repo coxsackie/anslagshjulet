@@ -1,0 +1,98 @@
+id: F015
+slug: formas-karriarstod-tidigt-i-karriaren
+fields:
+  - medicin-halsa
+funder: formas
+name: Karriärstöd tidigt i karriären
+subject: Miljörelaterad hälsa; livsmedel; hållbart samhälle
+eligibility: Forskningsprojekt måste ligga inom miljö, areella näringar eller samhällsbyggande.
+career_level: Disputerad 0–3 eller 4–7 år
+geography: Sverige
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Varierar mellan utlysningar
+notes: Medicin är relevant endast när projektet ryms inom Formas ansvarsområden.
+dates:
+  opens_text: 26 januari 2027
+  closes_text: 9 mars 2027
+  basis: Publicerad omgång 2027
+  status: Bekräftad kommande deadline
+  opens_months:
+    - 1
+  opens_precision: month
+  closes_months:
+    - 3
+  closes_precision: month
+  next_opening: 2027-01-26
+  next_deadline: 2027-03-09
+tags:
+  career:
+    - Postdok
+    - Tidig forskare
+  topics:
+    - Folkhälsa, arbetsliv och välfärd
+  support_type: Lön / karriär / stipendium
+  funder_type: Statlig finansiär
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K014
+source_status: Delvis kontrollerad
+last_checked: 2026-12-16
+checked_by: agent
+next_check: 2026-12-29
+evidence:
+  - field: dates.opens_text
+    old: 20 januari
+    new: 26 januari 2027
+    date: 2026-12-16
+    by: human
+    quote: 2027 års utlysning kommer öppna 26 januari 2027, och stänger 9 mars 2027.
+    url: https://formas.se/soka-finansiering/olika-typer-av-finansiering/karriarstod-for-forskare-tidigt-i-karriaren.html
+    note: Godkänt av Fotis 2026-12-16. Hittat av agenterna i torrkörningen.
+  - field: dates.closes_text
+    old: 4 mars
+    new: 9 mars 2027
+    date: 2026-12-16
+    by: human
+    quote: 2027 års utlysning kommer öppna 26 januari 2027, och stänger 9 mars 2027.
+    url: https://formas.se/soka-finansiering/olika-typer-av-finansiering/karriarstod-for-forskare-tidigt-i-karriaren.html
+    note: Godkänt av Fotis 2026-12-16. Hittat av agenterna i torrkörningen.
+  - field: dates.basis
+    old: Datum gäller 2026; nästa omgång måste bekräftas
+    new: Publicerad omgång 2027
+    date: 2026-12-16
+    by: human
+    quote: 2027 års utlysning kommer öppna 26 januari 2027, och stänger 9 mars 2027.
+    url: https://formas.se/soka-finansiering/olika-typer-av-finansiering/karriarstod-for-forskare-tidigt-i-karriaren.html
+    note: Godkänt av Fotis 2026-12-16. Hittat av agenterna i torrkörningen.
+  - field: dates.status
+    old: Återkommande period – ej bekräftad för nästa omgång
+    new: Bekräftad kommande deadline
+    date: 2026-12-16
+    by: human
+    quote: 2027 års utlysning kommer öppna 26 januari 2027, och stänger 9 mars 2027.
+    url: https://formas.se/soka-finansiering/olika-typer-av-finansiering/karriarstod-for-forskare-tidigt-i-karriaren.html
+    note: Godkänt av Fotis 2026-12-16. Hittat av agenterna i torrkörningen.
+  - field: dates.next_opening
+    old: null
+    new: 2027-01-26
+    date: 2026-12-16
+    by: human
+    quote: 2027 års utlysning kommer öppna 26 januari 2027, och stänger 9 mars 2027.
+    url: https://formas.se/soka-finansiering/olika-typer-av-finansiering/karriarstod-for-forskare-tidigt-i-karriaren.html
+    note: Godkänt av Fotis 2026-12-16. Hittat av agenterna i torrkörningen.
+  - field: dates.next_deadline
+    old: null
+    new: 2027-03-09
+    date: 2026-12-16
+    by: human
+    quote: 2027 års utlysning kommer öppna 26 januari 2027, och stänger 9 mars 2027.
+    url: https://formas.se/soka-finansiering/olika-typer-av-finansiering/karriarstod-for-forskare-tidigt-i-karriaren.html
+    note: Godkänt av Fotis 2026-12-16. Hittat av agenterna i torrkörningen.
+status_history:
+  - date: 2026-12-16
+    note: "Omgång 2026: 20 januari–4 mars. Nästa omgång införd."

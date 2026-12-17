@@ -1,0 +1,55 @@
+id: F119
+slug: maj-och-lennart-lindgrens-stiftelse-medicinhistorisk-forskning
+fields:
+  - medicin-halsa
+funder: maj-och-lennart-lindgrens-stiftelse
+name: Medicinhistorisk forskning
+subject: Medicinhistoria
+eligibility: Medicinhistoriskt forskningsprojekt; exakt anknytningskrav enligt anvisningarna.
+career_level: Forskare
+geography: KI administrerar
+amount: 50 000–130 000 SEK
+amount_type: Publicerat normalintervall
+duration: Enligt beslut
+notes: Inte begränsad till laboratorie- eller kliniska studier.
+dates:
+  opens_text: Ej verifierat
+  closes_text: 15 september 2026
+  basis: Datum gäller 2026; nästa omgång måste bekräftas
+  status: Senaste omgång passerad – nästa ej bekräftad
+  opens_months: []
+  opens_precision: null
+  closes_months:
+    - 9
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Alla disputerade
+  topics:
+    - Övrigt / se ämne
+  support_type: Projekt / drift
+  funder_type: Privat stiftelse
+  geo_level: Lokal / regional
+  profession_requirement: null
+  institutions: &a1 []
+  regions: []
+status: Aktiv
+sources:
+  - K125
+source_status: Primärkälla; vissa fält återstår
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-02-16
+evidence:
+  - field: tags.institutions
+    old:
+      - karolinska-institutet
+    new: *a1
+    date: 2026-12-15
+    by: human
+    quote: Forskare inom medicinhistoria.
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/maj-och-lennart-lindgrens-stiftelse-for-medicinhistorisk-forskning
+    note: Godkänt av Fotis 2026-12-15. KI administrerar; källan kräver ingen anknytning till KI.
+status_history: []

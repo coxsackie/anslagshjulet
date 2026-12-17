@@ -1,0 +1,129 @@
+id: F123
+slug: karolinska-institutets-stiftelse-for-virusforskning-forsknings-resebidrag-via-ki
+fields:
+  - medicin-halsa
+funder: karolinska-institutets-stiftelse-for-virusforskning
+name: Forsknings-/resebidrag via KI
+subject: Virologi
+eligibility: KI-doktorand eller yngre disputerad; doktorander och mycket tidiga postdoktorer prioriteras.
+career_level: Doktorand; disputerad högst 7 år
+geography: Karolinska Institutet
+amount: 50 000–100 000 SEK
+amount_type: Publicerat normalintervall
+duration: Enligt beslut
+notes: Projekt och forskningsresor kan stödjas.
+dates:
+  opens_text: 5 januari 2027
+  closes_text: 19 januari 2027 kl. 14
+  basis: Publicerad omgång 2027
+  status: Bekräftad kommande deadline
+  opens_months: &a1
+    - 1
+  opens_precision: month
+  closes_months: &a2
+    - 1
+  closes_precision: month
+  next_opening: 2027-01-05
+  next_deadline: 2027-01-19
+tags:
+  career:
+    - Doktorand
+    - Tidig forskare
+  topics:
+    - Infektion, immunologi och allergi
+  support_type: Resa / vistelse
+  funder_type: Lärosäte (lokala medel)
+  geo_level: Lokal / regional
+  profession_requirement: null
+  institutions:
+    - karolinska-institutet
+  regions: []
+status: Aktiv
+sources:
+  - K129
+source_status: Primärkälla; vissa fält återstår
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-04-23
+evidence:
+  - field: dates.opens_text
+    old: Se årets utlysning
+    new: 5 januari 2027
+    date: 2026-12-15
+    by: human
+    quote: 5 – 19 januari 2027. Ansökan öppnar klockan 10.00 den 5 januari och stänger klockan 14.00 den 19 januari
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/karolinska-institutets-stiftelse-for-virusforskning
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+  - field: dates.opens_months
+    old: []
+    new: *a1
+    date: 2026-12-15
+    by: human
+    quote: 5 – 19 januari 2027. Ansökan öppnar klockan 10.00 den 5 januari och stänger klockan 14.00 den 19 januari
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/karolinska-institutets-stiftelse-for-virusforskning
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+  - field: dates.opens_precision
+    old: null
+    new: month
+    date: 2026-12-15
+    by: human
+    quote: 5 – 19 januari 2027. Ansökan öppnar klockan 10.00 den 5 januari och stänger klockan 14.00 den 19 januari
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/karolinska-institutets-stiftelse-for-virusforskning
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+  - field: dates.next_opening
+    old: null
+    new: 2027-01-05
+    date: 2026-12-15
+    by: human
+    quote: 5 – 19 januari 2027. Ansökan öppnar klockan 10.00 den 5 januari och stänger klockan 14.00 den 19 januari
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/karolinska-institutets-stiftelse-for-virusforskning
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+  - field: dates.closes_text
+    old: Se årets utlysning
+    new: 19 januari 2027 kl. 14
+    date: 2026-12-15
+    by: human
+    quote: 5 – 19 januari 2027. Ansökan öppnar klockan 10.00 den 5 januari och stänger klockan 14.00 den 19 januari
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/karolinska-institutets-stiftelse-for-virusforskning
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+  - field: dates.basis
+    old: Datum gäller 2026; nästa omgång måste bekräftas
+    new: Publicerad omgång 2027
+    date: 2026-12-15
+    by: human
+    quote: 5 – 19 januari 2027. Ansökan öppnar klockan 10.00 den 5 januari och stänger klockan 14.00 den 19 januari
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/karolinska-institutets-stiftelse-for-virusforskning
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+  - field: dates.status
+    old: Okänd / per utlysning
+    new: Bekräftad kommande deadline
+    date: 2026-12-15
+    by: human
+    quote: 5 – 19 januari 2027. Ansökan öppnar klockan 10.00 den 5 januari och stänger klockan 14.00 den 19 januari
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/karolinska-institutets-stiftelse-for-virusforskning
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+  - field: dates.closes_months
+    old: []
+    new: *a2
+    date: 2026-12-15
+    by: human
+    quote: 5 – 19 januari 2027. Ansökan öppnar klockan 10.00 den 5 januari och stänger klockan 14.00 den 19 januari
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/karolinska-institutets-stiftelse-for-virusforskning
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+  - field: dates.closes_precision
+    old: null
+    new: month
+    date: 2026-12-15
+    by: human
+    quote: 5 – 19 januari 2027. Ansökan öppnar klockan 10.00 den 5 januari och stänger klockan 14.00 den 19 januari
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/karolinska-institutets-stiftelse-for-virusforskning
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+  - field: dates.next_deadline
+    old: null
+    new: 2027-01-19
+    date: 2026-12-15
+    by: human
+    quote: 5 – 19 januari 2027. Ansökan öppnar klockan 10.00 den 5 januari och stänger klockan 14.00 den 19 januari
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/karolinska-institutets-stiftelse-for-virusforskning
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+status_history: []

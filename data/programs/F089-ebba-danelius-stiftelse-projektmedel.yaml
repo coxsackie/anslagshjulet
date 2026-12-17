@@ -1,0 +1,48 @@
+id: F089
+slug: ebba-danelius-stiftelse-projektmedel
+fields:
+  - medicin-halsa
+funder: ebba-danelius-stiftelse
+name: Projektmedel
+subject: Barns och ungas hälsa; omvårdnad
+eligibility: Exakta professions- och projektkrav enligt anvisningarna.
+career_level: Sjuksköterska; forskare
+geography: Sverige
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Projekt
+notes: Administreras via Svensk sjuksköterskeförening.
+dates:
+  opens_text: Ej verifierat
+  closes_text: 15 oktober 2026 kl. 14
+  basis: Datum gäller 2026; nästa omgång måste bekräftas
+  status: Senaste omgång passerad – nästa ej bekräftad
+  opens_months: []
+  opens_precision: null
+  closes_months:
+    - 10
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Vårdprofession
+    - Alla disputerade
+  topics:
+    - Barn och unga
+    - Omvårdnad och vårdvetenskap
+  support_type: Projekt / drift
+  funder_type: Privat stiftelse
+  geo_level: Nationell
+  profession_requirement: unclear
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K095
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-03-18
+evidence: []
+status_history: []

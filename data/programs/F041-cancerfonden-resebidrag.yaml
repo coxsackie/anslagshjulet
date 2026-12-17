@@ -1,0 +1,47 @@
+id: F041
+slug: cancerfonden-resebidrag
+fields:
+  - medicin-halsa
+funder: cancerfonden
+name: Resebidrag
+subject: Cancer
+eligibility: Deltagare i projekt med finansiering från Cancerfonden enligt riktlinjerna.
+career_level: Doktorand; postdok; disputerad
+geography: Sverige + forskningsresa
+amount: Kostnadsbaserat
+amount_type: Ej standardiserat
+duration: Resa
+notes: Kongress och forskningsvistelse kan ha olika villkor.
+dates:
+  opens_text: Löpande
+  closes_text: Före resa enligt villkor
+  basis: Löpande ansökan
+  status: Löpande ansökan
+  opens_months: []
+  opens_precision: null
+  closes_months: []
+  closes_precision: null
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Doktorand
+    - Postdok
+    - Alla disputerade
+  topics:
+    - Cancer
+  support_type: Resa / vistelse
+  funder_type: Insamlings- / patientorganisation
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K044
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-04-23
+evidence: []
+status_history: []

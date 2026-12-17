@@ -1,0 +1,48 @@
+id: F149
+slug: stiftelsen-greta-och-johan-kocks-minne-forskningsanslag
+fields:
+  - medicin-halsa
+funder: stiftelsen-greta-och-johan-kocks-minne
+name: Forskningsanslag
+subject: Rörelseorgan; demens
+eligibility: Forskare enligt stiftelsens ämnes- och anknytningskrav.
+career_level: Disputerad
+geography: Lunds universitet / Region Skåne
+amount: 50 000 / 100 000 / 150 000 SEK
+amount_type: Publicerade nivåer
+duration: Se beslut
+notes: Kontrollera om beloppsnivåerna fortfarande gäller vid nästa omgång.
+dates:
+  opens_text: Se aktuell utlysning
+  closes_text: Se aktuell utlysning
+  basis: Period ej verifierad
+  status: Okänd / per utlysning
+  opens_months: []
+  opens_precision: null
+  closes_months: []
+  closes_precision: null
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Alla disputerade
+  topics:
+    - Hjärna, nervsystem och demens
+    - Rörelseorgan, reumatologi och hud
+  support_type: Projekt / drift
+  funder_type: Privat stiftelse
+  geo_level: Lokal / regional
+  profession_requirement: null
+  institutions:
+    - lunds-universitet
+  regions:
+    - skane
+status: Aktiv
+sources:
+  - K146
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-04-23
+evidence: []
+status_history: []

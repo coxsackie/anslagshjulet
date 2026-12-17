@@ -1,0 +1,21 @@
+---
+import PlacePage from '../../components/PlacePage.astro';
+import { loadDataset } from '../../lib/data.ts';
+import { buildAllRows } from '../../lib/listing.ts';
+import { todayInSweden } from '../../lib/schedule.ts';
+import { loadVocabulary } from '../../lib/vocabulary.ts';
+
+export function getStaticPaths() {
+  const data = loadDataset();
+  const rows = buildAllRows(data, loadVocabulary(), todayInSweden());
+  return data.regions.map((place) => ({
+    params: { slug: place.id },
+    props: { place, rows: rows.filter((r) => r.program.tags.regions.includes(place.id)), sources: data.sources.filter((s) => place.sources.includes(s.id)) },
+  }));
+}
+const { place, rows, sources } = Astro.props;
+---
+<PlacePage
+  kind={{ label: 'Regioner', path: 'region' }} name={place.name} id={place.id} rows={rows} sources={sources} checked={place.last_checked}
+  notes={[['Forskningsmiljö', place.environment], ['Vägar till finansiering', place.funding_paths], ['Kommentar', place.result]]}
+/>

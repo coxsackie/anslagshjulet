@@ -1,0 +1,81 @@
+id: F040
+slug: cancerfonden-forskarmanader-for-kliniker
+fields:
+  - medicin-halsa
+funder: cancerfonden
+name: Forskarmånader för kliniker
+subject: Klinisk cancerforskning
+eligibility: Kliniskt verksam och disputerad, med dokumenterad forskningsverksamhet.
+career_level: Disputerad kliniker
+geography: Sverige
+amount: Ersättning för forskningstid; nivå enligt riktlinjer
+amount_type: Ej standardiserat
+duration: Månader
+notes: Kontrollera halvtidskontroll, tjänstgöring och medfinansiering.
+dates:
+  opens_text: Se årets kalender
+  closes_text: Se årets kalender
+  basis: Utlysningsberoende
+  status: Okänd / per utlysning
+  opens_months: []
+  opens_precision: null
+  closes_months: []
+  closes_precision: null
+  next_opening: null
+  next_deadline: null
+tags:
+  career: &a1
+    - Kliniskt verksam
+    - Alla disputerade
+  topics:
+    - Cancer
+    - Klinisk forskning och behandlingsstudier
+  support_type: Lön / karriär / stipendium
+  funder_type: Insamlings- / patientorganisation
+  geo_level: Nationell
+  profession_requirement: exclusive
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K045
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-04-23
+evidence:
+  - field: tags.profession_requirement
+    old: unclear
+    new: exclusive
+    date: 2026-12-15
+    by: human
+    quote: Forskarmånader kan sökas av kliniskt verksamma disputerade forskare
+    url: https://www.cancerfonden.se/forskning/for-forskare/sok-anslag-for-forskare/anvisningar-forskarmanader
+    note: Godkänt av Fotis 2026-12-15. Yrkeskravet kontrollerat mot källan.
+  - field: tags.career
+    old:
+      - Doktorand
+      - Kliniskt verksam
+    new: *a1
+    date: 2026-12-15
+    by: human
+    quote: Forskarmånader kan sökas av kliniskt verksamma disputerade forskare med dokumenterad forskningsverksamhet.
+    url: https://www.cancerfonden.se/forskning/for-forskare/sok-anslag-for-forskare/anvisningar-forskarmanader
+    note: Godkänt av Fotis 2026-12-15. Källan kräver disputation; doktorander är inte behöriga.
+  - field: eligibility
+    old: Kliniskt verksam doktorand eller disputerad enligt respektive kategori.
+    new: Kliniskt verksam och disputerad, med dokumenterad forskningsverksamhet.
+    date: 2026-12-15
+    by: human
+    quote: Forskarmånader kan sökas av kliniskt verksamma disputerade forskare med dokumenterad forskningsverksamhet.
+    url: https://www.cancerfonden.se/forskning/for-forskare/sok-anslag-for-forskare/anvisningar-forskarmanader
+    note: Godkänt av Fotis 2026-12-15. Källan kräver disputation; doktorander är inte behöriga.
+  - field: career_level
+    old: Doktorand; disputerad kliniker
+    new: Disputerad kliniker
+    date: 2026-12-15
+    by: human
+    quote: Forskarmånader kan sökas av kliniskt verksamma disputerade forskare med dokumenterad forskningsverksamhet.
+    url: https://www.cancerfonden.se/forskning/for-forskare/sok-anslag-for-forskare/anvisningar-forskarmanader
+    note: Godkänt av Fotis 2026-12-15. Källan kräver disputation; doktorander är inte behöriga.
+status_history: []

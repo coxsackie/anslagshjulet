@@ -1,0 +1,78 @@
+id: F008
+slug: vetenskapsradet-vr-planering-forstudie-infor-klinisk-behandlingsstudie
+fields:
+  - medicin-halsa
+funder: vetenskapsradet-vr
+name: Planering/förstudie inför klinisk behandlingsstudie
+subject: Klinisk behandlingsforskning
+eligibility: Projektledare och 3–10 medverkande forskare enligt den verifierade omgången.
+career_level: Disputerad; konsortium
+geography: Sverige
+amount: 400 000–1 200 000 SEK totalt
+amount_type: Sökintervall
+duration: 1 år
+notes: Från 2027 startar bidragsperioden i juli. Exakta 2027-datum ska bekräftas.
+dates:
+  opens_text: 27 maj 2026; från 2027 januari
+  closes_text: 25 augusti 2026; från 2027 februari
+  basis: 2026-datum; annonserat byte till januari–februari 2027
+  status: Senaste omgång passerad – nästa ej bekräftad
+  opens_months: &a2
+    - 1
+  opens_precision: month
+  closes_months: &a3
+    - 2
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Konsortium/organisation
+    - Alla disputerade
+  topics: &a1
+    - Klinisk forskning och behandlingsstudier
+    - Öppet ämne inom medicin och hälsa
+  support_type: Projekt / drift
+  funder_type: Statlig finansiär
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K007
+source_status: Centrala villkor kontrollerade
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-01-16
+evidence:
+  - field: tags.topics
+    old:
+      - Klinisk forskning och behandlingsstudier
+    new: *a1
+    date: 2026-12-15
+    by: human
+    quote: Projektbidrag för planering eller förstudie inför framtida klinisk studie inom behandlingsforskning
+    url: https://www.vr.se/soka-finansiering/utlysningar/2025-11-11-projektbidrag-for-planering-eller-forstudie-infor-framtida-klinisk-studie-inom-behandlingsforskning.html
+    note: "Godkänt av Fotis 2026-12-15. Ämnestagg tillagd: källan begränsar inte ämnet inom medicin."
+  - field: dates.opens_months
+    old:
+      - 5
+      - 1
+    new: *a2
+    date: 2026-12-15
+    by: human
+    quote: Ansökningstiden 2027 blir i januari–februari
+    url: https://www.vr.se/soka-finansiering/utlysningar/2025-11-11-projektbidrag-for-planering-eller-forstudie-infor-framtida-klinisk-studie-inom-behandlingsforskning.html
+    note: Godkänt av Fotis 2026-12-15. Ansökningstiden flyttar 2027.
+  - field: dates.closes_months
+    old:
+      - 8
+      - 2
+    new: *a3
+    date: 2026-12-15
+    by: human
+    quote: Ansökningstiden 2027 blir i januari–februari
+    url: https://www.vr.se/soka-finansiering/utlysningar/2025-11-11-projektbidrag-for-planering-eller-forstudie-infor-framtida-klinisk-studie-inom-behandlingsforskning.html
+    note: Godkänt av Fotis 2026-12-15. Ansökningstiden flyttar 2027.
+status_history: []

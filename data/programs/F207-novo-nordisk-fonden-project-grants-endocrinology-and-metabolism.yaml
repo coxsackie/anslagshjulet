@@ -1,0 +1,48 @@
+id: F207
+slug: novo-nordisk-fonden-project-grants-endocrinology-and-metabolism
+fields:
+  - medicin-halsa
+funder: novo-nordisk-fonden
+name: Project Grants – Endocrinology and Metabolism
+subject: Endokrinologi; metabolism
+eligibility: Projektledare vid behörig nordisk forskningsinstitution enligt utlysningen.
+career_level: Disputerad; etablerad
+geography: Norden
+amount: DKK; belopp enligt aktuell kategori
+amount_type: Ej standardiserat
+duration: Varierar mellan utlysningar
+notes: Dansk valuta; använd inte SEK utan daterad valutakonvertering.
+dates:
+  opens_text: 8 april 2026; nästa väntas april 2027
+  closes_text: 4 juni 2026
+  basis: 2026-datum; preliminär nästa öppningsmånad
+  status: Senaste omgång passerad – nästa ej bekräftad
+  opens_months:
+    - 4
+  opens_precision: month
+  closes_months:
+    - 6
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Etablerad
+    - Alla disputerade
+  topics:
+    - Diabetes, endokrinologi och metabolism
+  support_type: Projekt / drift
+  funder_type: Nordisk
+  geo_level: Norden
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K221
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2026-12-17
+evidence: []
+status_history: []

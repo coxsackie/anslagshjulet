@@ -1,0 +1,47 @@
+id: F002
+slug: vetenskapsradet-vr-etableringsbidrag-medicin-och-halsa
+fields:
+  - medicin-halsa
+funder: vetenskapsradet-vr
+name: Etableringsbidrag medicin och hälsa
+subject: Medicin och hälsa
+eligibility: Disputerad forskare tidigt i karriären; kontrollera exakt karriärfönster och avräkningsbar tid i utlysningen.
+career_level: Tidig självständig forskare
+geography: Sverige
+amount: 1 500 000 SEK/år
+amount_type: Schablon
+duration: 4 år
+notes: Karriärfönstret ska läsas i aktuell utlysning.
+dates:
+  opens_text: 11 februari
+  closes_text: 17 mars
+  basis: Datum gäller 2026; nästa omgång måste bekräftas
+  status: Återkommande period – ej bekräftad för nästa omgång
+  opens_months:
+    - 2
+  opens_precision: month
+  closes_months:
+    - 3
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Tidig forskare
+  topics:
+    - Öppet ämne inom medicin och hälsa
+  support_type: Lön / karriär / stipendium
+  funder_type: Statlig finansiär
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K002
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-01-04
+evidence: []
+status_history: []

@@ -1,0 +1,47 @@
+id: F150
+slug: umea-universitets-insamlingsstiftelse-medicinska-forskningsanslag-fran-delfonder
+fields:
+  - medicin-halsa
+funder: umea-universitets-insamlingsstiftelse
+name: Medicinska forskningsanslag från delfonder
+subject: Medicin; flera diagnosområden
+eligibility: Behörighet beror på delfond och fakultetsanknytning.
+career_level: Forskare enligt delfond
+geography: Umeå universitet / enligt fond
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Ej verifierat i offentlig källa
+notes: Gemensam ingång till ett flertal namngivna donationsfonder.
+dates:
+  opens_text: Vår
+  closes_text: Se årets utlysning
+  basis: Återkommande vårutlysning
+  status: Okänd / per utlysning
+  opens_months:
+    - 3
+  opens_precision: season
+  closes_months: []
+  closes_precision: null
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Alla disputerade
+  topics:
+    - Öppet ämne inom medicin och hälsa
+  support_type: Projekt / drift
+  funder_type: Lärosäte (lokala medel)
+  geo_level: Lokal / regional
+  profession_requirement: null
+  institutions:
+    - umea-universitet
+  regions: []
+status: Aktiv
+sources:
+  - K147
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-02-01
+evidence: []
+status_history: []

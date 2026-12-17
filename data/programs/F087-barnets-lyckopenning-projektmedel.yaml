@@ -1,0 +1,49 @@
+id: F087
+slug: barnets-lyckopenning-projektmedel
+fields:
+  - medicin-halsa
+funder: barnets-lyckopenning
+name: Projektmedel
+subject: Omvårdnad för mor, barn och familj
+eligibility: Projekt inom fondens ändamål enligt anvisningarna.
+career_level: Sjuksköterska; forskare
+geography: Sverige
+amount: Individuellt belopp ej angivet; total pott 30 000 SEK
+amount_type: Totalpott; individbelopp saknas
+duration: Projekt
+notes: Totalpott redovisas uttryckligen och ska inte läsas som bidrag per person.
+dates:
+  opens_text: Ej verifierat
+  closes_text: 4 september 2026
+  basis: Datum gäller 2026; nästa omgång måste bekräftas
+  status: Senaste omgång passerad – nästa ej bekräftad
+  opens_months: []
+  opens_precision: null
+  closes_months:
+    - 9
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Vårdprofession
+    - Alla disputerade
+  topics:
+    - Barn och unga
+    - Kvinnohälsa och reproduktion
+    - Omvårdnad och vårdvetenskap
+  support_type: Projekt / drift
+  funder_type: Insamlings- / patientorganisation
+  geo_level: Nationell
+  profession_requirement: unclear
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K093
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-02-16
+evidence: []
+status_history: []

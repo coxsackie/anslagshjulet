@@ -1,0 +1,47 @@
+id: F215
+slug: sverige-amerika-stiftelsen-doktorand-och-postdokstipendier
+fields:
+  - medicin-halsa
+funder: sverige-amerika-stiftelsen
+name: Doktorand- och postdokstipendier
+subject: Alla ämnen
+eligibility: Svensk medborgare med grundexamen; fysisk vistelse vid nordamerikansk institution.
+career_level: Doktorand; postdok
+geography: USA eller Kanada
+amount: Vanligen 50 000–400 000 SEK
+amount_type: Publicerat normalintervall
+duration: 6–12 månader
+notes: Kompletterande finansiering; ständigt medlemskap krävs vid beviljande.
+dates:
+  opens_text: Maj 2027
+  closes_text: Se årets utlysning
+  basis: Nästa omgång avser läsåret 2028/2029
+  status: Okänd / per utlysning
+  opens_months:
+    - 5
+  opens_precision: month
+  closes_months: []
+  closes_precision: null
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Doktorand
+    - Postdok
+  topics:
+    - Öppet ämne inom medicin och hälsa
+  support_type: Lön / karriär / stipendium
+  funder_type: Internationell / mobilitet
+  geo_level: Internationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K230
+source_status: Primärkälla; vissa fält återstår
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-01-16
+evidence: []
+status_history: []

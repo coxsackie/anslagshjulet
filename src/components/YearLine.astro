@@ -1,0 +1,36 @@
+---
+import { MONTHS } from '../lib/dates.ts';
+import { dayPosition, splitAtNewYear, type Span, type YearPlan } from '../lib/year.ts';
+
+/** Året som en rad, januari till december. Texten under raden säger samma sak, så raden är dold för skärmläsare. */
+interface Props { plan: YearPlan; today: string }
+const { plan, today } = Astro.props;
+const percent = (months: number) => `${((months / 12) * 100).toFixed(2)}%`;
+const bars = (spans: Span[], kind: string) =>
+  spans.flatMap(splitAtNewYear).map((s) => ({ ...s, class: `${kind}${s.confirmed ? ' confirmed' : ''}` }));
+---
+<div class="year" aria-hidden="true">
+  <div class="months">{MONTHS.map((m) => <span>{m.slice(0, 3)}</span>)}</div>
+  <div class="track">
+    {MONTHS.map((_, i) => <i class="grid" style={`left:${percent(i)}`} />)}
+    {[...bars(plan.prepare, 'prepare'), ...bars(plan.open, 'open')].map((b) => (
+      <i class={b.class} style={`left:${percent(b.from)};width:${percent(b.to - b.from)}`} />
+    ))}
+    <i class="today" style={`left:${percent(dayPosition(today))}`} />
+  </div>
+</div>
+
+<style>
+  .months { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); padding-bottom: 6px; font-family: var(--font-mono); font-size: 0.6875rem; text-transform: uppercase; color: var(--text-muted); }
+  .months span { white-space: nowrap; }
+  .track { position: relative; height: 48px; border-block: 1px solid var(--line); }
+  .track i { position: absolute; top: 0; bottom: 0; }
+  .track .grid { width: 1px; background: var(--line); }
+  .track .prepare { top: 17px; bottom: 17px; border: 1px dashed var(--green); }
+  .track .open { top: 11px; bottom: 11px; min-width: 4px; border: 1px dashed var(--text); background: var(--bg); }
+  .track .open.confirmed { border-style: solid; background: var(--text); }
+  .track .today { width: 2px; background: var(--accent); }
+  @media (max-width: 480px) {
+    .months span { overflow: hidden; width: 1ch; }
+  }
+</style>

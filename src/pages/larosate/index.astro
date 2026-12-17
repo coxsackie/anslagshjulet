@@ -1,0 +1,11 @@
+---
+import Directory from '../../layouts/Directory.astro';
+import { loadDataset } from '../../lib/data.ts';
+
+const { institutions, programs } = loadDataset();
+const active = programs.filter((p) => p.data.status !== 'Avslutad');
+const entries = institutions.map((x) => ({ ...x, count: active.filter((p) => p.data.tags.institutions.includes(x.id)).length }));
+---
+<Directory title="Lärosäten" path="larosate" entries={entries}
+  description={`Lokala medel för forskning inom medicin och hälsa vid ${institutions.length} lärosäten.`}
+  lead="Här ser du vilka program som är knutna till varje lärosäte och vad vi har hittat i öppna källor. Siffran visar antalet program." />

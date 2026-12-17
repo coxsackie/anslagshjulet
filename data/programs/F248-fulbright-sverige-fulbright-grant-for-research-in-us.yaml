@@ -1,0 +1,48 @@
+id: F248
+slug: fulbright-sverige-fulbright-grant-for-research-in-us
+fields:
+  - medicin-halsa
+funder: fulbright-sverige
+name: Fulbright grant for research in US
+subject: Alla områden
+eligibility: Svenska forskare med befintlig koppling till ett amerikanskt universitet; vistelse 3 månader–1 år.
+career_level: Disputerad; etablerad
+geography: Sverige → USA
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: 3–12 månader
+notes: Kontrollera aktuella villkor hos Fulbright Sverige; amerikanska visumregler kan påverka.
+dates:
+  opens_text: Hösten 2026
+  closes_text: 11 januari 2027
+  basis: Deadline enligt UU:s utlysningslista
+  status: Bekräftad kommande deadline
+  opens_months:
+    - 9
+  opens_precision: season
+  closes_months:
+    - 1
+  closes_precision: month
+  next_opening: null
+  next_deadline: 2027-01-11
+tags:
+  career:
+    - Etablerad
+    - Alla disputerade
+  topics:
+    - Öppet ämne inom medicin och hälsa
+  support_type: Resa / vistelse
+  funder_type: Internationell / mobilitet
+  geo_level: Internationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K298
+source_status: Delvis kontrollerad
+last_checked: 2026-12-10
+checked_by: import
+next_check: 2026-12-14
+evidence: []
+status_history: []

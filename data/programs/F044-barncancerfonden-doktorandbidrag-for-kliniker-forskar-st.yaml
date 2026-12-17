@@ -1,0 +1,92 @@
+id: F044
+slug: barncancerfonden-doktorandbidrag-for-kliniker-forskar-st
+fields:
+  - medicin-halsa
+funder: barncancerfonden
+name: Doktorandbidrag för kliniker / Forskar-ST
+subject: Barncancer
+eligibility: Kliniskt verksam enligt respektive stödforms villkor.
+career_level: Doktorand; forskar-ST
+geography: Sverige
+amount: Forskningstid/lönekostnad; nivå ej verifierad
+amount_type: Ej standardiserat
+duration: Varierar mellan utlysningar
+notes: Två separata stödformer i Alva.
+dates:
+  opens_text: Vinter; exakt öppning ej verifierad
+  closes_text: 2 februari 2027
+  basis: Publicerad omgång 2027
+  status: Bekräftad kommande deadline
+  opens_months:
+    - 1
+  opens_precision: season
+  closes_months:
+    - 2
+  closes_precision: month
+  next_opening: null
+  next_deadline: 2027-02-02
+tags:
+  career:
+    - Doktorand
+    - Läkare
+    - Kliniskt verksam
+  topics:
+    - Cancer
+    - Barn och unga
+  support_type: Lön / karriär / stipendium
+  funder_type: Insamlings- / patientorganisation
+  geo_level: Nationell
+  profession_requirement: exclusive
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K046
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2026-12-10
+evidence:
+  - field: tags.profession_requirement
+    old: unclear
+    new: exclusive
+    date: 2026-12-15
+    by: human
+    quote: Doktorandbidrag för kliniker
+    url: https://www.barncancerfonden.se/for-forskare/forskningsanslag/sok-anslag/
+    note: Godkänt av Fotis 2026-12-15. Yrkeskravet kontrollerat mot källan.
+  - field: dates.closes_text
+    old: 2 februari 2026
+    new: 2 februari 2027
+    date: 2026-12-15
+    by: human
+    quote: "Doktorandbidrag för kliniker Sista ansökningdag: 2027-02-02"
+    url: https://www.barncancerfonden.se/for-forskare/forskningsanslag/sok-anslag/
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+  - field: dates.basis
+    old: Datum gäller 2026; nästa omgång måste bekräftas
+    new: Publicerad omgång 2027
+    date: 2026-12-15
+    by: human
+    quote: "Doktorandbidrag för kliniker Sista ansökningdag: 2027-02-02"
+    url: https://www.barncancerfonden.se/for-forskare/forskningsanslag/sok-anslag/
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+  - field: dates.status
+    old: Senaste omgång passerad – nästa ej bekräftad
+    new: Bekräftad kommande deadline
+    date: 2026-12-15
+    by: human
+    quote: "Doktorandbidrag för kliniker Sista ansökningdag: 2027-02-02"
+    url: https://www.barncancerfonden.se/for-forskare/forskningsanslag/sok-anslag/
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+  - field: dates.next_deadline
+    old: null
+    new: 2027-02-02
+    date: 2026-12-15
+    by: human
+    quote: "Doktorandbidrag för kliniker Sista ansökningdag: 2027-02-02"
+    url: https://www.barncancerfonden.se/for-forskare/forskningsanslag/sok-anslag/
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+status_history:
+  - date: 2026-12-15
+    note: "Omgång 2026: stängde 2 februari. Nästa omgång införd."

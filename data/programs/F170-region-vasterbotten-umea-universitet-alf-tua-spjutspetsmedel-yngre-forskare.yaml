@@ -1,0 +1,49 @@
+id: F170
+slug: region-vasterbotten-umea-universitet-alf-tua-spjutspetsmedel-yngre-forskare
+fields:
+  - medicin-halsa
+funder: region-vasterbotten-umea-universitet
+name: ALF/TUA; spjutspetsmedel; yngre forskare
+subject: Klinisk forskning; vård; hälsa
+eligibility: Regional/akademisk anknytning enligt aktuell stödform.
+career_level: Doktorand; disputerad enligt stödform
+geography: Västerbotten; Umeå; NUS
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Spjutspets 3 år; yngre forskare 1 år
+notes: TUA avser odontologisk forskning; kontrollera separat behörighet.
+dates:
+  opens_text: Per stödform
+  closes_text: Per stödform
+  basis: Spjutspetsmedel vart tredje år
+  status: Okänd / per utlysning
+  opens_months: []
+  opens_precision: null
+  closes_months: []
+  closes_precision: null
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Doktorand
+    - Alla disputerade
+  topics:
+    - Öppet ämne inom medicin och hälsa
+    - Klinisk forskning och behandlingsstudier
+  support_type: Projekt / drift
+  funder_type: Region / ALF
+  geo_level: Regional
+  profession_requirement: null
+  institutions:
+    - umea-universitet
+  regions:
+    - vasterbotten
+status: Aktiv
+sources:
+  - K169
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-04-23
+evidence: []
+status_history: []

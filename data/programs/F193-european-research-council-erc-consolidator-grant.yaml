@@ -1,0 +1,48 @@
+id: F193
+slug: european-research-council-erc-consolidator-grant
+fields:
+  - medicin-halsa
+funder: european-research-council-erc
+name: Consolidator Grant
+subject: Alla ämnen, inklusive medicin och hälsa
+eligibility: "2027: 5–15 år efter disputation, räknat mot 1 januari 2027; vissa förlängningar tillåtna."
+career_level: Självständig forskare
+geography: Värdinstitution i EU/associerat land
+amount: Högst 2 MEUR totalt; särskilt tillägg möjligt
+amount_type: Tak
+duration: 5 år
+notes: Bedöms på vetenskaplig excellens; stark forskningsidé och självständighet krävs.
+dates:
+  opens_text: 24 september 2026
+  closes_text: 12 januari 2027
+  basis: ERC-2027-COG
+  status: Bekräftad kommande deadline
+  opens_months:
+    - 9
+  opens_precision: month
+  closes_months:
+    - 1
+  closes_precision: month
+  next_opening: 2026-09-24
+  next_deadline: 2027-01-12
+tags:
+  career:
+    - Etablerad
+  topics:
+    - Öppet ämne inom medicin och hälsa
+  support_type: Lön / karriär / stipendium
+  funder_type: EU / europeiskt partnerskap
+  geo_level: Europa
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K196
+  - K196
+source_status: Centrala villkor kontrollerade
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2026-12-15
+evidence: []
+status_history: []

@@ -1,0 +1,48 @@
+id: F051
+slug: hjart-lungfonden-karriarstod-och-internationell-postdok
+fields:
+  - medicin-halsa
+funder: hjart-lungfonden
+name: Karriärstöd och internationell postdok
+subject: Hjärt-, kärl- och lungsjukdom
+eligibility: Separata karriärprogram med skilda examens- och mobilitetskrav.
+career_level: Postdok; tidig självständig; senior
+geography: Sverige / utland
+amount: Varierar mellan utlysningar
+amount_type: Ej standardiserat
+duration: Varierar mellan utlysningar
+notes: Kontrollera även större forskningsanslag och Prins Daniels anslag.
+dates:
+  opens_text: Vår/höst beroende på stöd
+  closes_text: Se årets kalender
+  basis: Utlysningsberoende
+  status: Okänd / per utlysning
+  opens_months:
+    - 3
+  opens_precision: season
+  closes_months: []
+  closes_precision: null
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Postdok
+    - Tidig forskare
+    - Senior
+  topics:
+    - Hjärta, kärl och lunga
+  support_type: Lön / karriär / stipendium
+  funder_type: Insamlings- / patientorganisation
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K050
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-02-01
+evidence: []
+status_history: []

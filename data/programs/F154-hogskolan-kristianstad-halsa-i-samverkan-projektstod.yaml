@@ -1,0 +1,47 @@
+id: F154
+slug: hogskolan-kristianstad-halsa-i-samverkan-projektstod
+fields:
+  - medicin-halsa
+funder: hogskolan-kristianstad-halsa-i-samverkan
+name: Projektstöd
+subject: Hälsa; kommunal och regional samverkan
+eligibility: HKR-projektledare, senior kompetens och relevanta samverkanspartner.
+career_level: Forskare; konsortium
+geography: Högskolan Kristianstad + samverkanspartner
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Ej verifierat i offentlig källa
+notes: En idéanmälan innebär inte att en anslagsutlysning är öppen.
+dates:
+  opens_text: Idéer löpande; projekt vid utlysning
+  closes_text: Per projektutlysning
+  basis: Utlysningsberoende
+  status: Löpande ansökan
+  opens_months: []
+  opens_precision: null
+  closes_months: []
+  closes_precision: null
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Konsortium/organisation
+    - Alla disputerade
+  topics:
+    - Vårdsystem och organisation
+  support_type: Projekt / drift
+  funder_type: Lärosäte (lokala medel)
+  geo_level: Lokal / regional
+  profession_requirement: null
+  institutions:
+    - hogskolan-kristianstad
+  regions: []
+status: Aktiv
+sources:
+  - K151
+source_status: Primärkälla; vissa fält återstår
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-04-23
+evidence: []
+status_history: []

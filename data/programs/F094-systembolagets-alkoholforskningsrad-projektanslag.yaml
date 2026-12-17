@@ -1,0 +1,51 @@
+id: F094
+slug: systembolagets-alkoholforskningsrad-projektanslag
+fields:
+  - medicin-halsa
+funder: systembolagets-alkoholforskningsrad
+name: Projektanslag
+subject: Alkohol; folkhälsa; beroende; klinisk och preklinisk forskning
+eligibility: Disputerad sökande; samhällsrelevans och vetenskaplig kvalitet bedöms.
+career_level: Disputerad; junior; etablerad
+geography: Sverige
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Se beslut
+notes: Juniora forskare uppmuntras; 10 MSEK är årlig totalbudget, inte individuellt bidrag.
+dates:
+  opens_text: 15 maj
+  closes_text: 15 september
+  basis: Årlig period enligt finansiären; kontrollera årets datum
+  status: Återkommande period – ej bekräftad för nästa omgång
+  opens_months:
+    - 5
+  opens_precision: month
+  closes_months:
+    - 9
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Tidig forskare
+    - Etablerad
+    - Alla disputerade
+  topics:
+    - Psykiatri, psykologi och beroende
+    - Folkhälsa, arbetsliv och välfärd
+    - Klinisk forskning och behandlingsstudier
+  support_type: Projekt / drift
+  funder_type: Statlig finansiär
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K100
+source_status: Primärkälla; vissa fält återstår
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-01-16
+evidence: []
+status_history: []

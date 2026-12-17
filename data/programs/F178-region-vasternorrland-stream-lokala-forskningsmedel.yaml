@@ -1,0 +1,48 @@
+id: F178
+slug: region-vasternorrland-stream-lokala-forskningsmedel
+fields:
+  - medicin-halsa
+funder: region-vasternorrland-stream
+name: Lokala forskningsmedel
+subject: Klinisk forskning; vård; hälsa
+eligibility: Region- och kommunanställda enligt STREAM:s villkor.
+career_level: Doktorand; disputerad enligt stödform
+geography: Örnsköldsvik
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Varierar mellan utlysningar
+notes: Samverkan med Umeå och Kempestiftelserna.
+dates:
+  opens_text: Fyra omgångar per år
+  closes_text: Se aktuell kalender
+  basis: Återkommande omgångar
+  status: Okänd / per utlysning
+  opens_months: []
+  opens_precision: null
+  closes_months: []
+  closes_precision: null
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Doktorand
+    - Alla disputerade
+  topics:
+    - Öppet ämne inom medicin och hälsa
+    - Klinisk forskning och behandlingsstudier
+  support_type: Innovation / samverkan
+  funder_type: Region / ALF
+  geo_level: Regional
+  profession_requirement: null
+  institutions: []
+  regions:
+    - vasternorrland
+status: Aktiv
+sources:
+  - K177
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-04-23
+evidence: []
+status_history: []

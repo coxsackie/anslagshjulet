@@ -1,0 +1,63 @@
+id: F151
+slug: matilda-sjolunds-fond-forskningsanslag
+fields:
+  - medicin-halsa
+funder: matilda-sjolunds-fond
+name: Forskningsanslag
+subject: Diabeteskomplikationer
+eligibility: Tillsvidareanställd lärare vid medicinska fakulteten eller legitimerad kliniker i norr med relevant anknytning.
+career_level: Etablerad; klinisk forskare
+geography: Umeå / norra sjukvårdsregionen
+amount: Upp till 1 400 000 SEK/år
+amount_type: Tak
+duration: 2 år
+notes: Detaljerat anknytningskrav ska kontrolleras.
+dates:
+  opens_text: Se årets utlysning
+  closes_text: Se årets utlysning
+  basis: Period ej verifierad
+  status: Okänd / per utlysning
+  opens_months: []
+  opens_precision: null
+  closes_months: []
+  closes_precision: null
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Etablerad
+    - Kliniskt verksam
+  topics:
+    - Diabetes, endokrinologi och metabolism
+  support_type: Projekt / drift
+  funder_type: Privat stiftelse
+  geo_level: Lokal / regional
+  profession_requirement: open
+  institutions: &a1
+    - umea-universitet
+  regions: []
+status: Aktiv
+sources:
+  - K148
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-04-23
+evidence:
+  - field: tags.profession_requirement
+    old: unclear
+    new: open
+    date: 2026-12-15
+    by: human
+    quote: samtliga disputerade med tillsvidareanställning som lärare vid Medicinska fakulteten
+    url: https://www.umu.se/medicinsk-fakultet/utlysningar/stiftelsen-matilda-sjolunds-diabetesfond/
+    note: Godkänt av Fotis 2026-12-15. Yrkeskravet kontrollerat mot källan.
+  - field: tags.institutions
+    old: []
+    new: *a1
+    date: 2026-12-15
+    by: human
+    quote: samtliga disputerade med tillsvidareanställning som lärare vid Medicinska fakulteten
+    url: https://www.umu.se/medicinsk-fakultet/utlysningar/stiftelsen-matilda-sjolunds-diabetesfond/
+    note: Godkänt av Fotis 2026-12-15. Lärare vid medicinska fakulteten i Umeå är behöriga.
+status_history: []

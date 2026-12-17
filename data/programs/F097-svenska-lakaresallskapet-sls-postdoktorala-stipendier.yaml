@@ -1,0 +1,65 @@
+id: F097
+slug: svenska-lakaresallskapet-sls-postdoktorala-stipendier
+fields:
+  - medicin-halsa
+funder: svenska-lakaresallskapet-sls
+name: Postdoktorala stipendier
+subject: Medicinsk forskning
+eligibility: Läkare, medlem och högst 7 år efter disputation enligt villkoren.
+career_level: Disputerad högst 7 år
+geography: Svensk anknytning; utland
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Utlandsvistelse
+notes: Kontrollera stipendiets längd, försörjningsform och kostnadsschablon.
+dates:
+  opens_text: 1 december 2026
+  closes_text: 1 februari 2027
+  basis: Publicerad omgång 2026/2027
+  status: Bekräftad kommande deadline
+  opens_months:
+    - 12
+  opens_precision: month
+  closes_months:
+    - 2
+  closes_precision: month
+  next_opening: 2026-12-01
+  next_deadline: 2027-02-01
+tags:
+  career: &a1
+    - Tidig forskare
+    - Läkare
+  topics:
+    - Öppet ämne inom medicin och hälsa
+  support_type: Lön / karriär / stipendium
+  funder_type: Akademi / yrkesförening
+  geo_level: Nationell
+  profession_requirement: exclusive
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K103
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-01-04
+evidence:
+  - field: tags.profession_requirement
+    old: null
+    new: exclusive
+    date: 2026-12-15
+    by: human
+    quote: Läkarexamen
+    url: https://www.sls.se/vetenskap/sok-anslag/post-doc
+    note: Godkänt av Fotis 2026-12-15. Yrkeskravet kontrollerat mot källan.
+  - field: tags.career
+    old:
+      - Tidig forskare
+    new: *a1
+    date: 2026-12-15
+    by: human
+    quote: Läkarexamen
+    url: https://www.sls.se/vetenskap/sok-anslag/post-doc
+    note: "Godkänt av Fotis 2026-12-15. Karriärtaggen Läkare tillagd: källan kräver läkare."
+status_history: []

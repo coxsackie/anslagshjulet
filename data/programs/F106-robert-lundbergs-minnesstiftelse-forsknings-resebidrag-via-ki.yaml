@@ -1,0 +1,116 @@
+id: F106
+slug: robert-lundbergs-minnesstiftelse-forsknings-resebidrag-via-ki
+fields:
+  - medicin-halsa
+funder: robert-lundbergs-minnesstiftelse
+name: Forsknings-/resebidrag via KI
+subject: Cancer; även omvårdnad
+eligibility: KI-doktorand efter halvtidskontroll.
+career_level: Doktorand efter halvtid
+geography: Karolinska Institutet
+amount: 25 000–85 000 SEK
+amount_type: Publicerat normalintervall
+duration: Enligt beslut
+notes: Högst tre tilldelningar.
+dates:
+  opens_text: 6 april 2027
+  closes_text: 20 april 2027 kl. 14
+  basis: Publicerad omgång 2027
+  status: Bekräftad kommande deadline
+  opens_months:
+    - 4
+  opens_precision: month
+  closes_months:
+    - 4
+  closes_precision: month
+  next_opening: 2027-04-06
+  next_deadline: 2027-04-20
+tags:
+  career:
+    - Doktorand
+    - Vårdprofession
+  topics:
+    - Cancer
+    - Omvårdnad och vårdvetenskap
+  support_type: Projekt / drift
+  funder_type: Privat stiftelse
+  geo_level: Lokal / regional
+  profession_requirement: open
+  institutions:
+    - karolinska-institutet
+  regions: []
+status: Aktiv
+sources:
+  - K112
+source_status: Centrala villkor kontrollerade
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2026-12-17
+evidence:
+  - field: tags.support_type
+    old: Resa / vistelse
+    new: Projekt / drift
+    date: 2026-12-15
+    by: human
+    quote: Medel kan sökas för såväl forskning som för studieresor.
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/robert-lundbergs-minnesstiftelse
+    note: Godkänt av Fotis 2026-12-15. Stödformen rättad efter vad källan säger att pengarna går till.
+  - field: tags.profession_requirement
+    old: unclear
+    new: open
+    date: 2026-12-15
+    by: human
+    quote: Stiftelsen riktar sig till registrerade doktorander vid Karolinska Institutet
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/robert-lundbergs-minnesstiftelse
+    note: Godkänt av Fotis 2026-12-15. Yrkeskravet kontrollerat mot källan.
+  - field: dates.opens_text
+    old: 7 april
+    new: 6 april 2027
+    date: 2026-12-15
+    by: human
+    quote: 6 – 20 april 2027. Ansökan öppnar klockan 10.00 den 6 april och stänger klockan 14.00 den 20 april
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/robert-lundbergs-minnesstiftelse
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+  - field: dates.next_opening
+    old: null
+    new: 2027-04-06
+    date: 2026-12-15
+    by: human
+    quote: 6 – 20 april 2027. Ansökan öppnar klockan 10.00 den 6 april och stänger klockan 14.00 den 20 april
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/robert-lundbergs-minnesstiftelse
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+  - field: dates.closes_text
+    old: 21 april
+    new: 20 april 2027 kl. 14
+    date: 2026-12-15
+    by: human
+    quote: 6 – 20 april 2027. Ansökan öppnar klockan 10.00 den 6 april och stänger klockan 14.00 den 20 april
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/robert-lundbergs-minnesstiftelse
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+  - field: dates.basis
+    old: Datum gäller 2026; nästa omgång måste bekräftas
+    new: Publicerad omgång 2027
+    date: 2026-12-15
+    by: human
+    quote: 6 – 20 april 2027. Ansökan öppnar klockan 10.00 den 6 april och stänger klockan 14.00 den 20 april
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/robert-lundbergs-minnesstiftelse
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+  - field: dates.status
+    old: Återkommande period – ej bekräftad för nästa omgång
+    new: Bekräftad kommande deadline
+    date: 2026-12-15
+    by: human
+    quote: 6 – 20 april 2027. Ansökan öppnar klockan 10.00 den 6 april och stänger klockan 14.00 den 20 april
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/robert-lundbergs-minnesstiftelse
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+  - field: dates.next_deadline
+    old: null
+    new: 2027-04-20
+    date: 2026-12-15
+    by: human
+    quote: 6 – 20 april 2027. Ansökan öppnar klockan 10.00 den 6 april och stänger klockan 14.00 den 20 april
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/robert-lundbergs-minnesstiftelse
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+status_history:
+  - date: 2026-12-15
+    note: "Omgång 2026: 7 april–21 april. Nästa omgång införd."

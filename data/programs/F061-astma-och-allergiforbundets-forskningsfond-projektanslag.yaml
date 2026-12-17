@@ -1,0 +1,48 @@
+id: F061
+slug: astma-och-allergiforbundets-forskningsfond-projektanslag
+fields:
+  - medicin-halsa
+funder: astma-och-allergiforbundets-forskningsfond
+name: Projektanslag
+subject: Astma; allergi; överkänslighet
+eligibility: Disputerad huvudsökande; flera vetenskapliga discipliner kan vara relevanta.
+career_level: Disputerad
+geography: Sverige
+amount: Vanligen 200 000–250 000 SEK/år
+amount_type: Publicerat normalintervall
+duration: 1–3 år
+notes: Patientnytta och fondens prioriteringar påverkar bedömningen.
+dates:
+  opens_text: 1 juli
+  closes_text: 23 september
+  basis: Datum gäller 2026; nästa omgång måste bekräftas
+  status: Återkommande period – ej bekräftad för nästa omgång
+  opens_months:
+    - 7
+  opens_precision: month
+  closes_months:
+    - 9
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Alla disputerade
+  topics:
+    - Infektion, immunologi och allergi
+  support_type: Projekt / drift
+  funder_type: Insamlings- / patientorganisation
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K061
+  - K062
+source_status: Centrala villkor kontrollerade
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-03-18
+evidence: []
+status_history: []

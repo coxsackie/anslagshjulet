@@ -1,0 +1,64 @@
+id: F235
+slug: scilifelab-wallenberg-ddls-ddls-fellows-bitradande-lektor
+fields:
+  - medicin-halsa
+funder: scilifelab-wallenberg-ddls
+name: DDLS Fellows (biträdande lektor)
+subject: Datadriven livsvetenskap; AI; precisionsmedicin och diagnostik
+eligibility: Rekrytering till utlysta tjänster vid DDLS-lärosäten; exakt behörighet i respektive annons.
+career_level: Tidig självständig forskare
+geography: Sverige (DDLS-lärosäten)
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Flerårigt
+notes: Söks som anställning, inte som bidrag. Följ DDLS karriärsida.
+dates:
+  opens_text: Per rekrytering
+  closes_text: "Per rekrytering (exempel: KI senast 15 november 2025)"
+  basis: Utlysningsberoende
+  status: Senaste omgång passerad – nästa ej bekräftad
+  opens_months: []
+  opens_precision: null
+  closes_months: &a1 []
+  closes_precision: null
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Tidig forskare
+  topics:
+    - Precisionsmedicin, data och AI
+    - Grundforskning och livsvetenskap
+  support_type: Lön / karriär / stipendium
+  funder_type: Privat stiftelse (nationellt program)
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K286
+  - K287
+source_status: Delvis kontrollerad
+last_checked: 2026-12-10
+checked_by: import
+next_check: 2027-04-18
+evidence:
+  - field: dates.closes_months
+    old:
+      - 11
+    new: *a1
+    date: 2026-12-15
+    by: human
+    quote: Apply here before 15 November 2025
+    url: https://ki.se/en/research/research-areas-centres-and-networks/strategic-research-areas/scilifelab-at-ki/scilifelab-wallenberg-national-program-for-data-driven-life-science
+    note: Godkänt av Fotis 2026-12-15. Stängningsmånaden var ett exempel från en enda rekrytering.
+  - field: dates.closes_precision
+    old: month
+    new: null
+    date: 2026-12-15
+    by: human
+    quote: Apply here before 15 November 2025
+    url: https://ki.se/en/research/research-areas-centres-and-networks/strategic-research-areas/scilifelab-at-ki/scilifelab-wallenberg-national-program-for-data-driven-life-science
+    note: Godkänt av Fotis 2026-12-15. Stängningsmånaden var ett exempel från en enda rekrytering.
+status_history: []

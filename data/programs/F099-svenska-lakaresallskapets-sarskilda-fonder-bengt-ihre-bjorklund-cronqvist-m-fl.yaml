@@ -1,0 +1,123 @@
+id: F099
+slug: svenska-lakaresallskapets-sarskilda-fonder-bengt-ihre-bjorklund-cronqvist-m-fl
+fields:
+  - medicin-halsa
+funder: svenska-lakaresallskapets-sarskilda-fonder
+name: Bengt Ihre; Björklund; Cronqvist m.fl.
+subject: Gastroenterologi; ALS; ögonsjukdom m.m.
+eligibility: Separata ämnes- och professionskrav per fond.
+career_level: Enligt fond
+geography: Sverige
+amount: Varierar mellan utlysningar
+amount_type: Ej standardiserat
+duration: Varierar mellan utlysningar
+notes: Se SLS:s lista för ytterligare namngivna fonder.
+dates:
+  opens_text: 10 december 2026
+  closes_text: 1 februari 2027
+  basis: Publicerad omgång 2026/2027; kontrollera fond
+  status: Bekräftad kommande deadline
+  opens_months:
+    - 12
+  opens_precision: month
+  closes_months:
+    - 2
+  closes_precision: month
+  next_opening: 2026-12-10
+  next_deadline: 2027-02-01
+tags:
+  career:
+    - Se villkor
+  topics:
+    - Hjärna, nervsystem och demens
+    - Njure, mage och tarm
+    - Syn, hörsel och kommunikation
+  support_type: Projekt / drift
+  funder_type: Akademi / yrkesförening
+  geo_level: Nationell
+  profession_requirement: unclear
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K105
+  - K302
+source_status: Delvis kontrollerad
+last_checked: 2026-12-16
+checked_by: agent
+next_check: 2027-01-04
+evidence:
+  - field: tags.profession_requirement
+    old: null
+    new: unclear
+    date: 2026-12-15
+    by: human
+    note: Godkänt av Fotis 2026-12-15. Yrkeskravet är inte klarlagt i källan.
+  - field: dates.opens_text
+    old: 1 december
+    new: 10 december
+    date: 2026-12-16
+    by: human
+    quote: Ansökningsperiod 10 december - 1 februari
+    url: https://www.sls.se/vetenskap/sok-anslag
+    note: Godkänt av Fotis 2026-12-16. Hittat av agenterna i torrkörningen.
+  - field: dates.opens_text
+    old: 10 december
+    new: 10 december 2026
+    date: 2026-12-16
+    by: human
+    quote: Ansökningsperiod 10 december 2026 - 1 februari 2027
+    url: https://www.sls.se/vetenskap/sok-anslag/bengt-ihres-fond-projekt
+    note: Godkänt av Fotis 2026-12-16. Samma period står på sidorna för Bengt Ihres fond, Björklunds fond och Cronqvists stiftelse.
+  - field: dates.closes_text
+    old: 1 februari
+    new: 1 februari 2027
+    date: 2026-12-16
+    by: human
+    quote: Ansökningsperiod 10 december 2026 - 1 februari 2027
+    url: https://www.sls.se/vetenskap/sok-anslag/bengt-ihres-fond-projekt
+    note: Godkänt av Fotis 2026-12-16. Samma period står på sidorna för Bengt Ihres fond, Björklunds fond och Cronqvists stiftelse.
+  - field: dates.basis
+    old: Återkommande gemensam period; kontrollera fond
+    new: Publicerad omgång 2026/2027; kontrollera fond
+    date: 2026-12-16
+    by: human
+    quote: Ansökningsperiod 10 december 2026 - 1 februari 2027
+    url: https://www.sls.se/vetenskap/sok-anslag/bengt-ihres-fond-projekt
+    note: Godkänt av Fotis 2026-12-16. Samma period står på sidorna för Bengt Ihres fond, Björklunds fond och Cronqvists stiftelse.
+  - field: dates.status
+    old: Återkommande period – ej bekräftad för nästa omgång
+    new: Bekräftad kommande deadline
+    date: 2026-12-16
+    by: human
+    quote: Ansökningsperiod 10 december 2026 - 1 februari 2027
+    url: https://www.sls.se/vetenskap/sok-anslag/bengt-ihres-fond-projekt
+    note: Godkänt av Fotis 2026-12-16. Samma period står på sidorna för Bengt Ihres fond, Björklunds fond och Cronqvists stiftelse.
+  - field: dates.next_opening
+    old: null
+    new: 2026-12-10
+    date: 2026-12-16
+    by: human
+    quote: Ansökningsperiod 10 december 2026 - 1 februari 2027
+    url: https://www.sls.se/vetenskap/sok-anslag/bengt-ihres-fond-projekt
+    note: Godkänt av Fotis 2026-12-16. Samma period står på sidorna för Bengt Ihres fond, Björklunds fond och Cronqvists stiftelse.
+  - field: dates.next_deadline
+    old: null
+    new: 2027-02-01
+    date: 2026-12-16
+    by: human
+    quote: Ansökningsperiod 10 december 2026 - 1 februari 2027
+    url: https://www.sls.se/vetenskap/sok-anslag/bengt-ihres-fond-projekt
+    note: Godkänt av Fotis 2026-12-16. Samma period står på sidorna för Bengt Ihres fond, Björklunds fond och Cronqvists stiftelse.
+  - field: sources
+    old:
+      - K105
+    new:
+      - K105
+      - K302
+    date: 2026-12-16
+    by: human
+    quote: Ansökningsperiod 10 december 2026 - 1 februari 2027
+    url: https://www.sls.se/vetenskap/sok-anslag/bengt-ihres-fond-projekt
+    note: Källan till datumen som Fotis godkände 2026-12-16.
+status_history: []

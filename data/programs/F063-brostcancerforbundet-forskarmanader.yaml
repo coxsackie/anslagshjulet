@@ -1,0 +1,49 @@
+id: F063
+slug: brostcancerforbundet-forskarmanader
+fields:
+  - medicin-halsa
+funder: brostcancerforbundet
+name: Forskarmånader
+subject: Bröstcancer
+eligibility: Doktorand eller disputerad enligt utlysningens villkor.
+career_level: Doktorand; disputerad
+geography: Sverige
+amount: Ersättning för forskningstid; nivå ej verifierad
+amount_type: Ej standardiserat
+duration: Månader
+notes: Kontrollera omfattning och krav på klinisk anställning.
+dates:
+  opens_text: Se årets utlysning
+  closes_text: 7 juni 2026
+  basis: Datum gäller 2026; nästa omgång måste bekräftas
+  status: Senaste omgång passerad – nästa ej bekräftad
+  opens_months: []
+  opens_precision: null
+  closes_months:
+    - 6
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Doktorand
+    - Kliniskt verksam
+    - Alla disputerade
+  topics:
+    - Cancer
+    - Kvinnohälsa och reproduktion
+  support_type: Lön / karriär / stipendium
+  funder_type: Insamlings- / patientorganisation
+  geo_level: Nationell
+  profession_requirement: unclear
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K064
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-02-01
+evidence: []
+status_history: []

@@ -1,0 +1,54 @@
+id: F183
+slug: region-vastmanland-forskningsmedel-och-stimuleringsbidrag
+fields:
+  - medicin-halsa
+funder: region-vastmanland
+name: Forskningsmedel och stimuleringsbidrag
+subject: Klinisk forskning; vård; hälsa
+eligibility: Regional anställning och projekt enligt FoU-villkoren.
+career_level: Doktorand; disputerad enligt stödform
+geography: Västmanland
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Varierar mellan utlysningar
+notes: Separata doktorand- och forskarförordnanden finns.
+dates:
+  opens_text: "Projekt: 1 mars; små stöd januari/augusti"
+  closes_text: "Projekt: 31 mars; små stöd 31 maj/31 december"
+  basis: Återkommande perioder enligt regionen
+  status: Återkommande period – ej bekräftad för nästa omgång
+  opens_months:
+    - 3
+    - 1
+    - 8
+  opens_precision: month
+  closes_months:
+    - 3
+    - 5
+    - 12
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Doktorand
+    - Alla disputerade
+  topics:
+    - Öppet ämne inom medicin och hälsa
+    - Klinisk forskning och behandlingsstudier
+  support_type: Projekt / drift
+  funder_type: Region / ALF
+  geo_level: Regional
+  profession_requirement: null
+  institutions: []
+  regions:
+    - vastmanland
+status: Aktiv
+sources:
+  - K183
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-02-01
+evidence: []
+status_history: []

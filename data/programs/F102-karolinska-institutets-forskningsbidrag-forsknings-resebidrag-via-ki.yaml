@@ -1,0 +1,74 @@
+id: F102
+slug: karolinska-institutets-forskningsbidrag-forsknings-resebidrag-via-ki
+fields:
+  - medicin-halsa
+funder: karolinska-institutets-forskningsbidrag
+name: Forsknings-/resebidrag via KI
+subject: Medicin
+eligibility: Disputerad och KI-anknuten.
+career_level: Disputerad
+geography: Karolinska Institutet
+amount: 20 000–50 000 SEK/person/år; vissa yngre får extra 100 000 SEK totalt
+amount_type: Publicerat normalintervall
+duration: 2 år
+notes: Utlysning vartannat år; nästa anges till 2028.
+dates:
+  opens_text: 7 april
+  closes_text: 28 april
+  basis: Datum gäller 2026; nästa omgång måste bekräftas
+  status: Återkommande period – ej bekräftad för nästa omgång
+  opens_months:
+    - 4
+  opens_precision: month
+  closes_months:
+    - 4
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+  recurrence: biennial
+  next_year: 2028
+tags:
+  career:
+    - Alla disputerade
+  topics:
+    - Öppet ämne inom medicin och hälsa
+  support_type: Projekt / drift
+  funder_type: Lärosäte (lokala medel)
+  geo_level: Lokal / regional
+  profession_requirement: null
+  institutions:
+    - karolinska-institutet
+  regions: []
+status: Aktiv
+sources:
+  - K108
+source_status: Centrala villkor kontrollerade
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2026-12-17
+evidence:
+  - field: tags.support_type
+    old: Resa / vistelse
+    new: Projekt / drift
+    date: 2026-12-15
+    by: human
+    quote: Bidraget får användas för kostnader som är direkt kopplade till din forskning
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/karolinska-institutets-forskningsbidrag
+    note: Godkänt av Fotis 2026-12-15. Stödformen rättad efter vad källan säger att pengarna går till.
+  - field: dates.recurrence
+    old: null
+    new: biennial
+    date: 2026-12-15
+    by: human
+    quote: Nästa utlysning sker 2028.
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/karolinska-institutets-forskningsbidrag
+    note: Godkänt av Fotis 2026-12-15. Utlyses vartannat år.
+  - field: dates.next_year
+    old: null
+    new: 2028
+    date: 2026-12-15
+    by: human
+    quote: Nästa utlysning sker 2028.
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/karolinska-institutets-forskningsbidrag
+    note: Godkänt av Fotis 2026-12-15. Nästa utlysningsår enligt källan.
+status_history: []

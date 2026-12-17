@@ -1,0 +1,50 @@
+id: F197
+slug: eu-marie-skodowska-curie-actions-msca-doctoral-networks
+fields:
+  - medicin-halsa
+funder: eu-marie-sklodowska-curie-actions-msca
+name: Doctoral Networks
+subject: Alla forskningsämnen; internationell forskarutbildning
+eligibility: Organisationer söker nätverksbidrag. Doktorander söker senare annonserade anställningar; mobilitetskrav gäller.
+career_level: Doktorand genom rekrytering; senior som koordinator
+geography: Internationellt konsortium
+amount: EU-enhetskostnader; total beror på antal doktorandmånader
+amount_type: Enhetskostnader
+duration: Nätverk upp till 4 år; joint doctorate upp till 5 år
+notes: Nätverksutlysningen är inte en individuell stipendieansökan för doktoranden.
+dates:
+  opens_text: 28 maj
+  closes_text: 24 november 2026
+  basis: Datum gäller 2026; nästa omgång måste bekräftas
+  status: Senaste omgång passerad – nästa ej bekräftad
+  opens_months:
+    - 5
+  opens_precision: month
+  closes_months:
+    - 11
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Doktorand
+    - Senior
+  topics:
+    - Öppet ämne inom medicin och hälsa
+  support_type: Nätverk / konferens
+  funder_type: EU / europeiskt partnerskap
+  geo_level: Europa
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K201
+  - K202
+  - K203
+source_status: Centrala villkor kontrollerade
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-01-16
+evidence: []
+status_history: []

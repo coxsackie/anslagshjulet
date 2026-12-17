@@ -1,0 +1,241 @@
+---
+import MainChoices from '../components/MainChoices.astro';
+import SearchBox from '../components/SearchBox.astro';
+import Wheel from '../components/Wheel.astro';
+import Base from '../layouts/Base.astro';
+import { loadDataset } from '../lib/data.ts';
+import { buildRows } from '../lib/listing.ts';
+import { daysText, shortDate, SOON_DAYS, todayInSweden, URGENT_DAYS } from '../lib/schedule.ts';
+import { loadVocabulary } from '../lib/vocabulary.ts';
+import { buildWheel, closingSoon, openingSoon } from '../lib/wheel.ts';
+
+const data = loadDataset();
+const vocabulary = loadVocabulary();
+const today = todayInSweden();
+const rows = buildRows(data, vocabulary, today);
+const views = vocabulary.wheel.views.map((view) => {
+  const rings = buildWheel(rows, vocabulary, today, view);
+  return { ...view, rings, count: new Set(rings.flatMap((r) => r.entries.map((e) => e.row.program.id))).size };
+});
+const soon = closingSoon(rows);
+const opening = openingSoon(rows, vocabulary, today);
+const funders = new Set(rows.map((r) => r.program.funder)).size;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const items = JSON.stringify(rows.map(({ item }) => ({ ...item, text: '' }))).replace(/</g, '\\u003c');
+/** Så många visas på startsidan. Resten finns i sidan, dolda, så att listorna kan följa besökarens val. */
+const SOON_SHOWN = 8;
+const OPENING_SHOWN = 9;
+const withoutYear = (date: string) => date.replace(/ \d{4}$/, '');
+---
+<Base title="Anslagshjulet – vilka anslag kan du söka, och när?" description="Forskningsfinansiering inom medicin och hälsa: vilka anslag du kan söka, och när.">
+  <section class="wrap hero">
+    <div class="intro">
+      <p class="eyebrow">{rows.length} program från {funders} finansiärer</p>
+      <h1>Vilka anslag kan du söka – och när?</h1>
+      <p class="lead">Här hittar du anslag för forskning inom medicin och hälsa. Se vilka finansiärer som passar ditt karriärsteg och ditt område, när de brukar öppna och vad som redan är bekräftat. För forskare, läkare, sjuksköterskor och andra vårdprofessioner.</p>
+      <form id="choices" action={`${base}/program`} method="get">
+        <MainChoices vocabulary={vocabulary}>
+          <button class="button" type="submit" id="show">Visa alla {rows.length} program</button>
+        </MainChoices>
+      </form>
+      <form class="search" action={`${base}/program`} method="get" role="search" autocomplete="off">
+        <SearchBox id="q" choices="#choices" />
+      </form>
+    </div>
+    <figure>
+      {views.map((w, i) => <Wheel id={w.id} label={w.label} hidden={i > 0} rings={w.rings} today={today} soon={soon.length} soonDays={SOON_DAYS} />)}
+      <figcaption>
+        <ul role="list">{vocabulary.wheel.rings.map((r) => <li><i class={r.id} />{r.label}</li>)}</ul>
+        <p>Ringarna läses utifrån och in. Heldragen båge: bekräftade datum. Streckad: brukar vara öppet. {views.map((w, i) => <span data-view={w.id} hidden={i > 0}>Hjulet visar {w.count} {w.label} program med öppet ämne. </span>)}<span id="dimmed" hidden>Nedtonade bågar passar inte dina val. </span><a href={`${base}/arshjulet`}>Se alla program månad för månad</a></p>
+      </figcaption>
+    </figure>
+  </section>
+
+  <section class="soon">
+    <div class="wrap">
+      <div class="head">
+        <h2>Stänger snart</h2>
+        {soon.length > 0 && <a id="soon-link" href={`${base}/program?inom=${SOON_DAYS}`}>Alla {soon.length} som stänger inom {SOON_DAYS} dagar</a>}
+      </div>
+      {/* Rollerna skrivs ut eftersom raderna ritas om på mobil och annars tappar tabellens struktur i skärmläsare. */}
+      {soon.length === 0 ? <p>Inget program har en bekräftad sista dag inom {SOON_DAYS} dagar.</p> : (
+        <table role="table" id="soon">
+          <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Sista dag</th><th role="columnheader" scope="col">Finansiär</th><th role="columnheader" scope="col">Program</th><th role="columnheader" scope="col">Karriärsteg</th><th role="columnheader" scope="col">Kvar</th></tr></thead>
+          <tbody role="rowgroup">
+            {soon.map(({ program: p, funder, schedule: { closes } }, i) => (
+              <tr role="row" data-id={p.id} hidden={i >= SOON_SHOWN} class:list={{ urgent: closes.daysLeft! <= URGENT_DAYS }}>
+                <td role="cell" class="day">{withoutYear(closes.text)}</td>
+                <th role="rowheader" scope="row">{funder}</th>
+                <td role="cell" class="name"><a href={`${base}/program/${p.slug}`}>{p.name}</a></td>
+                <td role="cell" class="level">{p.career_level}</td>
+                <td role="cell" class="left">{daysText(closes.daysLeft!)}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      )}
+      <p id="soon-none" hidden>Inget program som passar dina val har en bekräftad sista dag inom {SOON_DAYS} dagar.</p>
+      <p class="note">Här visas bara bekräftade datum. Dagarna är räknade från {shortDate(today)}.</p>
+    </div>
+  </section>
+
+  {opening.length > 0 && (
+    <section class="prepare">
+      <div class="wrap">
+        <h2>Börja förbereda</h2>
+        <p>Nationella och internationella program med öppet ämne som öppnar, eller brukar öppna, inom tre månader.</p>
+        <ul role="list" id="opening">
+          {opening.map(({ program: p, funder, schedule }, i) => (
+            <li data-id={p.id} hidden={i >= OPENING_SHOWN}><span class="day">{schedule.opens!.text}</span><a href={`${base}/program/${p.slug}`}>{p.name}</a><span>{funder}</span></li>
+          ))}
+        </ul>
+        <p id="opening-none" hidden>Inget av dem passar dina val.</p>
+        <p><a id="opening-link" href={`${base}/program?sort=oppnar`}>Alla program, de som öppnar först överst</a></p>
+      </div>
+    </section>
+  )}
+
+  <section class="wrap promises">
+    <div><h2>Påminnelser i din egen kalender</h2><p>Få en händelse tre månader innan ett program öppnar, en när det öppnar och en på sista ansökningsdagen. Vi sparar inga personuppgifter. <a href={`${base}/prenumerera`}>Prenumerera på kalender</a></p></div>
+    <div><h2>Vilka anslag finns med?</h2><p>Anslag för forskning inom medicin och hälsa, även vård, omvårdnad och folkhälsa. Breda program som är öppna för fler ämnen finns med när medicin och hälsa kan ingå. Program som bara gäller andra fält är inte med, och listan kan sakna program.</p></div>
+    <div><h2>Varje uppgift har en källa</h2><p>Belopp, datum och behörighet länkar till finansiärens egen sida, med datum för senaste kontroll. Gamla uppgifter märks tydligt.</p></div>
+    <div><h2>Lokala och regionala medel</h2><p>Utöver nationella, nordiska och europeiska program finns regionala forskningsmedel och lokala fonder vid lärosätena.</p></div>
+  </section>
+
+  <script type="application/json" id="items" is:inline set:html={items} />
+  <script type="application/json" id="views" is:inline set:html={JSON.stringify(views.map(({ id, groups }) => ({ id, groups })))} />
+  <script type="application/json" id="limits" is:inline set:html={JSON.stringify({ soon: SOON_SHOWN, opening: OPENING_SHOWN, days: SOON_DAYS })} />
+</Base>
+
+<script>
+  import { matches, type ListItem } from '../lib/filter.ts';
+  import { readForm } from '../lib/form.ts';
+
+  const form = document.querySelector<HTMLFormElement>('#choices')!;
+  const button = document.querySelector<HTMLButtonElement>('#show')!;
+  const dimmed = document.querySelector<HTMLElement>('#dimmed')!;
+  const items: ListItem[] = JSON.parse(document.querySelector('#items')!.textContent!);
+  const views: { id: string; groups: string[] }[] = JSON.parse(document.querySelector('#views')!.textContent!);
+  const arcs = [...document.querySelectorAll<SVGGElement>('.wheel [data-id]')];
+
+  const limits: { soon: number; opening: number; days: number } = JSON.parse(document.querySelector('#limits')!.textContent!);
+
+  /** Visar de första raderna som passar valen och returnerar hur många som passar totalt. */
+  function showFirst(selector: string, shown: Set<string>, limit: number): number {
+    let count = 0;
+    for (const row of document.querySelectorAll<HTMLElement>(`${selector} [data-id]`)) row.hidden = !shown.has(row.dataset.id!) || ++count > limit;
+    return count;
+  }
+
+  /** Länk till listan med samma val som här, plus ett eget filter eller en egen sortering. */
+  function linkTo(selector: string, params: URLSearchParams, key: string, value: string) {
+    const link = document.querySelector<HTMLAnchorElement>(selector);
+    if (!link) return;
+    const query = new URLSearchParams(params);
+    query.set(key, value);
+    link.href = `${form.action}?${query}`;
+  }
+
+  function update() {
+    const params = readForm(form);
+    const shown = new Set(items.filter((item) => matches(item, params)).map((item) => item.id));
+    button.textContent = params.size ? `Visa mina ${shown.size} program` : `Visa alla ${items.length} program`;
+    for (const arc of arcs) arc.classList.toggle('off', !shown.has(arc.dataset.id!));
+    // Hjulet byter läge när alla valda grupper hör till ett annat läge än det första.
+    const groups = params.getAll('niva');
+    const view = (groups.length > 0 && views.find((v) => groups.every((g) => v.groups.includes(g)))) || views[0];
+    for (const el of document.querySelectorAll<HTMLElement>('figure [data-view]')) el.hidden = el.dataset.view !== view.id;
+    updateLists(params, shown);
+    dimmed.hidden = !document.querySelector(`.wheel[data-view="${view.id}"] .off`);
+  }
+
+  function updateLists(params: URLSearchParams, shown: Set<string>) {
+    const soon = showFirst('#soon', shown, limits.soon);
+    for (const el of document.querySelectorAll('[data-soon]')) el.textContent = String(soon);
+    const table = document.querySelector<HTMLElement>('#soon');
+    if (table) {
+      table.hidden = soon === 0;
+      document.querySelector<HTMLElement>('#soon-none')!.hidden = soon > 0;
+      const link = document.querySelector<HTMLElement>('#soon-link')!;
+      link.hidden = soon === 0;
+      link.textContent = params.size ? `Visa ${soon} som passar och stänger inom ${limits.days} dagar` : `Alla ${soon} som stänger inom ${limits.days} dagar`;
+      linkTo('#soon-link', params, 'inom', String(limits.days));
+    }
+    const opening = document.querySelector<HTMLElement>('#opening');
+    if (opening) {
+      opening.hidden = showFirst('#opening', shown, limits.opening) === 0;
+      document.querySelector<HTMLElement>('#opening-none')!.hidden = !opening.hidden;
+      linkTo('#opening-link', params, 'sort', 'oppnar');
+      document.querySelector('#opening-link')!.textContent = `${params.size ? 'Program som passar mig' : 'Alla program'}, de som öppnar först överst`;
+    }
+  }
+
+  form.addEventListener('input', update);
+  form.addEventListener('submit', (event) => {
+    event.preventDefault();
+    const query = readForm(form).toString();
+    location.href = form.action + (query ? `?${query}` : '');
+  });
+  // Webbläsaren kan återställa valen när man går tillbaka.
+  addEventListener('pageshow', update);
+</script>
+
+<style>
+  .hero { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); gap: 56px; align-items: center; padding-block: 56px 64px; }
+  .intro, form { display: flex; flex-direction: column; gap: 24px; min-width: 0; }
+  form { gap: 18px; }
+  h1 { text-wrap: balance; }
+  .lead { max-width: 560px; font-size: 1.1875rem; color: var(--text-secondary); }
+  figure { margin: 0; display: flex; flex-direction: column; align-items: center; gap: 18px; min-width: 0; }
+  figcaption { max-width: 520px; font-size: 0.8125rem; color: var(--text-secondary); text-align: center; }
+  figcaption ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 20px; margin: 0 0 10px; padding: 0; list-style: none; }
+  figcaption li { display: inline-flex; align-items: center; gap: 6px; }
+  figcaption i { width: 14px; height: 6px; }
+  .etablerad { background: var(--text); }
+  .tidig { background: var(--green); }
+  .doktorand-postdok { background: var(--accent); }
+  .kliniskt { background: var(--ochre); }
+
+  [hidden] { display: none !important; }
+  h2 { font-size: clamp(1.75rem, 4vw, 2.125rem); letter-spacing: -0.015em; }
+  .soon { border-top: 1px solid var(--text); }
+  .soon .wrap, .prepare .wrap { display: flex; flex-direction: column; gap: 20px; padding-block: 48px 56px; }
+  .head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 12px; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.9375rem; }
+  th, td { padding: 14px 24px 14px 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+  thead th { border-color: var(--text); font-family: var(--font-mono); font-size: 0.75rem; font-weight: 500; text-transform: uppercase; color: var(--text-muted); }
+  tbody th { width: 30%; font-weight: 600; }
+  .day { font-family: var(--font-mono); font-weight: 500; white-space: nowrap; }
+  td.day { width: 12%; font-size: 1rem; }
+  .level { color: var(--text-secondary); }
+  th:last-child, td:last-child { padding-right: 0; text-align: right; }
+  .left { font-family: var(--font-mono); font-size: 0.875rem; white-space: nowrap; }
+  .urgent .day, .urgent .left { color: var(--urgent); }
+  .note { font-size: 0.875rem; color: var(--text-muted); }
+
+  .prepare { background: var(--section); border-block: 1px solid var(--line); }
+  .prepare p { max-width: 720px; color: var(--text-secondary); }
+  .prepare ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--border); }
+  .prepare li { display: flex; flex-direction: column; gap: 4px; padding: 18px 20px 20px 0; border-bottom: 1px solid var(--border); font-size: 0.875rem; color: var(--text-secondary); }
+  .prepare li a { font-weight: 600; font-size: 1rem; color: var(--text); }
+  .prepare li a:hover { color: var(--accent); }
+  .prepare .day { color: var(--green); white-space: normal; }
+
+  .promises { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 40px; padding-block: 56px; }
+  .promises h2 { margin-bottom: 10px; font-size: 1.375rem; }
+  .promises p { max-width: 560px; font-size: 0.9375rem; color: var(--text-secondary); }
+
+  @media (max-width: 960px) {
+    .hero { grid-template-columns: minmax(0, 1fr); gap: 48px; padding-block: 40px 48px; }
+  }
+  @media (max-width: 720px) {
+    thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    table, tbody { display: block; }
+    tbody { border-top: 1px solid var(--text); }
+    tr { display: grid; grid-template-columns: 1fr auto; gap: 2px 16px; padding-block: 14px; border-bottom: 1px solid var(--line); }
+    tbody th, td, td.day { width: auto; padding: 0; border: 0; }
+    .left { grid-area: 1 / 2; }
+    tbody th, .name, .level { grid-column: 1 / -1; }
+    .button { width: 100%; }
+  }
+</style>

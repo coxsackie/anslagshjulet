@@ -1,0 +1,56 @@
+id: F173
+slug: region-orebro-lan-orebro-universitet-fou-medel-forskningsveckor-alf
+fields:
+  - medicin-halsa
+funder: region-orebro-lan-orebro-universitet
+name: FoU-medel; forskningsveckor; ALF
+subject: Klinisk forskning; vård; hälsa
+eligibility: Regional anställning eller förenad tjänst med minst 25 % klinik enligt stödform.
+career_level: Doktorand; disputerad enligt stödform
+geography: Örebro; USÖ
+amount: Forskningstid; projektbelopp varierar
+amount_type: Ej standardiserat
+duration: Veckor / projekt / karriärstöd
+notes: Predoktoralt startstöd och doktorand-/postdokstöd skiljs åt.
+dates:
+  opens_text: Vanligen två omgångar
+  closes_text: Se Researchweb
+  basis: Två årliga omgångar enligt regionen
+  status: Okänd / per utlysning
+  opens_months: []
+  opens_precision: null
+  closes_months: []
+  closes_precision: null
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Doktorand
+    - Alla disputerade
+  topics:
+    - Öppet ämne inom medicin och hälsa
+    - Klinisk forskning och behandlingsstudier
+  support_type: Lön / karriär / stipendium
+  funder_type: Region / ALF
+  geo_level: Regional
+  profession_requirement: unclear
+  institutions:
+    - orebro-universitet
+  regions:
+    - orebro-lan
+status: Aktiv
+sources:
+  - K172
+  - K173
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-04-23
+evidence:
+  - field: tags.profession_requirement
+    old: null
+    new: unclear
+    date: 2026-12-15
+    by: human
+    note: Godkänt av Fotis 2026-12-15. Yrkeskravet är inte klarlagt i källan.
+status_history: []

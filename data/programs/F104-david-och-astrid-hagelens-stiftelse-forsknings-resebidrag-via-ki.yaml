@@ -1,0 +1,56 @@
+id: F104
+slug: david-och-astrid-hagelens-stiftelse-forsknings-resebidrag-via-ki
+fields:
+  - medicin-halsa
+funder: david-och-astrid-hagelens-stiftelse
+name: Forsknings-/resebidrag via KI
+subject: Medicinsk forskning
+eligibility: KI-anknuten; 2026 disputation 15 september 2023–15 september 2026; inte docent.
+career_level: Postdok högst 3 år
+geography: Karolinska Institutet
+amount: 600 000 SEK för lön
+amount_type: Fast belopp
+duration: 1 år
+notes: Ett års förnyelse kan sökas.
+dates:
+  opens_text: 1 september
+  closes_text: 15 september
+  basis: Datum gäller 2026; nästa omgång måste bekräftas
+  status: Återkommande period – ej bekräftad för nästa omgång
+  opens_months:
+    - 9
+  opens_precision: month
+  closes_months:
+    - 9
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Postdok
+  topics:
+    - Öppet ämne inom medicin och hälsa
+  support_type: Lön / karriär / stipendium
+  funder_type: Privat stiftelse
+  geo_level: Lokal / regional
+  profession_requirement: null
+  institutions:
+    - karolinska-institutet
+  regions: []
+status: Aktiv
+sources:
+  - K110
+source_status: Centrala villkor kontrollerade
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-05-19
+evidence:
+  - field: tags.support_type
+    old: Resa / vistelse
+    new: Lön / karriär / stipendium
+    date: 2026-12-15
+    by: human
+    quote: Hela beloppet går till institutionen, som sedan betalar ut månadslön.
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/david-och-astrid-hagelens-stiftelse
+    note: Godkänt av Fotis 2026-12-15. Stödformen rättad efter vad källan säger att pengarna går till.
+status_history: []

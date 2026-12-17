@@ -1,0 +1,50 @@
+id: F167
+slug: region-skane-lunds-universitet-alf-karriarstod-odontologiska-forskningsmedel
+fields:
+  - medicin-halsa
+funder: region-skane-lunds-universitet
+name: ALF; karriärstöd; odontologiska forskningsmedel
+subject: Klinisk forskning; vård; hälsa
+eligibility: Anställning och karriärnivå enligt respektive stödform.
+career_level: Doktorand; disputerad enligt stödform
+geography: Skåne; LU; universitetssjukvård
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Varierar mellan utlysningar
+notes: Karriärstöd från student till docent samt odontologiska medel har olika krav.
+dates:
+  opens_text: Per stödform
+  closes_text: Per stödform
+  basis: Årskalender och programlistor
+  status: Okänd / per utlysning
+  opens_months: []
+  opens_precision: null
+  closes_months: []
+  closes_precision: null
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Doktorand
+    - Alla disputerade
+  topics:
+    - Öppet ämne inom medicin och hälsa
+    - Klinisk forskning och behandlingsstudier
+  support_type: Lön / karriär / stipendium
+  funder_type: Region / ALF
+  geo_level: Regional
+  profession_requirement: null
+  institutions:
+    - lunds-universitet
+  regions:
+    - skane
+status: Aktiv
+sources:
+  - K146
+  - K166
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-04-23
+evidence: []
+status_history: []

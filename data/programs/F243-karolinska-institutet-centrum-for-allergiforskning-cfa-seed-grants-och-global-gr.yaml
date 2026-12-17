@@ -1,0 +1,49 @@
+id: F243
+slug: karolinska-institutet-centrum-for-allergiforskning-cfa-seed-grants-och-global-gr
+fields:
+  - medicin-halsa
+funder: karolinska-institutet-centrum-for-allergiforskning-cfa
+name: Seed grants och Global grants
+subject: Allergi
+eligibility: Seniora doktorander (efter halvtid) och forskare högst 4 år efter disputation vid KI. Seed grant söks av två medsökande.
+career_level: Doktorand; postdok
+geography: Karolinska Institutet
+amount: Seed grant 200 000 SEK; Global grant 50 000 SEK
+amount_type: Fast belopp
+duration: 1 år
+notes: Två bidrag av varje typ. Global grant avser resa och boende för forskningsbesök.
+dates:
+  opens_text: Vår 2026
+  closes_text: 30 juni 2026 (utlysning för 2027)
+  basis: Datum gäller 2026; nästa omgång måste bekräftas
+  status: Senaste omgång passerad – nästa ej bekräftad
+  opens_months:
+    - 3
+  opens_precision: season
+  closes_months:
+    - 6
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Doktorand
+    - Postdok
+  topics:
+    - Infektion, immunologi och allergi
+  support_type: Projekt / drift
+  funder_type: Lärosäte (lokala medel)
+  geo_level: Lokal / regional
+  profession_requirement: null
+  institutions:
+    - karolinska-institutet
+  regions: []
+status: Aktiv
+sources:
+  - K297
+source_status: Centrala villkor kontrollerade
+last_checked: 2026-12-10
+checked_by: import
+next_check: 2027-02-01
+evidence: []
+status_history: []

@@ -1,0 +1,66 @@
+id: F088
+slug: carl-axel-palms-omvardnads-och-utvecklingsstiftelse-forsknings-utvecklingsstipen
+fields:
+  - medicin-halsa
+funder: carl-axel-palms-omvardnads-och-utvecklingsstiftelse
+name: Forsknings-/utvecklingsstipendier
+subject: Etik; värdegrund; omvårdnad
+eligibility: Främst legitimerade sjuksköterskor; naturvetenskaplig forskning och yrkesfrågor ingår inte.
+career_level: Junior; senior
+geography: Sverige/Norden; ibland internationellt
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Projekt
+notes: Det separata priset på 100 000 SEK är nominering, inte detta sökbara stipendium.
+dates:
+  opens_text: Ej verifierat
+  closes_text: 15 oktober 2026
+  basis: Datum gäller 2026; nästa omgång måste bekräftas
+  status: Senaste omgång passerad – nästa ej bekräftad
+  opens_months: []
+  opens_precision: null
+  closes_months:
+    - 10
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Tidig forskare
+    - Senior
+    - Vårdprofession
+  topics:
+    - Omvårdnad och vårdvetenskap
+  support_type: Lön / karriär / stipendium
+  funder_type: Privat stiftelse
+  geo_level: Norden
+  profession_requirement: unclear
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K094
+source_status: Primärkälla; vissa fält återstår
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-03-18
+evidence:
+  - field: tags.support_type
+    old: Nominering
+    new: Lön / karriär / stipendium
+    date: 2026-12-15
+    by: human
+    quote: delar ut ett stipendium i samarbete med Svensk sjuksköterskeförening
+    url: https://swenurse.se/fonder-och-stipendier/projektmedel/carl-axel-palms-omvardnads-och-utvecklingsstiftelse
+    note: Godkänt av Fotis 2026-12-15. Stödformen rättad efter vad källan säger att pengarna går till.
+  - field: status
+    old: Nominering
+    new: Aktiv
+    date: 2026-12-15
+    by: human
+    quote: Välkommen att skicka in din ansökan till Svensk sjuksköterskeförenings kansli
+    url: https://swenurse.se/fonder-och-stipendier/projektmedel/carl-axel-palms-omvardnads-och-utvecklingsstiftelse
+    note: Godkänt av Fotis 2026-12-15. Stipendiet söks direkt. Nomineringen gäller ett annat pris.
+status_history:
+  - date: 2026-12-15
+    note: Status ändrad från Nominering till Aktiv. Stipendiet söks direkt. Nomineringen gäller ett annat pris.

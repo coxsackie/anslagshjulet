@@ -1,0 +1,115 @@
+id: F077
+slug: stiftelsen-solstickan-doktorandstipendier
+fields:
+  - medicin-halsa
+funder: stiftelsen-solstickan
+name: Doktorandstipendier
+subject: Barn; äldre; funktionsnedsättning
+eligibility: Odisputerad doktorand med projekt inom stiftelsens ändamål.
+career_level: Doktorand
+geography: Sverige
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Kortare forskningsperiod
+notes: Stipendium, inte full finansiering av forskarutbildningen.
+dates:
+  opens_text: 1 november
+  closes_text: 31 december
+  basis: Årlig period enligt finansiären; kontrollera årets datum
+  status: Återkommande period – ej bekräftad för nästa omgång
+  opens_months:
+    - 11
+  opens_precision: month
+  closes_months:
+    - 12
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Doktorand
+  topics:
+    - Barn och unga
+    - Äldre och geriatrik
+    - Funktionsnedsättning och rehabilitering
+  support_type: Lön / karriär / stipendium
+  funder_type: Privat stiftelse
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K081
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-04-23
+evidence:
+  - field: dates.opens_text
+    old: Se ny utlysning
+    new: 1 november
+    date: 2026-12-16
+    by: human
+    quote: Stiftelsen tar emot ansökningar om forskningsstipendium mellan den 1 november - 31 december.
+    url: https://www.stiftelsensolstickan.se/forskarstipendium
+    note: Godkänt av Fotis 2026-12-16. Återkommande period enligt finansiärens sida.
+  - field: dates.closes_text
+    old: Se ny utlysning
+    new: 31 december
+    date: 2026-12-16
+    by: human
+    quote: Stiftelsen tar emot ansökningar om forskningsstipendium mellan den 1 november - 31 december.
+    url: https://www.stiftelsensolstickan.se/forskarstipendium
+    note: Godkänt av Fotis 2026-12-16. Återkommande period enligt finansiärens sida.
+  - field: dates.basis
+    old: Senast verifierad utlysning 2025
+    new: Årlig period enligt finansiären; kontrollera årets datum
+    date: 2026-12-16
+    by: human
+    quote: Stiftelsen tar emot ansökningar om forskningsstipendium mellan den 1 november - 31 december.
+    url: https://www.stiftelsensolstickan.se/forskarstipendium
+    note: Godkänt av Fotis 2026-12-16. Återkommande period enligt finansiärens sida.
+  - field: dates.status
+    old: Okänd / per utlysning
+    new: Återkommande period – ej bekräftad för nästa omgång
+    date: 2026-12-16
+    by: human
+    quote: Stiftelsen tar emot ansökningar om forskningsstipendium mellan den 1 november - 31 december.
+    url: https://www.stiftelsensolstickan.se/forskarstipendium
+    note: Godkänt av Fotis 2026-12-16. Återkommande period enligt finansiärens sida.
+  - field: dates.opens_months
+    old: []
+    new:
+      - 11
+    date: 2026-12-16
+    by: human
+    quote: Stiftelsen tar emot ansökningar om forskningsstipendium mellan den 1 november - 31 december.
+    url: https://www.stiftelsensolstickan.se/forskarstipendium
+    note: Godkänt av Fotis 2026-12-16. Återkommande period enligt finansiärens sida.
+  - field: dates.opens_precision
+    old: null
+    new: month
+    date: 2026-12-16
+    by: human
+    quote: Stiftelsen tar emot ansökningar om forskningsstipendium mellan den 1 november - 31 december.
+    url: https://www.stiftelsensolstickan.se/forskarstipendium
+    note: Godkänt av Fotis 2026-12-16. Återkommande period enligt finansiärens sida.
+  - field: dates.closes_months
+    old: []
+    new:
+      - 12
+    date: 2026-12-16
+    by: human
+    quote: Stiftelsen tar emot ansökningar om forskningsstipendium mellan den 1 november - 31 december.
+    url: https://www.stiftelsensolstickan.se/forskarstipendium
+    note: Godkänt av Fotis 2026-12-16. Återkommande period enligt finansiärens sida.
+  - field: dates.closes_precision
+    old: null
+    new: month
+    date: 2026-12-16
+    by: human
+    quote: Stiftelsen tar emot ansökningar om forskningsstipendium mellan den 1 november - 31 december.
+    url: https://www.stiftelsensolstickan.se/forskarstipendium
+    note: Godkänt av Fotis 2026-12-16. Återkommande period enligt finansiärens sida.
+status_history: []

@@ -1,0 +1,47 @@
+id: F121
+slug: loo-och-hans-ostermans-stiftelse-medicinsk-forskning
+fields:
+  - medicin-halsa
+funder: loo-och-hans-ostermans-stiftelse
+name: Medicinsk forskning
+subject: Geriatrik
+eligibility: Högst 7 år efter disputation; vissa avdrag högst 2 år.
+career_level: Disputerad högst 7 år
+geography: Medicinsk fakultet vid svenskt lärosäte
+amount: 130 000–200 000 SEK
+amount_type: Publicerat normalintervall
+duration: Enligt beslut
+notes: Öppen även utanför KI; högst tre tilldelningar.
+dates:
+  opens_text: 7 april
+  closes_text: 21 april
+  basis: Datum gäller 2026; nästa omgång måste bekräftas
+  status: Återkommande period – ej bekräftad för nästa omgång
+  opens_months:
+    - 4
+  opens_precision: month
+  closes_months:
+    - 4
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Tidig forskare
+  topics:
+    - Äldre och geriatrik
+  support_type: Projekt / drift
+  funder_type: Privat stiftelse
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K127
+source_status: Centrala villkor kontrollerade
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2026-12-17
+evidence: []
+status_history: []

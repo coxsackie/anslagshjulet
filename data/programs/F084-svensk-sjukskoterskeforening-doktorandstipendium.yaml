@@ -1,0 +1,55 @@
+id: F084
+slug: svensk-sjukskoterskeforening-doktorandstipendium
+fields:
+  - medicin-halsa
+funder: svensk-sjukskoterskeforening
+name: Doktorandstipendium
+subject: Omvårdnad
+eligibility: Sjuksköterska och doktorand; medlems- och ansökningskrav enligt föreningen.
+career_level: Doktorand
+geography: Sverige
+amount: 116 000 SEK (2026)
+amount_type: Fast belopp
+duration: Engångsstipendium
+notes: Beloppet höjs med 1 000 SEK/år enligt publicerad regel.
+dates:
+  opens_text: 1 april 2026
+  closes_text: Se aktuell sida
+  basis: Datum gäller 2026; nästa omgång måste bekräftas
+  status: Okänd / per utlysning
+  opens_months:
+    - 4
+  opens_precision: month
+  closes_months: []
+  closes_precision: null
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Doktorand
+    - Vårdprofession
+  topics:
+    - Omvårdnad och vårdvetenskap
+  support_type: Lön / karriär / stipendium
+  funder_type: Privat stiftelse
+  geo_level: Nationell
+  profession_requirement: exclusive
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K090
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2026-12-17
+evidence:
+  - field: tags.profession_requirement
+    old: unclear
+    new: exclusive
+    date: 2026-12-15
+    by: human
+    quote: Vara medlem i Svensk sjuksköterskeförening
+    url: https://swenurse.se/fonder-och-stipendier/doktorandstipendium
+    note: Godkänt av Fotis 2026-12-15. Yrkeskravet kontrollerat mot källan.
+status_history: []

@@ -1,0 +1,49 @@
+id: F013
+slug: vinnova-samverkansprojekt-for-halsosamma-och-resilienta-samhallen
+fields:
+  - medicin-halsa
+funder: vinnova
+name: Samverkansprojekt för hälsosamma och resilienta samhällen
+subject: Hälsa; samhällsinnovation; resiliens
+eligibility: Minst en aktör från offentlig sektor och ett företag. Akademi, institut och civilsamhälle får delta.
+career_level: Konsortium
+geography: Sverige
+amount: Högst 2 000 000 SEK/projekt
+amount_type: Tak
+duration: 18–24 månader
+notes: Universitet med icke-ekonomisk verksamhet kan ha 100 % stöd; övriga aktörer har andra villkor.
+dates:
+  opens_text: 3 juni 2026
+  closes_text: 1 september 2026 kl. 14
+  basis: Specifik omgång 2026
+  status: Senaste omgång passerad – nästa ej bekräftad
+  opens_months:
+    - 6
+  opens_precision: month
+  closes_months:
+    - 9
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Konsortium/organisation
+    - Alla disputerade
+  topics:
+    - Folkhälsa, arbetsliv och välfärd
+    - Medicinteknik och innovation
+  support_type: Innovation / samverkan
+  funder_type: Statlig finansiär
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K012
+source_status: Centrala villkor kontrollerade
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-02-16
+evidence: []
+status_history: []

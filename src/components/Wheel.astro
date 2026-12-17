@@ -1,0 +1,97 @@
+---
+import { MONTHS } from '../lib/dates.ts';
+import { scheduleText, shortDate } from '../lib/schedule.ts';
+import type { Ring } from '../lib/wheel.ts';
+import { dayPosition, type Span } from '../lib/year.ts';
+
+/** Startsidans årshjul: januari överst, medurs. Ringar och bågar kommer från src/lib/wheel.ts. */
+interface Props { id: string; label: string; hidden?: boolean; rings: Ring[]; today: string; soon: number; soonDays: number }
+const { id, label, hidden = false, rings, today, soon, soonDays } = Astro.props;
+
+const CENTER = 260;
+const OUTER = 226;
+const INNER = 86;
+const RING_GAP = 9;
+const LEAST = 0.12; // Kortaste båge, i månader, så att en enda dag syns.
+const pitch = Math.min(9, (OUTER - INNER - RING_GAP * (rings.length - 1)) / rings.reduce((sum, r) => sum + r.lanes, 0));
+const stroke = pitch * 0.72;
+
+const point = (radius: number, month: number) => {
+  const angle = (month / 12) * 2 * Math.PI;
+  return `${(CENTER + radius * Math.sin(angle)).toFixed(2)} ${(CENTER - radius * Math.cos(angle)).toFixed(2)}`;
+};
+const arc = (radius: number, { from, to }: Span) => {
+  const start = Math.min(from, to - LEAST);
+  const end = Math.min(to, start + 11.99);
+  return `M${point(radius, start)} A${radius.toFixed(2)} ${radius.toFixed(2)} 0 ${end - start > 6 ? 1 : 0} 1 ${point(radius, end)}`;
+};
+
+let edge = OUTER;
+const drawn = rings.map((ring) => {
+  const outer = edge;
+  edge -= ring.lanes * pitch + RING_GAP;
+  return { ...ring, outer, paths: ring.entries.map((e) => ({ ...e, radius: outer - (e.lane + 0.5) * pitch })) };
+});
+const now = dayPosition(today);
+---
+<div class="wheel" data-view={id} hidden={hidden}>
+  <svg viewBox="0 0 520 520" role="img" aria-label={`Årshjul med en ring var för ${rings.map((r) => r.label.toLowerCase()).join(', ')}. Bågarna visar när ${label} program med öppet ämne är öppna under året.`}>
+    <circle class="line" cx={CENTER} cy={CENTER} r={OUTER + 5} />
+    {drawn.map((r) => <circle class="line" cx={CENTER} cy={CENTER} r={(r.outer - r.lanes * pitch - RING_GAP / 2).toFixed(2)} />)}
+    {MONTHS.map((name, i) => {
+      const [x, y] = point(OUTER + 20, i + 0.5).split(' ');
+      return (
+        <>
+          <path class="line" d={`M${point(INNER - 4, i)} L${point(OUTER + 12, i)}`} />
+          <text x={x} y={y} text-anchor="middle" dominant-baseline="central">{name.slice(0, 3)}</text>
+        </>
+      );
+    })}
+    {drawn.map((ring) => (
+      <g class={ring.id} stroke-width={stroke.toFixed(2)}>
+        {ring.paths.map((p) => (
+          <g data-id={p.row.program.id}>
+            <title>{`${p.row.funder}: ${p.row.program.name} (${scheduleText(p.row.schedule)})`}</title>
+            {p.arcs.map((a) => <path class={a.confirmed ? 'confirmed' : 'usual'} d={arc(p.radius, a)} />)}
+          </g>
+        ))}
+      </g>
+    ))}
+    <path class="now" d={`M${point(INNER - 4, now)} L${point(OUTER + 5, now)}`} />
+    <circle class="dot" cx={point(OUTER + 5, now).split(' ')[0]} cy={point(OUTER + 5, now).split(' ')[1]} r="5" />
+  </svg>
+  <div class="middle">
+    <span class="date">I dag {shortDate(today).replace(/ \d{4}$/, '')}</span>
+    <strong data-soon>{soon}</strong>
+    <span>program stänger inom {soonDays} dagar</span>
+  </div>
+</div>
+
+<style>
+  .wheel { position: relative; width: 100%; max-width: 560px; }
+  svg { display: block; width: 100%; height: auto; overflow: visible; }
+  svg text { font-family: var(--font-mono); font-size: 11.5px; text-transform: uppercase; fill: var(--text-muted); }
+  .line { fill: none; stroke: var(--line); stroke-width: 1; }
+  g path { fill: none; }
+  .usual { stroke-dasharray: 5 2.5; }
+  .etablerad { stroke: var(--text); }
+  .tidig { stroke: var(--green); }
+  .doktorand-postdok { stroke: var(--accent); }
+  .kliniskt { stroke: var(--ochre); }
+  .now { stroke: var(--text); stroke-width: 2; }
+  .dot { fill: var(--text); }
+  [data-id] { transition: opacity 0.2s; }
+  [data-id].off { opacity: 0.13; }
+  .middle { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; pointer-events: none; font-size: 0.8125rem; line-height: 1.3; color: var(--text-secondary); }
+  .middle span { max-width: 118px; }
+  .middle .date { font-family: var(--font-mono); font-size: 0.75rem; text-transform: uppercase; color: var(--text-muted); }
+  .middle strong { font-family: var(--font-heading); font-size: 2.75rem; line-height: 1.1; color: var(--text); }
+  @media (max-width: 560px) {
+    svg text { font-size: 17px; }
+    .middle { font-size: 0.6875rem; line-height: 1.2; }
+    .middle .date { font-size: 0.625rem; }
+    .middle span { max-width: 84px; }
+    .middle strong { font-size: 1.75rem; }
+  }
+  @media (prefers-reduced-motion: reduce) { [data-id] { transition: none; } }
+</style>

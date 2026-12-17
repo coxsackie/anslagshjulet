@@ -1,0 +1,46 @@
+id: F050
+slug: hjart-lungfonden-forskarmanader
+fields:
+  - medicin-halsa
+funder: hjart-lungfonden
+name: Forskarmånader
+subject: Hjärt-, kärl- och lungsjukdom
+eligibility: Doktorander efter halvtidskontroll och kliniskt verksamma forskare enligt kategori.
+career_level: Doktorand efter halvtid; disputerad kliniker
+geography: Sverige
+amount: Forskningstid; schablon enligt aktuell riktlinje
+amount_type: Ej standardiserat
+duration: Månader
+notes: Särskilt relevant för klinisk forskarutbildning.
+dates:
+  opens_text: Se årets kalender
+  closes_text: Se årets kalender
+  basis: Utlysningsberoende
+  status: Okänd / per utlysning
+  opens_months: []
+  opens_precision: null
+  closes_months: []
+  closes_precision: null
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Doktorand
+    - Kliniskt verksam
+  topics:
+    - Hjärta, kärl och lunga
+  support_type: Lön / karriär / stipendium
+  funder_type: Insamlings- / patientorganisation
+  geo_level: Nationell
+  profession_requirement: unclear
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K050
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-04-23
+evidence: []
+status_history: []

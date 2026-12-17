@@ -1,0 +1,54 @@
+id: F127
+slug: ulla-och-gustaf-af-ugglas-stiftelse-forsknings-resebidrag-via-ki
+fields:
+  - medicin-halsa
+funder: ulla-och-gustaf-af-ugglas-stiftelse
+name: Forsknings-/resebidrag via KI
+subject: Ledsjukdom; särskilt höftledsartros
+eligibility: KI-anknuten forskare inom ändamålet.
+career_level: Forskare
+geography: Karolinska Institutet
+amount: 80 000–250 000 SEK
+amount_type: Publicerat normalintervall
+duration: Enligt beslut
+notes: Forskningsprojekt eller forskningsresa; normalt högst tre tilldelningar.
+dates:
+  opens_text: Se årets utlysning
+  closes_text: Se årets utlysning
+  basis: Datum gäller 2026; nästa omgång måste bekräftas
+  status: Okänd / per utlysning
+  opens_months: []
+  opens_precision: null
+  closes_months: []
+  closes_precision: null
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Alla disputerade
+  topics:
+    - Rörelseorgan, reumatologi och hud
+  support_type: Projekt / drift
+  funder_type: Privat stiftelse
+  geo_level: Lokal / regional
+  profession_requirement: null
+  institutions:
+    - karolinska-institutet
+  regions: []
+status: Aktiv
+sources:
+  - K133
+source_status: Primärkälla; vissa fält återstår
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-04-23
+evidence:
+  - field: tags.support_type
+    old: Resa / vistelse
+    new: Projekt / drift
+    date: 2026-12-15
+    by: human
+    quote: dels som anslag till vetenskaplig forskning, dels som resestipendium för forskning utomlands
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/ulla-och-gustaf-af-ugglas-stiftelse
+    note: Godkänt av Fotis 2026-12-15. Stödformen rättad efter vad källan säger att pengarna går till.
+status_history: []

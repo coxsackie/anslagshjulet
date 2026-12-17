@@ -1,0 +1,46 @@
+id: F074
+slug: sepsisfonden-forskningsanslag
+fields:
+  - medicin-halsa
+funder: sepsisfonden
+name: Forskningsanslag
+subject: Sepsis
+eligibility: Behörighet och eventuell ny utlysning måste bekräftas.
+career_level: Disputerad; forskargrupp
+geography: Sverige
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Ej verifierat i offentlig källa
+notes: Bevaka fonden; ska inte räknas som öppen årlig möjlighet.
+dates:
+  opens_text: Ingen bekräftad ny öppning
+  closes_text: Ingen bekräftad ny deadline
+  basis: Ingen utlysning 2025; 2026 ej bekräftad
+  status: Okänd / per utlysning
+  opens_months: []
+  opens_precision: null
+  closes_months: []
+  closes_precision: null
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Etablerad
+    - Alla disputerade
+  topics:
+    - Infektion, immunologi och allergi
+  support_type: Projekt / drift
+  funder_type: Insamlings- / patientorganisation
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K078
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-04-23
+evidence: []
+status_history: []

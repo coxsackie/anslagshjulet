@@ -1,0 +1,47 @@
+id: F249
+slug: alfred-osterlunds-stiftelse-forskningsanslag
+fields:
+  - medicin-halsa
+funder: alfred-osterlunds-stiftelse
+name: Forskningsanslag
+subject: Reumatiska och allergiska sjukdomar
+eligibility: Forskning som bekämpar reumatiska och allergiska sjukdomar; geografisk avgränsning ej verifierad.
+career_level: Disputerad
+geography: Sverige; kontrollera geografisk avgränsning
+amount: Projektberoende
+amount_type: Ej standardiserat
+duration: 1–3 år
+notes: Endast sekundärkälla; kontrollera stiftelsens egen information.
+dates:
+  opens_text: Ej verifierat
+  closes_text: 15 oktober (årligen)
+  basis: Årlig deadline enligt sekundärkälla
+  status: Återkommande period – ej bekräftad för nästa omgång
+  opens_months: []
+  opens_precision: null
+  closes_months:
+    - 10
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Alla disputerade
+  topics:
+    - Infektion, immunologi och allergi
+    - Rörelseorgan, reumatologi och hud
+  support_type: Projekt / drift
+  funder_type: Privat stiftelse
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K300
+source_status: Identifierad; detaljvillkor behöver kontrolleras
+last_checked: 2026-12-10
+checked_by: import
+next_check: 2027-03-18
+evidence: []
+status_history: []

@@ -1,0 +1,65 @@
+id: F234
+slug: scilifelab-wallenberg-ddls-ddls-postdoctoral-fellowships-akademiska-och-industri
+fields:
+  - medicin-halsa
+funder: scilifelab-wallenberg-ddls
+name: DDLS Postdoctoral Fellowships (akademiska och industriella)
+subject: Datadriven livsvetenskap; precisionsmedicin; AI
+eligibility: Kandidat ansöker tillsammans med föreslagen handledare vid svenskt lärosäte; projekt inom DDLS fyra forskningsområden.
+career_level: Postdok
+geography: Sverige (DDLS-lärosäten)
+amount: 2 MSEK över två år
+amount_type: Publicerat belopp
+duration: Ej verifierat i offentlig källa
+notes: "2026: 15 akademiska och 7 industriella projekt. Postdoks ingår i DDLS Research School. Start väntas hösten efter utlysningen."
+dates:
+  opens_text: 12 januari 2026
+  closes_text: 31 mars 2026
+  basis: Datum gäller 2026; programmet anger att postdokutlysningar återkommer
+  status: Senaste omgång passerad – nästa ej bekräftad
+  opens_months:
+    - 1
+  opens_precision: month
+  closes_months:
+    - 3
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Postdok
+  topics:
+    - Precisionsmedicin, data och AI
+    - Grundforskning och livsvetenskap
+  support_type: Lön / karriär / stipendium
+  funder_type: Privat stiftelse (nationellt program)
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K284
+  - K285
+source_status: Primärkälla; vissa fält återstår
+last_checked: 2026-12-16
+checked_by: agent
+next_check: 2027-02-01
+evidence:
+  - field: amount
+    old: Ej verifierat i offentlig källa
+    new: 2 MSEK över två år
+    date: 2026-12-16
+    by: human
+    quote: Each project receives 2 MSEK in KAW funding over two years.
+    url: https://www.scilifelab.se/news/interview-with-the-director-of-the-ddls-research-school-postdoc-program/
+    note: Godkänt av Fotis 2026-12-16. Hittat av agenterna i torrkörningen.
+  - field: amount_type
+    old: Ej standardiserat
+    new: Publicerat belopp
+    date: 2026-12-16
+    by: human
+    quote: Each project receives 2 MSEK in KAW funding over two years.
+    url: https://www.scilifelab.se/news/interview-with-the-director-of-the-ddls-research-school-postdoc-program/
+    note: Godkänt av Fotis 2026-12-16. Hittat av agenterna i torrkörningen.
+status_history: []

@@ -1,0 +1,56 @@
+id: F142
+slug: linnestiftelsen-lokalt-annonserad-utlysning
+fields:
+  - medicin-halsa
+funder: linnestiftelsen
+name: Lokalt annonserad utlysning
+subject: Medicin
+eligibility: Behörighet måste kontrolleras i den enskilda utlysningen.
+career_level: Yngre forskare
+geography: Uppsala universitet / enligt fond
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Ej verifierat i offentlig källa
+notes: Utskicksmånad är en bevakningssignal, inte bekräftad öppningsdag.
+dates:
+  opens_text: November (utskick)
+  closes_text: Se enskild utlysning
+  basis: UU:s återkommande utskicksmånad
+  status: Okänd / per utlysning
+  opens_months:
+    - 11
+  opens_precision: month
+  closes_months: []
+  closes_precision: null
+  next_opening: null
+  next_deadline: null
+  opens_kind: announcement
+tags:
+  career:
+    - Tidig forskare
+  topics:
+    - Öppet ämne inom medicin och hälsa
+  support_type: Projekt / drift
+  funder_type: Privat stiftelse
+  geo_level: Lokal / regional
+  profession_requirement: null
+  institutions:
+    - uppsala-universitet
+  regions: []
+status: Aktiv
+sources:
+  - K138
+source_status: Identifierad; detaljvillkor behöver kontrolleras
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-07-19
+evidence:
+  - field: dates.opens_kind
+    old: null
+    new: announcement
+    date: 2026-12-15
+    by: human
+    quote: Utlysningarna skickas vanligen ut via e-post den månad som anges.
+    url: https://www.uu.se/medarbetare/ingang/forskning/forskningsfinansiering/hitta-forskningsfinansiering/finansiarer-och-finansieringskallor/finansiarer-medicin-och-farmaci/stipendier-och-lokalt-hanterade-fonder
+    note: Godkänt av Fotis 2026-12-15. Månaden är när universitetet skickar ut utlysningen, inte en bekräftad öppning.
+status_history: []

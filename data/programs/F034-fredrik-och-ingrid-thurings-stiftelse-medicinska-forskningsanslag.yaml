@@ -1,0 +1,49 @@
+id: F034
+slug: fredrik-och-ingrid-thurings-stiftelse-medicinska-forskningsanslag
+fields:
+  - medicin-halsa
+funder: fredrik-och-ingrid-thurings-stiftelse
+name: Medicinska forskningsanslag
+subject: Psykiatri; klinisk forskning prioriteras
+eligibility: Behörighetskrav enligt stiftelsens anvisningar.
+career_level: Disputerad
+geography: Sverige
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Ej verifierat i offentlig källa
+notes: Belopp och karriärgräns är inte säkert verifierade.
+dates:
+  opens_text: 15 september
+  closes_text: 15 oktober
+  basis: Årlig period enligt finansiären; kontrollera årets datum
+  status: Återkommande period – ej bekräftad för nästa omgång
+  opens_months:
+    - 9
+  opens_precision: month
+  closes_months:
+    - 10
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Alla disputerade
+  topics:
+    - Psykiatri, psykologi och beroende
+    - Klinisk forskning och behandlingsstudier
+  support_type: Lön / karriär / stipendium
+  funder_type: Privat stiftelse
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K036
+  - K037
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-05-19
+evidence: []
+status_history: []

@@ -1,0 +1,56 @@
+id: F081
+slug: stiftelsen-promobilia-projektanslag
+fields:
+  - medicin-halsa
+funder: stiftelsen-promobilia
+name: Projektanslag
+subject: Funktionsnedsättning; mobilitet; kommunikation
+eligibility: Projekt som främjar funktion och självständighet enligt stiftelsens villkor.
+career_level: Disputerad; forskargrupp
+geography: Sverige / internationellt enligt villkor
+amount: Högst 1 000 000 SEK/år
+amount_type: Tak
+duration: 1–3 år
+notes: Stipendier och fellowships kan ha andra tidsfönster.
+dates:
+  opens_text: 1 februari
+  closes_text: 1 mars
+  basis: Årlig period enligt finansiären; kontrollera årets datum
+  status: Återkommande period – ej bekräftad för nästa omgång
+  opens_months:
+    - 2
+  opens_precision: month
+  closes_months:
+    - 3
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Etablerad
+    - Alla disputerade
+  topics:
+    - Funktionsnedsättning och rehabilitering
+  support_type: Projekt / drift
+  funder_type: Privat stiftelse
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K086
+source_status: Centrala villkor kontrollerade
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-01-04
+evidence:
+  - field: tags.support_type
+    old: Lön / karriär / stipendium
+    new: Projekt / drift
+    date: 2026-12-15
+    by: human
+    quote: Projektanslag ges till 1-, 2- och 3-åriga projekt.
+    url: https://www.promobilia.se/ansokan-projektanslag/
+    note: Godkänt av Fotis 2026-12-15. Stödformen rättad efter vad källan säger att pengarna går till.
+status_history: []

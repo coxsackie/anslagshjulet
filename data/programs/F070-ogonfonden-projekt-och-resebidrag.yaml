@@ -1,0 +1,56 @@
+id: F070
+slug: ogonfonden-projekt-och-resebidrag
+fields:
+  - medicin-halsa
+funder: ogonfonden
+name: Projekt- och resebidrag
+subject: Ögon och syn
+eligibility: Sökandekrav i respektive projekt- eller reseutlysning.
+career_level: Disputerad; forskare enligt stödform
+geography: Sverige
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Varierar mellan utlysningar
+notes: Resebidrag anges som ny stödform 2026.
+dates:
+  opens_text: 1 januari
+  closes_text: 28 februari 2026
+  basis: Datum gäller 2026; nästa omgång måste bekräftas
+  status: Senaste omgång passerad – nästa ej bekräftad
+  opens_months:
+    - 1
+  opens_precision: month
+  closes_months:
+    - 2
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Alla disputerade
+  topics:
+    - Syn, hörsel och kommunikation
+  support_type: Resa / vistelse
+  funder_type: Insamlings- / patientorganisation
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K073
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2026-12-10
+evidence:
+  - field: sources
+    old:
+      - K072
+      - K073
+    new:
+      - K073
+    date: 2026-12-16
+    by: human
+    note: "Godkänt av Fotis 2026-12-16. K072 är borttagen: sidan finns inte längre. Ögonfondens nya sida är K073."
+status_history: []

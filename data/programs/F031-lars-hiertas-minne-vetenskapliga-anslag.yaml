@@ -1,0 +1,58 @@
+id: F031
+slug: lars-hiertas-minne-vetenskapliga-anslag
+fields:
+  - medicin-halsa
+funder: lars-hiertas-minne
+name: Vetenskapliga anslag
+subject: Alla forskningsområden, inklusive medicin
+eligibility: Enskild forskare; doktorand behöver handledarstöd.
+career_level: Doktorand; disputerad; etablerad
+geography: Sverige
+amount: Vanligen 30 000–50 000 SEK; högst 100 000 SEK
+amount_type: Publicerat normalintervall/tak
+duration: Avgränsat ändamål
+notes: Inte egen lön; resor inom medicin stöds inte enligt anvisningarna.
+dates:
+  opens_text: 15 augusti
+  closes_text: 1 oktober
+  basis: Årlig period enligt finansiären; kontrollera årets datum
+  status: Återkommande period – ej bekräftad för nästa omgång
+  opens_months:
+    - 8
+  opens_precision: month
+  closes_months:
+    - 10
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Doktorand
+    - Etablerad
+    - Alla disputerade
+  topics:
+    - Öppet ämne inom medicin och hälsa
+  support_type: Projekt / drift
+  funder_type: Privat stiftelse
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K031
+  - K032
+source_status: Centrala villkor kontrollerade
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-04-18
+evidence:
+  - field: tags.support_type
+    old: Resa / vistelse
+    new: Projekt / drift
+    date: 2026-12-15
+    by: human
+    quote: Det ansökta beloppet ska avse omkostnader för genomförande av forskningsprojektet enligt ansökan.
+    url: https://www.larshiertasminne.se/sv/anslag/forskningsanslag-till-enskilda-forskare-och-organisationer
+    note: Godkänt av Fotis 2026-12-15. Stödformen rättad efter vad källan säger att pengarna går till.
+status_history: []

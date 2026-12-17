@@ -1,0 +1,86 @@
+id: F171
+slug: region-vasterbotten-universitets-st
+fields:
+  - medicin-halsa
+funder: region-vasterbotten
+name: Universitets-ST
+subject: Klinisk forskning; vård; hälsa
+eligibility: Disputerad läkare enligt tjänsteutlysningen.
+career_level: Disputerad läkare
+geography: Västerbotten; Umeå
+amount: Lön för forskningstid
+amount_type: Ej standardiserat
+duration: 50 % forskning i 4 år eller 33 % i 6 år
+notes: Tjänst, inte personligt stipendium.
+dates:
+  opens_text: Vanligen oktober
+  closes_text: Per tjänsteannons
+  basis: Återkommande rekrytering enligt regionen
+  status: Okänd / per utlysning
+  opens_months:
+    - 10
+  opens_precision: month
+  closes_months: []
+  closes_precision: null
+  next_opening: null
+  next_deadline: null
+tags:
+  career: &a2
+    - Alla disputerade
+    - Läkare
+  topics:
+    - Öppet ämne inom medicin och hälsa
+    - Klinisk forskning och behandlingsstudier
+  support_type: Lön / karriär / stipendium
+  funder_type: Region / ALF
+  geo_level: Regional
+  profession_requirement: exclusive
+  institutions: []
+  regions:
+    - vasterbotten
+status: Aktiv
+sources:
+  - K170
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-06-18
+evidence:
+  - field: tags.profession_requirement
+    old: null
+    new: exclusive
+    date: 2026-12-15
+    by: human
+    quote: Universitets-ST är en anställning för läkare och forskare som är disputerade
+    url: https://www.regionvasterbotten.se/utbildningstjanster/st-lakare
+    note: Godkänt av Fotis 2026-12-15. Yrkeskravet kontrollerat mot källan.
+  - field: tags.career
+    old:
+      - Doktorand
+      - Alla disputerade
+    new: &a1
+      - Doktorand
+      - Alla disputerade
+      - Läkare
+    date: 2026-12-15
+    by: human
+    quote: Universitets-ST är en anställning för läkare och forskare som är disputerade
+    url: https://www.regionvasterbotten.se/utbildningstjanster/st-lakare
+    note: "Godkänt av Fotis 2026-12-15. Karriärtaggen Läkare tillagd: källan kräver läkare."
+  - field: tags.career
+    old: *a1
+    new: *a2
+    date: 2026-12-15
+    by: human
+    quote: Universitets-ST är en anställning för läkare och forskare som är disputerade
+    url: https://www.regionvasterbotten.se/utbildningstjanster/st-lakare
+    note: Godkänt av Fotis 2026-12-15. Källan kräver disputation.
+  - field: career_level
+    old: Doktorand; disputerad enligt stödform
+    new: Disputerad läkare
+    date: 2026-12-15
+    by: human
+    quote: Universitets-ST är en anställning för läkare och forskare som är disputerade
+    url: https://www.regionvasterbotten.se/utbildningstjanster/st-lakare
+    note: Godkänt av Fotis 2026-12-15. Källan kräver disputation.
+status_history: []

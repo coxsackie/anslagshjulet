@@ -1,0 +1,165 @@
+---
+import MainChoices from '../components/MainChoices.astro';
+import Base from '../layouts/Base.astro';
+import { loadDataset } from '../lib/data.ts';
+import { MONTHS } from '../lib/dates.ts';
+import { buildRows } from '../lib/listing.ts';
+import { scheduleText, shortDate, todayInSweden } from '../lib/schedule.ts';
+import { loadVocabulary } from '../lib/vocabulary.ts';
+import { dayPosition, nextTwelveMonths } from '../lib/year.ts';
+
+const vocabulary = loadVocabulary();
+const today = todayInSweden();
+const all = buildRows(loadDataset(), vocabulary, today);
+const rows = all
+  .map((row) => ({ ...row, bars: nextTwelveMonths(row.program, today) }))
+  .filter((row) => row.bars.length > 0)
+  .sort((a, b) => a.bars[0].from - b.bars[0].from || a.bars[0].to - b.bars[0].to || a.item.order.stanger - b.item.order.stanger);
+const drawn = new Set(rows.map((r) => r.program.id));
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+
+const [year, month] = today.split('-').map(Number);
+const months = MONTHS.map((_, i) => ({ name: MONTHS[(month - 1 + i) % 12], year: year + Math.floor((month - 1 + i) / 12) }));
+const percent = (position: number) => `${((position / 12) * 100).toFixed(2)}%`;
+const items = JSON.stringify(all.map(({ item }) => ({ ...item, text: '', drawn: drawn.has(item.id) }))).replace(/</g, '\\u003c');
+---
+<Base title="Årshjulet – Anslagshjulet" description="När forskningsanslag inom medicin och hälsa öppnar och stänger under de kommande tolv månaderna.">
+  <section class="wrap intro">
+    <h1>Årshjulet</h1>
+    <p class="lead">Anslag för forskning inom medicin och hälsa under de kommande tolv månaderna, med en rad per program. Det som är öppet nu står först, sedan det som öppnar härnäst.</p>
+  </section>
+
+  <form class="wrap" id="choices" autocomplete="off">
+    <noscript><p>Valen kräver JavaScript. Alla program visas nedan.</p></noscript>
+    <MainChoices vocabulary={vocabulary} />
+    <div class="bar">
+      <p id="count" aria-live="polite"><strong>{rows.length}</strong> program med känd period</p>
+      <button type="reset" hidden>Rensa val</button>
+      <a id="subscribe" href={`${base}/prenumerera`}>Få datumen i din kalender</a>
+      <ul class="legend" role="list">
+        <li><i class="confirmed" />Bekräftade datum</li>
+        <li><i />Brukar vara öppet</li>
+        <li><i class="now" />I dag, {shortDate(today)}</li>
+      </ul>
+    </div>
+  </form>
+
+  <section class="wrap" aria-label="Program under året">
+    <div class="months" aria-hidden="true">
+      <div>{months.map((m, i) => <span>{m.name.slice(0, 3)}{(i === 0 || m.name === MONTHS[0]) && <b>{m.year}</b>}</span>)}</div>
+    </div>
+    <ol id="list" role="list">
+      {rows.map(({ program: p, funder, schedule, bars }) => (
+        <li id={p.id}>
+          <div class="what">
+            <h2><a href={`${base}/program/${p.slug}`}>{p.name}</a></h2>
+            <p>{funder}</p>
+          </div>
+          <div class="when">
+            <div class="track" aria-hidden="true">
+              {bars.map((b) => <i class:list={['span', { confirmed: b.confirmed }]} style={`left:${percent(b.from)};width:${percent(b.to - b.from)}`} />)}
+              <i class="today" style={`left:${percent(dayPosition(today) - month + 1)}`} />
+            </div>
+            <p>{scheduleText(schedule)}</p>
+          </div>
+        </li>
+      ))}
+    </ol>
+    <p class="rest" id="rest"><span><strong>{all.length - rows.length}</strong> program saknar känd period de kommande tolv månaderna</span>, till exempel för att ansökan är löpande eller datumen inte är kända. <a href={`${base}/program`}>Visa alla i listan</a></p>
+    <p class="hint">När källan bara anger månad ritas hela månaden. Är bara öppningen eller bara stängningen känd ritas bara den månaden.</p>
+  </section>
+
+  <script type="application/json" id="items" is:inline set:html={items} />
+</Base>
+
+<script>
+  import { matches, type ListItem } from '../lib/filter.ts';
+  import { feedQuery, readForm, writeForm } from '../lib/form.ts';
+
+  const form = document.querySelector<HTMLFormElement>('#choices')!;
+  const count = document.querySelector<HTMLElement>('#count')!;
+  const rest = document.querySelector<HTMLElement>('#rest')!;
+  const reset = form.querySelector<HTMLButtonElement>('[type=reset]')!;
+  const items: (ListItem & { drawn: boolean })[] = JSON.parse(document.querySelector('#items')!.textContent!);
+  const list = rest.querySelector('a')!;
+  const address = list.href;
+  const subscribe = document.querySelector<HTMLAnchorElement>('#subscribe')!;
+  const subscribeTo = subscribe.href;
+
+  function update() {
+    const params = readForm(form);
+    const shown = items.filter((item) => matches(item, params));
+    const visible = new Set(shown.map((item) => item.id));
+    for (const item of items) if (item.drawn) document.getElementById(item.id)!.hidden = !visible.has(item.id);
+    const drawn = shown.filter((item) => item.drawn).length;
+    count.querySelector('strong')!.textContent = String(drawn);
+    rest.hidden = drawn === shown.length;
+    rest.querySelector('strong')!.textContent = String(shown.length - drawn);
+    reset.hidden = params.size === 0;
+    const query = params.size ? `?${params}` : '';
+    list.href = address + query;
+    subscribe.href = subscribeTo + feedQuery(params);
+    list.textContent = params.size ? `Visa alla ${shown.length} som passar i listan` : 'Visa alla i listan';
+    history.replaceState(null, '', query || location.pathname);
+  }
+
+  form.addEventListener('input', update);
+  form.addEventListener('submit', (event) => event.preventDefault());
+  form.addEventListener('reset', (event) => {
+    event.preventDefault();
+    writeForm(form, new URLSearchParams());
+    update();
+    form.querySelector<HTMLInputElement>('[name=steg]')!.focus();
+  });
+  writeForm(form, new URLSearchParams(location.search));
+  update();
+</script>
+
+<style>
+  .intro { display: flex; flex-direction: column; gap: 14px; padding-block: 48px 32px; }
+  .lead { max-width: 620px; font-size: 1.125rem; color: var(--text-secondary); }
+  h1 { font-size: clamp(2.25rem, 5vw, 3.25rem); }
+  form { display: flex; flex-direction: column; gap: 24px; }
+  .bar { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; min-height: 44px; padding-bottom: 12px; }
+  #count { font-size: 1.0625rem; }
+  .bar button { min-height: 44px; padding: 0 16px; border: 1px solid var(--text); border-radius: 10px; background: none; color: var(--text); font: inherit; font-size: 0.9375rem; cursor: pointer; }
+  .bar button:hover { color: var(--accent); border-color: var(--accent); }
+  .legend { display: flex; flex-wrap: wrap; gap: 6px 20px; margin: 0 0 0 auto; padding: 0; list-style: none; font-size: 0.8125rem; color: var(--text-secondary); }
+  .legend li { display: inline-flex; align-items: center; gap: 8px; }
+  .legend i { width: 22px; height: 12px; border: 1px dashed var(--text); }
+  .legend .confirmed { border-style: solid; background: var(--text); }
+  .legend .now { width: 2px; height: 16px; border: 0; background: var(--accent); }
+
+  .months, #list > li { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: 4px 32px; }
+  .months { position: sticky; top: 0; z-index: 1; padding-block: 10px 6px; background: var(--bg); border-bottom: 1px solid var(--text); }
+  .months div { grid-column: 2; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); font-family: var(--font-mono); font-size: 0.75rem; line-height: 1.3; text-transform: uppercase; color: var(--text-muted); }
+  .months span { white-space: nowrap; }
+  .months b { display: block; font-weight: 500; color: var(--text); }
+  #list { margin: 0; padding: 0; list-style: none; }
+  #list > li { align-items: start; padding-block: 12px; border-bottom: 1px solid var(--line); }
+  #list > li[hidden] { display: none; }
+  h2 { font-family: var(--font-body); font-weight: 600; font-size: 1rem; letter-spacing: 0; line-height: 1.35; overflow-wrap: anywhere; }
+  h2 a { text-decoration: none; }
+  h2 a:hover { text-decoration: underline; }
+  .what p { font-size: 0.875rem; color: var(--text-secondary); }
+  .when p { margin-top: 4px; font-family: var(--font-mono); font-size: 0.75rem; color: var(--text-muted); }
+  .track { position: relative; height: 24px; display: block; }
+  .track::before { content: ''; position: absolute; inset: 11px 0 auto; border-top: 1px solid var(--line); }
+  .track i { position: absolute; top: 4px; bottom: 4px; }
+  .track .span { min-width: 4px; border: 1px dashed var(--text); background: var(--bg); }
+  .track .confirmed { border-style: solid; background: var(--text); }
+  .track .today { top: 0; bottom: 0; width: 2px; background: var(--accent); }
+  .rest { padding-top: 24px; }
+  .hint { padding-block: 10px 56px; font-size: 0.875rem; color: var(--text-muted); }
+
+  @media (max-width: 860px) {
+    .months, #list > li { grid-template-columns: minmax(0, 1fr); }
+    .months div { grid-column: 1; font-size: 0.6875rem; }
+    .legend { margin-left: 0; }
+  }
+  @media (max-width: 520px) {
+    .months span { width: 1ch; overflow: hidden; }
+    .months b { overflow: visible; }
+    .months span:has(b) { overflow: visible; width: auto; letter-spacing: -0.03em; }
+  }
+</style>

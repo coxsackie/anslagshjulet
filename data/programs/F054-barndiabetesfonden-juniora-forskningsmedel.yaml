@@ -1,0 +1,55 @@
+id: F054
+slug: barndiabetesfonden-juniora-forskningsmedel
+fields:
+  - medicin-halsa
+funder: barndiabetesfonden
+name: Juniora forskningsmedel
+subject: Typ 1-diabetes
+eligibility: Högst 5 år sedan disputation och dokumenterad erfarenhet inom typ 1-diabetes.
+career_level: Disputerad högst 5 år
+geography: Svenskt universitet/högskola
+amount: Högst 500 000 SEK per mottagare
+amount_type: Tak
+duration: Period ej verifierad
+notes: Högst två mottagare; kan bara erhållas en gång.
+dates:
+  opens_text: 16 oktober 2026
+  closes_text: Ej verifierat
+  basis: Nytt stöd från hösten 2026
+  status: Okänd / per utlysning
+  opens_months:
+    - 10
+  opens_precision: month
+  closes_months: []
+  closes_precision: null
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Postdok
+  topics:
+    - Diabetes, endokrinologi och metabolism
+  support_type: Projekt / drift
+  funder_type: Insamlings- / patientorganisation
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K052
+source_status: Primärkälla; vissa fält återstår
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-06-18
+evidence:
+  - field: sources
+    old:
+      - K052
+      - K053
+    new:
+      - K052
+    date: 2026-12-16
+    by: human
+    note: "Godkänt av Fotis 2026-12-16. K053 är ersatt av K052: sidan har flyttat dit."
+status_history: []

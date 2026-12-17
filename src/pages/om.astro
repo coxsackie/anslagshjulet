@@ -1,0 +1,43 @@
+---
+import Text from '../layouts/Text.astro';
+import { loadDataset } from '../lib/data.ts';
+
+const { programs, funders, institutions, regions } = loadDataset();
+const listed = programs.filter((p) => p.data.status !== 'Avslutad').length;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+<Text
+  title="Om sajten"
+  description="Anslagshjulet är en gratis planeringssajt för forskningsfinansiering inom medicin och hälsa. Läs om vad som finns med, vem som står bakom och vad du får göra med uppgifterna."
+  lead="Anslagshjulet hjälper dig att planera ansökningar ett år framåt: vilka finansiärer som passar dig, när de brukar öppna och vad som redan är bekräftat."
+>
+  <h2>Varför sajten finns</h2>
+  <p>Jag heter Fotios Papadopoulos och är själv forskare. Jag tyckte att det var svårt och tidskrävande att ha koll på alla utlysningar. Anslagshjulet började alltså som ett eget behov. Jag hoppas att sajten kan hjälpa fler forskare, oavsett karriärsteg.</p>
+
+  <h2>Vem sajten är till för</h2>
+  <p>Forskare i Sverige inom medicin och hälsa, från doktorand till professor. Det gäller även läkare, sjuksköterskor och andra vårdprofessioner som forskar.</p>
+
+  <h2>Vad som finns med</h2>
+  <p>Just nu finns {listed} program från {funders.length} finansiärer. Här finns statliga finansiärer, stiftelser, patientorganisationer, regioner, lärosäten och europeiska och internationella program.</p>
+  <ul>
+    <li>Program för forskning inom medicin och hälsa, även vård, omvårdnad och folkhälsa.</li>
+    <li>Breda program som är öppna för fler ämnen, när medicin och hälsa kan ingå.</li>
+    <li>Lokala medel. Vi har gått igenom {institutions.length} lärosäten och {regions.length} regioner. En del av deras fonder annonseras bara på interna webbplatser, och dem kan vi inte visa.</li>
+  </ul>
+  <p>Program som bara gäller andra fält är inte med. Listan är inte komplett, så ditt lärosätes forskningsstöd kan känna till fler möjligheter.</p>
+
+  <h2>Vad sajten inte är</h2>
+  <p>Sajten är ett planeringsverktyg, inte en bevakning i realtid. Den ersätter inte finansiärens utlysning. Kontrollera alltid datum, belopp och behörighet hos finansiären, och ditt lärosätes interna tidsfrister, innan du planerar eller skickar en ansökan. Vi tar inget ansvar för beslut som fattas utifrån sajten.</p>
+
+  <h2>Så är sajten gjord</h2>
+  <p>Anslagshjulet är mitt privata initiativ. Sajten är gratis och har inga annonser. Ingen finansiär eller annan organisation står bakom den.</p>
+  <p>Claude, en AI från Anthropic, har programmerat sajten och kontrollerat uppgifterna mot öppna källor. AI kan göra fel, och alla uppgifter är inte färdigkontrollerade. Därför visar varje program sina källor och hur långt kontrollen har kommit. Läs mer om <a href={`${base}/metod`}>hur uppgifterna kontrolleras</a>.</p>
+
+  <h2>Tyck till</h2>
+  <p>Har du hittat ett fel, saknar du ett program eller har du ett förslag på något som kan bli bättre? Hör gärna av dig. Berätta också gärna vad som fungerar bra.</p>
+  <p><a class="button" href={`${base}/tyck-till`}>Tyck till</a></p>
+
+  <h2>Använd uppgifterna</h2>
+  <p>Du får använda, dela och bearbeta uppgifterna fritt, även kommersiellt, om du anger källan. <a href={`${base}/ladda-ner`}>Ladda ner allt som Excel, CSV eller JSON</a>.</p>
+  <p>Läs också <a href={`${base}/integritet`}>hur vi hanterar personuppgifter</a>.</p>
+</Text>

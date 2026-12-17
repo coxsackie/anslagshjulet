@@ -1,0 +1,48 @@
+id: F095
+slug: svenska-spels-oberoende-forskningsrad-forskningsanslag
+fields:
+  - medicin-halsa
+funder: svenska-spels-oberoende-forskningsrad
+name: Forskningsanslag
+subject: Spelproblem; spelberoende; prevention
+eligibility: Doktorander, yngre disputerade och etablerade projektledare omfattas.
+career_level: Doktorand; postdok högst 5 år; disputerad
+geography: Universitet/högskola
+amount: Budget prövas individuellt
+amount_type: Ej standardiserat
+duration: 1–5 år
+notes: 2026 års totala fördelning ska inte användas som individuellt normalbelopp.
+dates:
+  opens_text: Se CAN:s aktuella utlysning
+  closes_text: Se CAN:s aktuella utlysning
+  basis: Period ej verifierad
+  status: Okänd / per utlysning
+  opens_months: []
+  opens_precision: null
+  closes_months: []
+  closes_precision: null
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Doktorand
+    - Postdok
+    - Alla disputerade
+  topics:
+    - Psykiatri, psykologi och beroende
+    - Folkhälsa, arbetsliv och välfärd
+  support_type: Projekt / drift
+  funder_type: Statlig finansiär
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K101
+source_status: Centrala villkor kontrollerade
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-04-23
+evidence: []
+status_history: []

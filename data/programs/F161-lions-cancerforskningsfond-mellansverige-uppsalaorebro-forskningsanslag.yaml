@@ -1,0 +1,78 @@
+id: F161
+slug: lions-cancerforskningsfond-mellansverige-uppsalaorebro-forskningsanslag
+fields:
+  - medicin-halsa
+funder: lions-cancerforskningsfond-mellansverige-uppsala-orebro
+name: Forskningsanslag
+subject: Cancer
+eligibility: Regional anknytning enligt fondens villkor.
+career_level: Forskare
+geography: Uppsala–Örebro
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Ej verifierat i offentlig källa
+notes: Total årlig utdelning är inte individuellt bidragsbelopp.
+dates:
+  opens_text: Augusti; exakt datum ej verifierat
+  closes_text: 1 oktober 2026
+  basis: Datum gäller 2026; nästa omgång måste bekräftas
+  status: Senaste omgång passerad – nästa ej bekräftad
+  opens_months:
+    - 8
+  opens_precision: month
+  closes_months:
+    - 10
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Doktorand
+    - Alla disputerade
+  topics:
+    - Cancer
+  support_type: Projekt / drift
+  funder_type: Insamlings- / patientorganisation
+  geo_level: Lokal / regional
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K159
+  - K301
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-04-18
+evidence:
+  - field: sources
+    old:
+      - K159
+      - K160
+    new:
+      - K159
+    date: 2026-12-16
+    by: human
+    note: "Godkänt av Fotis 2026-12-16. K160 är borttagen: sidan finns inte längre."
+  - field: tags.career
+    old:
+      - Alla disputerade
+    new:
+      - Doktorand
+      - Alla disputerade
+    date: 2026-12-16
+    by: human
+    quote: "Forskningsanslag beviljas i första hand till ej disputerade, yngre forskare"
+    url: https://lcfm.se/ansokan/
+    note: "Godkänt av Fotis 2026-12-16. Karriärsteg tillagt."
+  - field: sources
+    old:
+      - K159
+    new:
+      - K159
+      - K301
+    date: 2026-12-16
+    by: human
+    note: "Godkänt av Fotis 2026-12-16. K301 tillagd: fondens sida om ansökan, med sista ansökningsdag."
+status_history: []

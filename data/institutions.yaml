@@ -1,0 +1,455 @@
+- id: uppsala-universitet
+  name: Uppsala universitet
+  category: Universitet
+  reviewed: Offentlig finansieringslista
+  entry: Medfarm; lokala stipendier och fonder
+  result: Utskicksmånader kartlagda; många detaljvillkor skickas internt.
+  sources:
+    - K138
+  last_checked: 2026-10-23
+- id: lunds-universitet
+  name: Lunds universitet
+  category: Universitet
+  reviewed: Offentlig finansieringslista
+  entry: A–Ö-finansiärer; Intramed
+  result: Alla donationsfonder är inte individuellt sökbara; fakultetsfördelning förekommer.
+  sources:
+    - K248
+    - K249
+  last_checked: 2026-10-23
+- id: goteborgs-universitet
+  name: Göteborgs universitet
+  category: Universitet
+  reviewed: Delvis offentlig information
+  entry: Lokala stiftelser; ALF via VGR/Sahlgrenska
+  result: Samlad aktuell medicinsk stipendielista inte fullständigt åtkomlig; lokala fonder och ALF inkluderade.
+  sources:
+    - K140
+    - K238
+  last_checked: 2026-10-23
+- id: stockholms-universitet
+  name: Stockholms universitet
+  category: Universitet
+  reviewed: Offentlig finansieringsinformation
+  entry: Forskarutbildning; finansiering och stipendier
+  result: Bred ingång för doktorander; ämnesrelevans prövas per fond.
+  sources:
+    - K250
+  last_checked: 2026-10-23
+- id: umea-universitet
+  name: Umeå universitet
+  category: Universitet
+  reviewed: Offentlig finansieringslista
+  entry: Medicinska donationsfonder
+  result: Insamlingsstiftelse och diabetesfonder kartlagda.
+  sources:
+    - K147
+  last_checked: 2026-10-23
+- id: linkopings-universitet
+  name: Linköpings universitet
+  category: Universitet
+  reviewed: Offentlig lokal information
+  entry: Cancerfond; Anna Cederberg; fakultetsmedel
+  result: Interna doktorandmedel kan sökas av handledare, inte av doktoranden direkt.
+  sources:
+    - K149
+    - K150
+  last_checked: 2026-10-23
+- id: karolinska-institutet
+  name: Karolinska Institutet
+  category: Universitet
+  reviewed: Detaljerade offentliga utlysningar
+  entry: Stiftelser & Donationer
+  result: Stor mängd lokala stöd kartlagda med individuella behörighets- och beloppsuppgifter.
+  sources:
+    - K251
+  last_checked: 2026-10-23
+- id: kungliga-tekniska-hogskolan
+  name: Kungliga Tekniska högskolan
+  category: Universitet
+  reviewed: Offentlig stipendieingång
+  entry: Stipendier och extern forskningsfinansiering
+  result: Relevant för medicinteknik, biomaterial och digital hälsa; ämneskrav per fond.
+  sources:
+    - K252
+  last_checked: 2026-10-23
+- id: chalmers-tekniska-hogskola
+  name: Chalmers tekniska högskola
+  category: Universitet
+  reviewed: Offentlig ingång; intern fortsättning
+  entry: Stipendier / forskningsfinansiering
+  result: Forskar- och doktorandutlysningar hänvisas delvis till intranät.
+  sources:
+    - K253
+  last_checked: 2026-10-23
+- id: lulea-tekniska-universitet
+  name: Luleå tekniska universitet
+  category: Universitet
+  reviewed: Offentlig stiftelselista
+  entry: Stiftelser
+  result: Sjukvårds-/barnavårdsändamål identifierat; detaljer behöver kontrolleras.
+  sources:
+    - K157
+  last_checked: 2026-10-23
+- id: handelshogskolan-i-stockholm
+  name: Handelshögskolan i Stockholm
+  category: Universitet
+  reviewed: Forskningsstöd identifierat
+  entry: Research Office
+  result: Ingen separat offentlig medicinsk stipendielista hittad i riktad sökning.
+  sources:
+    - K254
+  last_checked: 2026-10-23
+- id: sveriges-lantbruksuniversitet
+  name: Sveriges lantbruksuniversitet
+  category: Universitet
+  reviewed: Offentlig finansieringslista
+  entry: Stiftelser och fonder
+  result: Relevant främst för nutrition, One Health och miljörelaterad hälsa.
+  sources:
+    - K255
+  last_checked: 2026-10-23
+- id: karlstads-universitet
+  name: Karlstads universitet
+  category: Universitet
+  reviewed: Offentlig finansieringsinformation
+  entry: Forskningsfinansiering
+  result: Generella finansiärer; intern beredning kan tillkomma.
+  sources:
+    - K256
+  last_checked: 2026-10-23
+- id: linneuniversitetet
+  name: Linnéuniversitetet
+  category: Universitet
+  reviewed: Forskningsstöd identifierat
+  entry: Grants and Innovation Office
+  result: Koppling till hälsa/biomedicin; särskilda stiftelser behöver följas lokalt.
+  sources:
+    - K257
+  last_checked: 2026-10-23
+- id: orebro-universitet
+  name: Örebro universitet
+  category: Universitet
+  reviewed: Offentlig ingång; intern fortsättning
+  entry: Grants Office / extern finansiering
+  result: Detaljer hänvisas till Inforum; regionens offentliga FoU-guide använd.
+  sources:
+    - K258
+  last_checked: 2026-10-23
+- id: mittuniversitetet
+  name: Mittuniversitetet
+  category: Universitet
+  reviewed: Offentlig finansieringsinformation
+  entry: Grants Office
+  result: Nationella och externa finansiärer; lokal ämnesprövning behövs.
+  sources:
+    - K259
+  last_checked: 2026-10-23
+- id: malmo-universitet
+  name: Malmö universitet
+  category: Universitet
+  reviewed: Stiftelseinformation identifierad
+  entry: Jubileumsstiftelsen; extern finansiering
+  result: Ingen generell öppen medicinsk forskningsutlysning verifierad i stiftelseinformationen.
+  sources:
+    - K260
+  last_checked: 2026-10-23
+- id: malardalens-universitet
+  name: Mälardalens universitet
+  category: Universitet
+  reviewed: Studentstipendielista identifierad
+  entry: Jobb, stipendier och ekonomi
+  result: Student-/examensarbetsstipendier kan inte automatiskt användas för forskarutbildning.
+  sources:
+    - K261
+  last_checked: 2026-10-23
+- id: blekinge-tekniska-hogskola
+  name: Blekinge tekniska högskola
+  category: Högskola
+  reviewed: Forskningsstöd identifierat
+  entry: Grants Office
+  result: Ingen separat medicinsk fondlista hittad; Crafoord kan vara relevant.
+  sources:
+    - K262
+  last_checked: 2026-10-23
+- id: forsvarshogskolan
+  name: Försvarshögskolan
+  category: Högskola
+  reviewed: Offentlig finansieringsinformation
+  entry: Forskningsfinansiering
+  result: Hälsorelevans främst indirekt; ingen separat medicinsk fondlista verifierad.
+  sources:
+    - K263
+  last_checked: 2026-10-23
+- id: gymnastik-och-idrottshogskolan
+  name: Gymnastik- och idrottshögskolan
+  category: Högskola
+  reviewed: Offentlig stipendielista
+  entry: Stipendier och donationer
+  result: CIF är central relevant finansiär; lokala stipendier måste skiljas från forskningsanslag.
+  sources:
+    - K264
+    - K265
+  last_checked: 2026-10-23
+- id: hogskolan-i-boras
+  name: Högskolan i Borås
+  category: Högskola
+  reviewed: Konkreta offentliga utlysningar
+  entry: Centrum för välfärdsstudier
+  result: Planeringsbidrag, öppet och riktat forskningsstöd inkluderade.
+  sources:
+    - K152
+    - K153
+  last_checked: 2026-10-23
+- id: hogskolan-dalarna
+  name: Högskolan Dalarna
+  category: Högskola
+  reviewed: Offentlig finansieringsinformation
+  entry: Extern forskningsfinansiering
+  result: Forskningsstöd och ansökningsprocess; komplettera med Region Dalarna.
+  sources:
+    - K266
+  last_checked: 2026-10-23
+- id: hogskolan-i-gavle
+  name: Högskolan i Gävle
+  category: Högskola
+  reviewed: Studentstipendielista identifierad
+  entry: Stipendier
+  result: Ingen separat offentlig medicinsk forskningsfondlista hittad; regionala medel redovisas separat.
+  sources:
+    - K267
+  last_checked: 2026-10-23
+- id: hogskolan-i-halmstad
+  name: Högskolan i Halmstad
+  category: Högskola
+  reviewed: Riktad sökning; ingen full lista
+  entry: Forskarutbildning / projektinformation
+  result: Ingen samlad offentlig medicinsk stipendielista hittad; Crafoord och Region Halland ingår i tabellen.
+  sources:
+    - K268
+  last_checked: 2026-10-23
+- id: hogskolan-kristianstad
+  name: Högskolan Kristianstad
+  category: Högskola
+  reviewed: Konkreta offentliga utlysningar
+  entry: Forskningsplattformen Hälsa i samverkan
+  result: Idéer kan lämnas löpande; finansiering kräver särskild utlysning.
+  sources:
+    - K151
+  last_checked: 2026-10-23
+- id: hogskolan-i-skovde
+  name: Högskolan i Skövde
+  category: Högskola
+  reviewed: Studentstipendielista identifierad
+  entry: Stipendier
+  result: Ingen samlad medicinsk forskningsfondlista hittad i riktad sökning.
+  sources:
+    - K269
+  last_checked: 2026-10-23
+- id: hogskolan-vast
+  name: Högskolan Väst
+  category: Högskola
+  reviewed: Forskningsfinansiärer beskrivna
+  entry: Forskningsöversikt
+  result: Generella externa finansiärer identifierade; ingen särskild medicinsk stipendielista verifierad.
+  sources:
+    - K270
+  last_checked: 2026-10-23
+- id: jonkoping-university
+  name: Jönköping University
+  category: Högskola
+  reviewed: Konkreta offentliga utlysningar
+  entry: Hälsohögskolan / Aktiestinsen
+  result: Lokal forskning om äldres aktivitet och hälsa inkluderad.
+  sources:
+    - K154
+  last_checked: 2026-10-23
+- id: sodertorns-hogskola
+  name: Södertörns högskola
+  category: Högskola
+  reviewed: Offentlig finansieringslista
+  entry: Nationell finansiering
+  result: Breda stiftelser relevanta för folkhälsa och samhällsvetenskap.
+  sources:
+    - K271
+  last_checked: 2026-10-23
+- id: beckmans-designhogskola
+  name: Beckmans designhögskola
+  category: Konstnärlig högskola
+  reviewed: Riktad sökning; ingen relevant lista
+  entry: Ingen medicinsk finansieringslista identifierad
+  result: Ingen finansieringsmöjlighet har lagts till utan verifierbart forskningsändamål.
+  sources:
+    - K272
+  last_checked: 2026-10-23
+- id: konstfack
+  name: Konstfack
+  category: Konstnärlig högskola
+  reviewed: Stipendieregler identifierade
+  entry: Student- och resestipendier
+  result: Utbildningsstipendier har inte antagits vara medicinska forskningsmedel.
+  sources:
+    - K273
+  last_checked: 2026-10-23
+- id: kungliga-konsthogskolan
+  name: Kungliga Konsthögskolan
+  category: Konstnärlig högskola
+  reviewed: Riktad sökning; ingen relevant lista
+  entry: Forskningsorganisation
+  result: Ingen separat medicinsk finansieringslista hittad.
+  sources:
+    - K274
+  last_checked: 2026-10-23
+- id: kungliga-musikhogskolan
+  name: Kungliga Musikhögskolan
+  category: Konstnärlig högskola
+  reviewed: Riktad sökning; ingen relevant lista
+  entry: Ingen medicinsk finansieringslista identifierad
+  result: Möjlig hälsoforskning behöver bedömas inom ordinarie forskningsstöd.
+  sources:
+    - K272
+  last_checked: 2026-10-23
+- id: stockholms-konstnarliga-hogskola
+  name: Stockholms konstnärliga högskola
+  category: Konstnärlig högskola
+  reviewed: Riktad sökning; ingen relevant lista
+  entry: Ingen medicinsk finansieringslista identifierad
+  result: Inte belägg för att lärosätet saknar stipendier.
+  sources:
+    - K272
+  last_checked: 2026-10-23
+- id: akademi-for-ledarskap-och-teologi
+  name: Akademi för ledarskap och teologi
+  category: Enskild utbildningsanordnare
+  reviewed: Riktad sökning; ingen relevant lista
+  entry: Ingen medicinsk finansieringslista identifierad
+  result: Avgränsad till forskningsfinansiering för medicin/hälsa.
+  sources:
+    - K272
+  last_checked: 2026-10-23
+- id: brunnsviks-folkhogskola
+  name: Brunnsviks folkhögskola
+  category: Enskild utbildningsanordnare
+  reviewed: Riktad sökning; ingen relevant lista
+  entry: Sökning även på bemu.se
+  result: Ingen offentlig relevant forskningsfinansieringslista hittad.
+  sources:
+    - K272
+  last_checked: 2026-10-23
+- id: enskilda-hogskolan-stockholm
+  name: Enskilda Högskolan Stockholm
+  category: Enskild utbildningsanordnare
+  reviewed: Stipendiefond identifierad
+  entry: EHS stipendiefond
+  result: Studentstöd och teologisk forskarutbildning; ingen generell medicinsk fond verifierad.
+  sources:
+    - K275
+  last_checked: 2026-10-23
+- id: ericastiftelsen
+  name: Ericastiftelsen
+  category: Enskild utbildningsanordnare
+  reviewed: Forskningsinformation identifierad
+  entry: Psykoterapi; barn och unga
+  result: Externfinansierad forskning är inte i sig en sökbar fond hos lärosätet.
+  sources:
+    - K276
+  last_checked: 2026-10-23
+- id: gammelkroppa-skogsskola
+  name: Gammelkroppa skogsskola
+  category: Enskild utbildningsanordnare
+  reviewed: Riktad sökning; ingen relevant lista
+  entry: Ingen medicinsk finansieringslista identifierad
+  result: Ingen post tillagd utan relevant forskningsändamål.
+  sources:
+    - K272
+  last_checked: 2026-10-23
+- id: johannelunds-teologiska-hogskola
+  name: Johannelunds teologiska högskola
+  category: Enskild utbildningsanordnare
+  reviewed: Riktad sökning; ingen relevant lista
+  entry: Ingen medicinsk finansieringslista identifierad
+  result: Ingen post tillagd utan relevant forskningsändamål.
+  sources:
+    - K272
+  last_checked: 2026-10-23
+- id: marie-cederschiold-hogskola
+  name: Marie Cederschiöld högskola
+  category: Enskild utbildningsanordnare
+  reviewed: Delvis relevant stipendieinformation
+  entry: Forskningsuppmuntran; finansieringsmöjligheter
+  result: Äldre lokal utlysning identifierad; aktuell medicinsk behörighet behöver kontrolleras.
+  sources:
+    - K277
+  last_checked: 2026-10-23
+- id: newmaninstitutet
+  name: Newmaninstitutet
+  category: Enskild utbildningsanordnare
+  reviewed: Riktad sökning; ingen relevant lista
+  entry: Ingen medicinsk finansieringslista identifierad
+  result: Ingen post tillagd utan relevant forskningsändamål.
+  sources:
+    - K272
+  last_checked: 2026-10-23
+- id: roda-korsets-hogskola
+  name: Röda Korsets Högskola
+  category: Enskild utbildningsanordnare
+  reviewed: Konkreta offentliga stipendier
+  entry: Studie- och resestipendier
+  result: Alumnanknytning viktig; forskningsändamålet måste rymmas inom fonden.
+  sources:
+    - K156
+  last_checked: 2026-10-23
+- id: skandinaviens-akademi-for-psykoterapiutveckling
+  name: Skandinaviens akademi för psykoterapiutveckling
+  category: Enskild utbildningsanordnare
+  reviewed: Riktad sökning; ingen relevant lista
+  entry: Ingen separat forskningsfondlista hittad
+  result: Psykoterapi är relevant, men sökbar egen forskningsfinansiering har inte verifierats.
+  sources:
+    - K272
+  last_checked: 2026-10-23
+- id: sophiahemmet-hogskola
+  name: Sophiahemmet Högskola
+  category: Enskild utbildningsanordnare
+  reviewed: Offentlig stipendielista
+  entry: Stipendier för studenter
+  result: Behovsprövat studiestöd är inte automatiskt ett forskningsanslag.
+  sources:
+    - K278
+  last_checked: 2026-10-23
+- id: stiftelsen-sankt-ignatios
+  name: Stiftelsen Sankt Ignatios
+  category: Enskild utbildningsanordnare
+  reviewed: Riktad sökning; ingen relevant lista
+  entry: Ingen medicinsk finansieringslista identifierad
+  result: Ingen post tillagd utan relevant forskningsändamål.
+  sources:
+    - K272
+  last_checked: 2026-10-23
+- id: stockholms-musikpedagogiska-institut
+  name: Stockholms Musikpedagogiska Institut
+  category: Enskild utbildningsanordnare
+  reviewed: Riktad sökning; ingen relevant lista
+  entry: Ingen medicinsk finansieringslista identifierad
+  result: Ingen post tillagd utan relevant forskningsändamål.
+  sources:
+    - K272
+  last_checked: 2026-10-23
+- id: svenska-institutet-for-kognitiv-psykoterapi
+  name: Svenska institutet för kognitiv psykoterapi
+  category: Enskild utbildningsanordnare
+  reviewed: Riktad sökning; ingen relevant lista
+  entry: Ingen separat forskningsfondlista hittad
+  result: Kliniskt relevant ämne men ingen egen öppen forskningsutlysning verifierad.
+  sources:
+    - K272
+  last_checked: 2026-10-23
+- id: varldssjofartsuniversitetet
+  name: Världssjöfartsuniversitetet
+  category: Enskild utbildningsanordnare
+  reviewed: Offentlig finansieringslista
+  entry: External funding / donors
+  result: Primärt maritim utbildning; individuell hälsorelevans kräver särskild prövning.
+  sources:
+    - K279
+  last_checked: 2026-10-23

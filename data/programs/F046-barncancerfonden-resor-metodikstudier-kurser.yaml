@@ -1,0 +1,84 @@
+id: F046
+slug: barncancerfonden-resor-metodikstudier-kurser
+fields:
+  - medicin-halsa
+funder: barncancerfonden
+name: Resor; metodikstudier; kurser
+subject: Barncancer
+eligibility: Forskningsanknytning enligt stödform.
+career_level: Doktorand; disputerad
+geography: Sverige + internationellt
+amount: Kostnadsbaserat
+amount_type: Ej standardiserat
+duration: Kort vistelse/kurs
+notes: Utbildnings- och forskningsresor ska särskiljas.
+dates:
+  opens_text: Tre omgångar
+  closes_text: 15 januari 2027
+  basis: Publicerad omgång 2027; tre omgångar per år brukar stänga 15 januari, 15 maj och 15 september
+  status: Bekräftad kommande deadline
+  opens_months: []
+  opens_precision: null
+  closes_months:
+    - 1
+    - 5
+    - 9
+  closes_precision: month
+  next_opening: null
+  next_deadline: 2027-01-15
+tags:
+  career:
+    - Doktorand
+    - Alla disputerade
+  topics:
+    - Cancer
+    - Barn och unga
+  support_type: Resa / vistelse
+  funder_type: Insamlings- / patientorganisation
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K046
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-06-18
+evidence:
+  - field: dates.closes_text
+    old: 15 januari / 15 maj / 15 september 2026
+    new: 15 januari 2027
+    date: 2026-12-15
+    by: human
+    quote: "Resor Sista ansökningsdag: 2027-01-15"
+    url: https://www.barncancerfonden.se/for-forskare/forskningsanslag/sok-anslag/
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+  - field: dates.basis
+    old: Datum gäller 2026; nästa omgång måste bekräftas
+    new: Publicerad omgång 2027; tre omgångar per år brukar stänga 15 januari, 15 maj och 15 september
+    date: 2026-12-15
+    by: human
+    quote: "Resor Sista ansökningsdag: 2027-01-15"
+    url: https://www.barncancerfonden.se/for-forskare/forskningsanslag/sok-anslag/
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+  - field: dates.status
+    old: Senaste omgång passerad – nästa ej bekräftad
+    new: Bekräftad kommande deadline
+    date: 2026-12-15
+    by: human
+    quote: "Resor Sista ansökningsdag: 2027-01-15"
+    url: https://www.barncancerfonden.se/for-forskare/forskningsanslag/sok-anslag/
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+  - field: dates.next_deadline
+    old: null
+    new: 2027-01-15
+    date: 2026-12-15
+    by: human
+    quote: "Resor Sista ansökningsdag: 2027-01-15"
+    url: https://www.barncancerfonden.se/for-forskare/forskningsanslag/sok-anslag/
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+status_history:
+  - date: 2026-12-15
+    note: "Omgångar 2026: stängde 15 januari, 15 maj och 15 september. Nästa omgång införd."

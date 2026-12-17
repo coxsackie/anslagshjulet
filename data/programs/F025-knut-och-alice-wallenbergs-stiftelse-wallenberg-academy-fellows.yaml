@@ -1,0 +1,46 @@
+id: F025
+slug: knut-och-alice-wallenbergs-stiftelse-wallenberg-academy-fellows
+fields:
+  - medicin-halsa
+funder: knut-och-alice-wallenbergs-stiftelse
+name: Wallenberg Academy Fellows
+subject: Bred forskning, inklusive medicin
+eligibility: Nomineringsprogram; lärosätet väljer kandidater.
+career_level: Tidig självständig forskare
+geography: Svenska lärosäten
+amount: Varierar mellan utlysningar
+amount_type: Ej standardiserat
+duration: Flerårigt
+notes: Nomineringsprogram; interna universitetsdeadlines föregår stiftelsens deadline.
+dates:
+  opens_text: Via intern nominering
+  closes_text: Se respektive program
+  basis: Inte direkt individuellt sökbart
+  status: Okänd / per utlysning
+  opens_months: []
+  opens_precision: null
+  closes_months: []
+  closes_precision: null
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Tidig forskare
+    - Nominering
+  topics:
+    - Öppet ämne inom medicin och hälsa
+  support_type: Nominering
+  funder_type: Privat stiftelse
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Nominering
+sources:
+  - K023
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-04-23
+evidence: []
+status_history: []

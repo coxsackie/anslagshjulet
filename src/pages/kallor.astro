@@ -1,0 +1,156 @@
+---
+import Base from '../layouts/Base.astro';
+import { loadDataset } from '../lib/data.ts';
+import { searchable } from '../lib/filter.ts';
+import { shortDate } from '../lib/schedule.ts';
+import { slugify } from '../lib/slug.ts';
+import { hostOf, sourceRows, underReview } from '../lib/sources.ts';
+import { loadVocabulary } from '../lib/vocabulary.ts';
+
+const data = loadDataset();
+const { link_statuses: all, link_status_help: help } = loadVocabulary();
+const rows = sourceRows(data);
+const review = underReview(data);
+const urls = new Map(data.sources.map((s) => [s.id, s.url]));
+const statuses = all.map((value) => ({ value, id: slugify(value), count: rows.filter((r) => r.source.link_status === value).length })).filter((s) => s.count > 0);
+const tried = rows.map((r) => r.source.link_checked ?? '').sort().at(-1);
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+<Base title="Alla källor – Anslagshjulet" description={`De ${rows.length} källor som uppgifterna på Anslagshjulet bygger på, med datum för senaste kontroll och länkens status.`}>
+  <section class="wrap intro">
+    <h1>Alla källor</h1>
+    <p class="lead">Uppgifterna på sajten bygger på {rows.length} öppna webbsidor. Här ser du vem varje sida gäller, när vi senast läste den och om länken fungerar.</p>
+    <p><a href={`${base}/metod`}>Så kontrolleras uppgifterna</a> · <a href="#under-granskning">Finansiärer under granskning</a></p>
+  </section>
+
+  <section class="wrap" aria-label="Källor">
+    <dl class="statuses">
+      {statuses.map((s) => <div><dt>{s.value} <span>{s.count}</span></dt><dd>{help[s.value]}</dd></div>)}
+    </dl>
+    {tried && <p class="note">Länkarna provades senast {shortDate(tried)}.</p>}
+
+    <form id="filter" autocomplete="off">
+      <div class="field">
+        <label for="q">Sök på finansiär, sida eller webbplats</label>
+        <input type="search" id="q" name="q" />
+      </div>
+      <div class="field">
+        <label for="status">Status</label>
+        <select id="status" name="status">
+          <option value="">Alla</option>
+          {statuses.map((s) => <option value={s.id}>{s.value}</option>)}
+        </select>
+      </div>
+      <p aria-live="polite" id="count"><strong>{rows.length}</strong> källor</p>
+    </form>
+    <noscript><p class="note">Sökningen kräver JavaScript. Alla källor visas nedan.</p></noscript>
+
+    {/* Rollerna skrivs ut eftersom raderna ritas om på mobil och annars tappar tabellens struktur i skärmläsare. */}
+    <table role="table">
+      <thead role="rowgroup"><tr role="row">
+        <th role="columnheader" scope="col">Gäller</th><th role="columnheader" scope="col">Källa</th><th role="columnheader" scope="col">Senast läst</th><th role="columnheader" scope="col">Uppgift ändrad</th><th role="columnheader" scope="col">Status</th>
+      </tr></thead>
+      <tbody role="rowgroup">
+        {rows.map(({ source: s, host, users, changed, read }) => (
+          <tr role="row" id={s.id} data-status={slugify(s.link_status)} data-text={searchable(`${s.id} ${s.title} ${host} ${users.map((u) => u.name).join(' ')}`)}>
+            <td role="cell" class="users">
+              {users.slice(0, 3).map((u) => <a href={`${base}/${u.href}`}>{u.name}</a>)}
+              {users.length > 3 && <details><summary>{users.length - 3} till</summary>{users.slice(3).map((u) => <a href={`${base}/${u.href}`}>{u.name}</a>)}</details>}
+              {users.length === 0 && 'Finansiärer under granskning'}
+            </td>
+            <th role="rowheader" scope="row"><a href={s.url} rel="noopener">{s.title}</a><span>{host} · {s.id}</span></th>
+            <td role="cell" class="date"><span class="label">Senast läst </span>{shortDate(read)}</td>
+            <td role="cell" class="date"><span class="label">Uppgift ändrad </span>{changed ? shortDate(changed) : '–'}</td>
+            <td role="cell" class:list={['status', slugify(s.link_status)]}>{s.link_status}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+    <p class="note" id="empty" hidden>Ingen källa passar. Prova ett annat ord.</p>
+    <p class="note">”Uppgift ändrad” är dagen då vi senast rättade något utifrån just den sidan. Ett streck betyder att uppgifterna är oförändrade sedan databasen skapades.</p>
+  </section>
+
+  <section class="review" id="under-granskning">
+    <div class="wrap">
+      <h2>Finansiärer under granskning</h2>
+      <p>Vi har hittat de här {review.length} namnen men inte kontrollerat vem som kan söka, belopp eller datum. Därför finns de inte bland programmen. <a href={`${base}/tyck-till`}>Tipsa oss</a> om du känner till en aktuell utlysning.</p>
+      <ul role="list">
+        {review.map((x) => <li><strong>{x.name}</strong>{x.source && <a href={urls.get(x.source)} rel="noopener">Omnämnd hos {hostOf(urls.get(x.source)!)}</a>}</li>)}
+      </ul>
+    </div>
+  </section>
+</Base>
+
+<script>
+  import { searchable } from '../lib/filter.ts';
+
+  const form = document.querySelector<HTMLFormElement>('#filter')!;
+  const rows = [...document.querySelectorAll<HTMLElement>('tbody tr')];
+  const count = document.querySelector<HTMLElement>('#count')!;
+  const empty = document.querySelector<HTMLElement>('#empty')!;
+
+  function update() {
+    const values = new FormData(form);
+    const words = searchable(String(values.get('q'))).split(' ');
+    const status = String(values.get('status'));
+    let shown = 0;
+    for (const row of rows) {
+      row.hidden = !((!status || row.dataset.status === status) && words.every((w) => row.dataset.text!.includes(w)));
+      if (!row.hidden) shown += 1;
+    }
+    count.innerHTML = shown === rows.length ? `<strong>${shown}</strong> källor` : `<strong>${shown}</strong> av ${rows.length} källor`;
+    empty.hidden = shown > 0;
+  }
+  form.addEventListener('input', update);
+  form.addEventListener('submit', (event) => event.preventDefault());
+  addEventListener('pageshow', update);
+</script>
+
+<style>
+  [hidden] { display: none !important; }
+  .intro { display: flex; flex-direction: column; gap: 14px; padding-block: 48px 32px; }
+  .lead { max-width: 680px; font-size: 1.125rem; color: var(--text-secondary); }
+  h1 { font-size: clamp(2.25rem, 5vw, 3.25rem); }
+  .statuses { margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 16px 32px; padding-block: 16px; border-block: 1px solid var(--line); }
+  .statuses dt { font-weight: 600; }
+  .statuses dt span { font-family: var(--font-mono); font-weight: 500; font-size: 0.875rem; color: var(--green); }
+  .statuses dd { margin: 0; font-size: 0.875rem; color: var(--text-secondary); }
+  .note { margin-top: 12px; max-width: 720px; font-size: 0.875rem; color: var(--text-muted); }
+
+  form { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 16px 20px; margin-block: 32px 16px; }
+  .field { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+  .field:first-child { flex: 1 1 280px; max-width: 560px; }
+  label { font-weight: 600; font-size: 0.9375rem; }
+  input, select { width: 100%; min-height: 48px; padding: 0 12px; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); color: var(--text); font: inherit; }
+  #count { padding-bottom: 12px; }
+
+  table { width: 100%; border-collapse: collapse; font-size: 0.9375rem; overflow-wrap: anywhere; }
+  th, td { padding: 12px 20px 12px 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; font-weight: 400; }
+  thead th { border-color: var(--text); font-family: var(--font-mono); font-size: 0.75rem; font-weight: 500; text-transform: uppercase; color: var(--text-muted); white-space: nowrap; }
+  .users { width: 28%; }
+  .users a { display: block; padding-block: 1px; }
+  summary { display: inline-flex; align-items: center; min-height: 28px; cursor: pointer; color: var(--text-secondary); }
+  tbody th span { display: block; font-family: var(--font-mono); font-size: 0.75rem; color: var(--text-muted); }
+  .date, .status { font-family: var(--font-mono); font-size: 0.8125rem; white-space: nowrap; }
+  .label { display: none; }
+  .ok { color: var(--green); }
+  .trasig { color: var(--urgent); }
+
+  .review { margin-top: 56px; background: var(--section); border-top: 1px solid var(--line); scroll-margin-top: 16px; }
+  .review .wrap { padding-block: 48px 64px; }
+  .review h2 { font-size: clamp(1.75rem, 4vw, 2.125rem); }
+  .review p { max-width: 720px; margin-block: 14px 24px; color: var(--text-secondary); }
+  .review ul { margin: 0; padding: 0; list-style: none; columns: 3 300px; column-gap: 40px; border-top: 1px solid var(--border); }
+  .review li { break-inside: avoid; padding-block: 10px; border-bottom: 1px solid var(--border); }
+  .review li a { display: block; font-size: 0.8125rem; color: var(--text-secondary); }
+
+  @media (max-width: 760px) {
+    thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    table, tbody { display: block; }
+    tbody { border-top: 1px solid var(--text); }
+    tr { display: flex; flex-wrap: wrap; gap: 4px 16px; padding-block: 14px; border-bottom: 1px solid var(--line); }
+    tbody th, td, td.users { width: auto; padding: 0; border: 0; white-space: normal; }
+    tbody th, .users { flex: 1 0 100%; min-width: 0; max-width: 100%; }
+    .label { display: inline; color: var(--text-muted); }
+  }
+</style>

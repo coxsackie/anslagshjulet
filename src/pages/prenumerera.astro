@@ -1,0 +1,172 @@
+---
+import CalendarLinks from '../components/CalendarLinks.astro';
+import MainChoices from '../components/MainChoices.astro';
+import Base from '../layouts/Base.astro';
+import { loadDataset } from '../lib/data.ts';
+import { eventsOf } from '../lib/events.ts';
+import { buildRows } from '../lib/listing.ts';
+import { todayInSweden } from '../lib/schedule.ts';
+import { loadVocabulary } from '../lib/vocabulary.ts';
+
+const vocabulary = loadVocabulary();
+const today = todayInSweden();
+const rows = buildRows(loadDataset(), vocabulary, today).map(({ program, item }) => ({ ...item, text: '', events: eventsOf(program, today).map((e) => e.date.slice(0, 7)) }));
+const withEvents = rows.filter((r) => r.events.length > 0);
+const total = rows.reduce((sum, r) => sum + r.events.length, 0);
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const items = JSON.stringify(rows).replace(/</g, '\\u003c');
+---
+<Base title="Prenumerera – Anslagshjulet" description="Få öppningar och sista ansökningsdagar för anslag inom medicin och hälsa i din egen kalender, eller följ ändringar med RSS.">
+  <section class="wrap intro">
+    <h1>Få datumen i din kalender</h1>
+    <p class="lead">Välj det som stämmer på dig och prenumerera. Händelserna uppdateras av sig själva när ett datum bekräftas eller ändras. Du behöver inget konto, och vi sparar inga uppgifter om dig.</p>
+  </section>
+
+  <div class="wrap columns">
+    <form id="choices" autocomplete="off">
+      <noscript><p>Valen kräver JavaScript. Utan val gäller adresserna alla program.</p></noscript>
+      <MainChoices vocabulary={vocabulary} single />
+      <p class="hint" id="several" hidden>Du hade valt flera alternativ i samma fråga. Här går det att välja ett i taget, så det första är valt. Prenumerera en gång för varje alternativ du vill ha.</p>
+    </form>
+
+    <div class="result">
+      <section>
+        <h2>Kalender</h2>
+        <div class="amount" aria-live="polite">
+          <p id="chosen">Alla program</p>
+          <p class="number"><strong id="events">{total}</strong> <span id="unit">händelser</span></p>
+          <p id="count">från {withEvents.length} program det närmaste året</p>
+          <p class="many" id="many" hidden></p>
+        </div>
+        <button type="button" id="anyway" hidden>Visa adressen för alla program ändå</button>
+        <div id="links"><CalendarLinks path={`${base}/kalender/alla-program.ics`} /></div>
+      </section>
+      <section>
+        <h2>RSS</h2>
+        <p>Nya och ändrade program med samma val, för dig som använder en RSS-läsare. <a id="rss" href={`${base}/rss/alla-program.xml`}>Öppna RSS-flödet</a></p>
+      </section>
+    </div>
+  </div>
+
+  <section class="wrap help">
+    <div>
+      <h2>Vad du får</h2>
+      <dl>
+        <div><dt>Börja förbereda</dt><dd>Tre månader före öppning. Är öppningen okänd räknas tiden från sista dag.</dd></div>
+        <div><dt>Öppnar</dt><dd>Dagen då ansökan öppnar.</dd></div>
+        <div><dt>Sista ansökningsdag</dt><dd>Med påminnelse 14 och 3 dagar före, om din kalender visar påminnelser från prenumerationer.</dd></div>
+      </dl>
+      <p>Står det <strong>beräknad</strong> bygger händelsen på tidigare år. Den ligger då på månadens eller årstidens första dag och flyttas när finansiären har bekräftat datumet. Kontrollera alltid datumen hos finansiären.</p>
+    </div>
+    <div>
+      <h2>Så gör du</h2>
+      <dl>
+        <div><dt>Apple Kalender</dt><dd>Välj Prenumerera ovan och godkänn. Avmarkera <em>Ta bort påminnelser</em> om du vill ha dem.</dd></div>
+        <div><dt>Google Kalender</dt><dd>Kopiera adressen. I Google Kalender på datorn: plustecknet vid <em>Andra kalendrar</em>, sedan <em>Från webbadress</em>. Google hämtar inte påminnelserna, så lägg till egna i kalenderns inställningar.</dd></div>
+        <div><dt>Outlook</dt><dd>Kopiera adressen. I Outlook på webben: <em>Lägg till kalender</em>, sedan <em>Prenumerera från webben</em>.</dd></div>
+      </dl>
+      <p>Hämtar du kalendern som fil uppdateras den inte. Menyernas namn kan ändras av tillverkarna.</p>
+    </div>
+  </section>
+
+  <script type="application/json" id="items" is:inline set:html={items} />
+</Base>
+
+<script>
+  import { matches, type ListItem } from '../lib/filter.ts';
+  import { feedName, readForm, writeForm } from '../lib/form.ts';
+
+  const form = document.querySelector<HTMLFormElement>('#choices')!;
+  const box = document.querySelector<HTMLElement>('[data-calendar]')!;
+  const input = box.querySelector('input')!;
+  const file = box.querySelector<HTMLAnchorElement>('[data-file]')!;
+  const webcal = box.querySelector<HTMLAnchorElement>('[data-webcal]')!;
+  const rss = document.querySelector<HTMLAnchorElement>('#rss')!;
+  const items: (ListItem & { events: string[] })[] = JSON.parse(document.querySelector('#items')!.textContent!);
+  const swap = (address: string, name: string) => address.replace(/[^/]+(\.\w+)$/, `${name}$1`);
+
+  /** Valens namn som de står på knapparna. */
+  const label = (key: string, value: string) =>
+    form.querySelector<HTMLOptionElement>(`option[value="${value}"]`)?.textContent
+    ?? form.querySelector<HTMLInputElement>(`[name="${key}"][value="${value}"]`)?.nextElementSibling?.textContent ?? value;
+
+  /** Fler händelser än så här på ett år ger en varning. Det motsvarar ungefär två i veckan. */
+  const MANY = 100;
+  /** Valen som minskar antalet, i den ordning de föreslås. */
+  const TIPS = [['amne', 'ett ämne'], ['niva', 'nationella anslag'], ['steg', 'ditt karriärsteg']];
+  const anyway = document.querySelector<HTMLButtonElement>('#anyway')!;
+  const links = document.querySelector<HTMLElement>('#links')!;
+  let showAll = false;
+  const month = new Intl.DateTimeFormat('sv-SE', { month: 'long', year: 'numeric' });
+
+  function update() {
+    const params = readForm(form);
+    const name = feedName(params);
+    input.value = swap(input.value, name);
+    webcal.href = swap(webcal.href, name);
+    file.href = swap(file.href, name);
+    rss.href = swap(rss.href, name);
+    box.querySelector('.status')!.textContent = '';
+
+    const shown = items.filter((item) => item.events.length > 0 && matches(item, params));
+    const months = shown.flatMap((item) => item.events);
+    const events = months.length;
+    const perMonth = new Map<string, number>();
+    for (const m of months) perMonth.set(m, (perMonth.get(m) ?? 0) + 1);
+    const [busiest, most] = [...perMonth].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))[0] ?? [];
+    document.querySelector('#chosen')!.textContent = [...params].map(([key, value]) => label(key, value)).join(' · ') || 'Alla program';
+    document.querySelector('#events')!.textContent = String(events);
+    document.querySelector('#unit')!.textContent = events === 1 ? 'händelse' : 'händelser';
+    document.querySelector('#count')!.textContent = `från ${shown.length} program det närmaste året${busiest && most! > 1 ? `, flest i ${month.format(new Date(`${busiest}-15`))} (${most})` : ''}`;
+
+    const tips = TIPS.filter(([key]) => !params.has(key)).map(([, text]) => text);
+    const many = document.querySelector<HTMLElement>('#many')!;
+    many.hidden = events <= MANY;
+    many.textContent = `Det blir många händelser i kalendern.${tips.length ? ` Välj ${tips.join(tips.length === 2 ? ' eller ' : ', ').replace(/, ([^,]*)$/, ' eller $1')} för att få färre.` : ''}`;
+    const locked = params.size === 0 && !showAll;
+    links.hidden = locked;
+    anyway.hidden = !locked;
+    history.replaceState(null, '', params.size ? `?${params}` : location.pathname);
+  }
+
+  // Adressen kan komma från listan, där det finns val som saknar egna flöden.
+  const exists = ([key, value]: [string, string]) => value && form.querySelector(`[name="${CSS.escape(key)}"][value="${CSS.escape(value)}"], select[name="${CSS.escape(key)}"] option[value="${CSS.escape(value)}"]`);
+  const wanted = new URLSearchParams([...new URLSearchParams(location.search)].filter(exists));
+  document.querySelector<HTMLElement>('#several')!.hidden = [...new Set(wanted.keys())].every((key) => wanted.getAll(key).length < 2);
+  writeForm(form, wanted);
+  update();
+  form.addEventListener('input', update);
+  anyway.addEventListener('click', () => {
+    showAll = true;
+    update();
+    webcal.focus();
+  });
+  form.addEventListener('submit', (event) => event.preventDefault());
+</script>
+
+<style>
+  .intro { display: flex; flex-direction: column; gap: 14px; padding-block: 48px 32px; }
+  .lead { max-width: 640px; font-size: 1.125rem; color: var(--text-secondary); }
+  h1 { font-size: clamp(2.25rem, 5vw, 3.25rem); }
+  h2 { margin-bottom: 12px; font-size: 1.5rem; }
+  .columns { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 380px); gap: 40px 56px; align-items: start; }
+  form { display: flex; flex-direction: column; gap: 24px; }
+  .hint { max-width: 560px; font-size: 0.9375rem; color: var(--urgent); }
+  .result { border: 1px solid var(--line); background: var(--surface); }
+  .result section { display: flex; flex-direction: column; gap: 14px; padding: 24px; }
+  .result section + section { border-top: 1px solid var(--line); }
+  .result h2 { margin: 0; }
+  .amount { display: flex; flex-direction: column; gap: 4px; }
+  #chosen { font-weight: 600; }
+  .number { font-size: 1.125rem; }
+  .number strong { font-family: var(--font-heading); font-size: 2.75rem; line-height: 1; }
+  .many { margin-top: 8px; padding: 10px 12px; border-left: 4px solid var(--urgent); background: var(--section); font-size: 0.9375rem; }
+  #anyway { min-height: 44px; padding: 0 16px; border: 1px solid var(--text); border-radius: 10px; background: none; color: var(--text); font: inherit; cursor: pointer; }
+  .help { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 40px 56px; padding-block: 56px 64px; }
+  .help p { max-width: 560px; margin-top: 16px; font-size: 0.9375rem; color: var(--text-secondary); }
+  dl { margin: 0; border-top: 1px solid var(--text); }
+  dl div { padding-block: 12px; border-bottom: 1px solid var(--line); }
+  dt { font-weight: 600; }
+  dd { margin: 0; font-size: 0.9375rem; color: var(--text-secondary); }
+  @media (max-width: 900px) { .columns { grid-template-columns: minmax(0, 1fr); } }
+</style>

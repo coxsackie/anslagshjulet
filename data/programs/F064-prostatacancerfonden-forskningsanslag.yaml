@@ -1,0 +1,49 @@
+id: F064
+slug: prostatacancerfonden-forskningsanslag
+fields:
+  - medicin-halsa
+funder: prostatacancerfonden
+name: Forskningsanslag
+subject: Prostatacancer
+eligibility: Projekt och sökande enligt fondens villkor.
+career_level: Disputerad; forskargrupp
+geography: Sverige
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Varierar mellan utlysningar
+notes: Nästa deadline inte verifierad; beviljade projektexempel är inte normalbelopp.
+dates:
+  opens_text: Höst
+  closes_text: 14 november 2025
+  basis: Senast verifierad ansökan för bidrag 2026
+  status: Senaste omgång passerad – nästa ej bekräftad
+  opens_months:
+    - 9
+  opens_precision: season
+  closes_months:
+    - 11
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Etablerad
+    - Alla disputerade
+  topics:
+    - Cancer
+  support_type: Projekt / drift
+  funder_type: Insamlings- / patientorganisation
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K065
+  - K066
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-05-19
+evidence: []
+status_history: []

@@ -1,0 +1,47 @@
+id: F200
+slug: forte-thcs-framtidens-vardsystem
+fields:
+  - medicin-halsa
+funder: forte-thcs
+name: Framtidens vårdsystem
+subject: Tillgång till vård; hälso- och vårdsystem
+eligibility: Internationell ansökan samt svenska nationella behörighetsregler via Forte.
+career_level: Disputerad; konsortium
+geography: Internationellt + svensk del
+amount: Varierar mellan utlysningar
+amount_type: Ej standardiserat
+duration: Varierar mellan utlysningar
+notes: Svensk del finansieras enligt Fortes villkor; total EU-budget är inte individuellt anslag.
+dates:
+  opens_text: Se aktuell transnationell utlysning
+  closes_text: Skiss och fullständig ansökan har olika datum
+  basis: THCS 2026 identifierad
+  status: Okänd / per utlysning
+  opens_months: []
+  opens_precision: null
+  closes_months: []
+  closes_precision: null
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Konsortium/organisation
+    - Alla disputerade
+  topics:
+    - Vårdsystem och organisation
+  support_type: Projekt / drift
+  funder_type: Statlig finansiär
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K207
+  - K208
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-04-23
+evidence: []
+status_history: []

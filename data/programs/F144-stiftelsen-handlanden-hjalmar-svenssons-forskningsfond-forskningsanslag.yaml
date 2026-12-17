@@ -1,0 +1,55 @@
+id: F144
+slug: stiftelsen-handlanden-hjalmar-svenssons-forskningsfond-forskningsanslag
+fields:
+  - medicin-halsa
+funder: stiftelsen-handlanden-hjalmar-svenssons-forskningsfond
+name: Forskningsanslag
+subject: Barnbegränsning; äldres mentala och motoriska funktioner
+eligibility: Forskning vid GU inom fondens ändamål.
+career_level: Forskare
+geography: Göteborgs universitet
+amount: Historiskt normalt högst 40 000 SEK/projekt
+amount_type: Historiskt riktvärde
+duration: Enligt beslut
+notes: Belopp är historiskt, inte verifierat aktuellt. Ingen egen lön eller rena kongressresor enligt äldre anvisning.
+dates:
+  opens_text: Se ny utlysning
+  closes_text: Se ny utlysning
+  basis: Äldre anvisning 2021/2022; villkor måste uppdateras
+  status: Okänd / per utlysning
+  opens_months: []
+  opens_precision: null
+  closes_months: []
+  closes_precision: null
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Alla disputerade
+  topics:
+    - Äldre och geriatrik
+    - Kvinnohälsa och reproduktion
+  support_type: Projekt / drift
+  funder_type: Privat stiftelse
+  geo_level: Lokal / regional
+  profession_requirement: null
+  institutions:
+    - goteborgs-universitet
+  regions: []
+status: Aktiv
+sources:
+  - K140
+source_status: Identifierad; detaljvillkor behöver kontrolleras
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-04-23
+evidence:
+  - field: tags.support_type
+    old: Resa / vistelse
+    new: Projekt / drift
+    date: 2026-12-15
+    by: human
+    quote: Medel för enbart kongressresor eller till egen lön beviljas ej.
+    url: https://www.nusjukvarden.se/om-nu-sjukvarden/forskning/forsknings--och-utvecklingsenheten-fou/nyhetsarkiv-2021-fou/nu-kan-ni-soka-medel-fran-stiftelsen-handlanden-hjalmarherman-svenssons-forskningsfond/
+    note: Godkänt av Fotis 2026-12-15. Stödformen rättad efter vad källan säger att pengarna går till.
+status_history: []

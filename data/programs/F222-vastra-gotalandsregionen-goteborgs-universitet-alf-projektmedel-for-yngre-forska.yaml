@@ -1,0 +1,60 @@
+id: F222
+slug: vastra-gotalandsregionen-goteborgs-universitet-alf-projektmedel-for-yngre-forska
+fields:
+  - medicin-halsa
+funder: vastra-gotalandsregionen-goteborgs-universitet
+name: ALF-projektmedel för yngre forskare
+subject: Klinisk forskning
+eligibility: Minst 50 % anställning inom VGR eller Sahlgrenska akademin; på väg mot docentur och med egen forskningslinje.
+career_level: Disputerad; ännu inte docent
+geography: VGR / Sahlgrenska akademin
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: 2027–2029
+notes: Separat från regionala FoU-samarbetsmedel.
+dates:
+  opens_text: 1 april
+  closes_text: 1 juni 2026
+  basis: Datum gäller 2026; nästa omgång måste bekräftas
+  status: Senaste omgång passerad – nästa ej bekräftad
+  opens_months:
+    - 4
+  opens_precision: month
+  closes_months:
+    - 6
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Tidig forskare
+    - Alla disputerade
+  topics: &a1
+    - Klinisk forskning och behandlingsstudier
+    - Öppet ämne inom medicin och hälsa
+  support_type: Projekt / drift
+  funder_type: Region / ALF
+  geo_level: Regional
+  profession_requirement: null
+  institutions:
+    - goteborgs-universitet
+  regions:
+    - vastra-gotaland
+status: Aktiv
+sources:
+  - K238
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2026-12-17
+evidence:
+  - field: tags.topics
+    old:
+      - Klinisk forskning och behandlingsstudier
+    new: *a1
+    date: 2026-12-15
+    by: human
+    quote: ALF-projektmedel för yngre forskare kan sökas av disputerade forskare som ännu inte är docenter
+    url: https://www.vgregion.se/halsa-och-vard/vardgivarwebben/utveckling-och-forskning/fouui/nyhetshallare/kommande-utlysningar-av-alf-medel-varen-2026/
+    note: "Godkänt av Fotis 2026-12-15. Ämnestagg tillagd: källan begränsar inte ämnet inom medicin."
+status_history: []

@@ -1,0 +1,48 @@
+id: F204
+slug: embo-postdoctoral-fellowships
+fields:
+  - medicin-halsa
+funder: embo
+name: Postdoctoral Fellowships
+subject: Molekylär livsvetenskap
+eligibility: Doktorsexamen, publikations- och mobilitetskrav; exakt examensfönster i aktuell anvisning.
+career_level: Postdok
+geography: Internationell mobilitet
+amount: Landsspecifik finansiering och tillägg
+amount_type: Landsspecifikt
+duration: Upp till 2 år
+notes: Ansökningar bedöms vid fasta brytpunkter; ingen gemensam SEK-schablon.
+dates:
+  opens_text: Löpande inlämning
+  closes_text: Nästa brytpunkt 22 januari 2027
+  basis: Publicerad nästa brytpunkt
+  status: Bekräftad kommande deadline
+  opens_months: []
+  opens_precision: null
+  closes_months:
+    - 1
+  closes_precision: month
+  next_opening: null
+  next_deadline: 2027-01-22
+tags:
+  career:
+    - Postdok
+  topics:
+    - Grundforskning och livsvetenskap
+  support_type: Lön / karriär / stipendium
+  funder_type: Internationell / mobilitet
+  geo_level: Internationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K214
+  - K215
+  - K216
+source_status: Centrala villkor kontrollerade
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2026-12-25
+evidence: []
+status_history: []

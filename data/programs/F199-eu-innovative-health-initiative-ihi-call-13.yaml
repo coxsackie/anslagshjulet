@@ -1,0 +1,48 @@
+id: F199
+slug: eu-innovative-health-initiative-ihi-call-13
+fields:
+  - medicin-halsa
+funder: eu-innovative-health-initiative-ihi
+name: Call 13
+subject: Hälsa; life science; offentlig–privat innovation
+eligibility: Konsortier med offentlig och privat medverkan; medfinansieringsregler gäller.
+career_level: Senior; konsortium
+geography: Internationellt konsortium
+amount: Indikativ total projektvolym 180–350 MSEK enligt Vinnova; inte svensk parts anslag
+amount_type: Indikativ konsortievolym
+duration: 4–5 år
+notes: Projektvolym inkluderar flera partner och medfinansiering; kontrollera EU:s call text.
+dates:
+  opens_text: 2 juli
+  closes_text: 8 oktober 2026
+  basis: Datum gäller 2026; nästa omgång måste bekräftas
+  status: Senaste omgång passerad – nästa ej bekräftad
+  opens_months:
+    - 7
+  opens_precision: month
+  closes_months:
+    - 10
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Senior
+    - Konsortium/organisation
+  topics:
+    - Medicinteknik och innovation
+  support_type: Projekt / drift
+  funder_type: EU / europeiskt partnerskap
+  geo_level: Europa
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K206
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-03-18
+evidence: []
+status_history: []

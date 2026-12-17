@@ -1,0 +1,23 @@
+---
+import Collection from '../../layouts/Collection.astro';
+import { loadDataset } from '../../lib/data.ts';
+import { buildAllRows } from '../../lib/listing.ts';
+import { joinWords, todayInSweden } from '../../lib/schedule.ts';
+import { loadVocabulary } from '../../lib/vocabulary.ts';
+
+export function getStaticPaths() {
+  const data = loadDataset();
+  const rows = buildAllRows(data, loadVocabulary(), todayInSweden());
+  return data.funders.map((f) => ({ params: { slug: f.id }, props: { name: f.name, all: rows.filter((r) => r.program.funder === f.id) } }));
+}
+const { name, all } = Astro.props;
+const unique = (values: string[]) => [...new Set(values)];
+const types = unique(all.map((r) => r.program.tags.funder_type));
+const levels = unique(all.map((r) => r.program.tags.geo_level));
+---
+<Collection
+  kind={{ label: 'Finansiärer', path: 'finansiar' }} name={name} showFunder={false}
+  intro={`${joinWords(types)}. Geografisk nivå: ${joinWords(levels.map((l) => l.toLowerCase()))}.`}
+  rows={all.filter((r) => r.program.status !== 'Avslutad')} ended={all.filter((r) => r.program.status === 'Avslutad')}
+  structured={{ '@context': 'https://schema.org', '@type': 'Organization', name }}
+/>

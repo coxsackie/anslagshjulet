@@ -1,0 +1,49 @@
+id: F032
+slug: stiftelsen-maja-j-p-ahlen-medicinsk-forskning
+fields:
+  - medicin-halsa
+funder: stiftelsen-maja-j-p-ahlen
+name: Medicinsk forskning
+subject: Neurologi; psykiatri; beroende; perinatala hjärnskador
+eligibility: Disputerad forskare vid etablerad svensk forskningsinstitution; exakt diagnosavgränsning gäller.
+career_level: Disputerad
+geography: Sverige
+amount: Upp till 450 000 SEK; undantag möjliga
+amount_type: Riktvärde/tak med undantag
+duration: Se beslut
+notes: Tidigare Åhlén-stiftelsen. Drift/apparatur; OH upp till 23 %.
+dates:
+  opens_text: 1 augusti
+  closes_text: 15 september
+  basis: Årlig period enligt finansiären; kontrollera årets datum
+  status: Återkommande period – ej bekräftad för nästa omgång
+  opens_months:
+    - 8
+  opens_precision: month
+  closes_months:
+    - 9
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Alla disputerade
+  topics:
+    - Hjärna, nervsystem och demens
+    - Psykiatri, psykologi och beroende
+    - Barn och unga
+  support_type: Projekt / drift
+  funder_type: Privat stiftelse
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K033
+source_status: Centrala villkor kontrollerade
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-04-18
+evidence: []
+status_history: []

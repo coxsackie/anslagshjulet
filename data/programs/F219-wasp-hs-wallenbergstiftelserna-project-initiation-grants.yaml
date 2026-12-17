@@ -1,0 +1,47 @@
+id: F219
+slug: wasp-hs-wallenbergstiftelserna-project-initiation-grants
+fields:
+  - medicin-halsa
+funder: wasp-hs-wallenbergstiftelserna
+name: Project Initiation Grants
+subject: AI:s mänskliga och samhälleliga konsekvenser; hälsorelevanta projekt möjliga
+eligibility: Minst två disputerade sökande från minst två discipliner.
+career_level: Disputerad; tvärdisciplinärt team
+geography: Svensk medelsförvaltare
+amount: 50 000–500 000 SEK
+amount_type: Sökintervall
+duration: 6 månader
+notes: Projektet måste ligga inom WASP-HS; inte generell AI-utveckling för klinik.
+dates:
+  opens_text: Öppen 2026
+  closes_text: Löpande bedömning
+  basis: Löpande utlysning
+  status: Löpande ansökan
+  opens_months: []
+  opens_precision: null
+  closes_months: []
+  closes_precision: null
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Konsortium/organisation
+    - Alla disputerade
+  topics:
+    - Folkhälsa, arbetsliv och välfärd
+    - Precisionsmedicin, data och AI
+  support_type: Projekt / drift
+  funder_type: Privat stiftelse (nationellt program)
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K235
+source_status: Centrala villkor kontrollerade
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-04-23
+evidence: []
+status_history: []

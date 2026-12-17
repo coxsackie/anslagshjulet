@@ -1,0 +1,172 @@
+- id: stockholm
+  name: Stockholm
+  environment: Karolinska universitetssjukhuset; KI
+  funding_paths: ALF, CIMED, karriärmedel och innovation
+  result: Kalender delvis historisk; intranät kan innehålla fler lokala fonder
+  sources:
+    - K162
+  last_checked: 2026-10-23
+- id: vastra-gotaland
+  name: Västra Götaland
+  environment: Sahlgrenska universitetssjukhuset; GU
+  funding_paths: ALF, regionalt FoU och lokala FoU-råd
+  result: Separata lokala råd och sjukhusfonder måste följas utöver huvudutlysningarna
+  sources:
+    - K238
+    - K164
+  last_checked: 2026-10-23
+- id: skane
+  name: Skåne
+  environment: Skånes universitetssjukhus; Lunds universitet
+  funding_paths: ALF, odontologi, karriärstöd och stiftelser
+  result: Olika behörighet per stödform
+  sources:
+    - K146
+  last_checked: 2026-10-23
+- id: uppsala
+  name: Uppsala
+  environment: Akademiska sjukhuset; Uppsala universitet
+  funding_paths: ALF, forskar-ST, postdok, apparatur, nära vård
+  result: Lokal fakultets- och regionanknytning måste skiljas åt
+  sources:
+    - K167
+  last_checked: 2026-10-23
+- id: vasterbotten
+  name: Västerbotten
+  environment: Norrlands universitetssjukhus; Umeå universitet
+  funding_paths: ALF/TUA, spjutspetsmedel och universitets-ST
+  result: Spjutspetsutlysning inte årlig
+  sources:
+    - K169
+  last_checked: 2026-10-23
+- id: ostergotland
+  name: Östergötland
+  environment: Universitetssjukhuset i Linköping; LiU
+  funding_paths: ALF, Seed Grant och regional forskning
+  result: Sydöstra sjukvårdsregionens samverkan kan omfatta Kalmar och Jönköping
+  sources:
+    - K171
+  last_checked: 2026-10-23
+- id: orebro-lan
+  name: Örebro län
+  environment: Universitetssjukhuset Örebro; Örebro universitet
+  funding_paths: ALF, FoU, forskningsveckor, Nyckelfonden
+  result: Offentlig guide; detaljer per stödform
+  sources:
+    - K172
+  last_checked: 2026-10-23
+- id: jamtland-harjedalen
+  name: Jämtland Härjedalen
+  environment: Östersunds sjukhus
+  funding_paths: Bas-ALF; Syskonen Perssons donationsfond
+  result: Lokal anställning och profession kan krävas
+  sources:
+    - K174
+    - K175
+  last_checked: 2026-10-23
+- id: vasternorrland
+  name: Västernorrland
+  environment: Regional FoU; sjukhusen i länet
+  funding_paths: FoU-anslag; STREAM i Örnsköldsvik
+  result: Datum delvis ej verifierade
+  sources:
+    - K176
+    - K177
+  last_checked: 2026-10-23
+- id: norrbotten
+  name: Norrbotten
+  environment: Regional FoU; Sunderby sjukhus
+  funding_paths: FoU, ALF och Visare Norr
+  result: Små stöd kan vara löpande
+  sources:
+    - K178
+  last_checked: 2026-10-23
+- id: dalarna
+  name: Dalarna
+  environment: Centrum för klinisk forskning
+  funding_paths: Forskningsanslag
+  result: Publicerad kommande omgång 2027
+  sources:
+    - K180
+  last_checked: 2026-10-23
+- id: gavleborg
+  name: Gävleborg
+  environment: Regional forskningsverksamhet
+  funding_paths: FoU-anslag; forskarutbildning; regional samverkan
+  result: Individuell behörighet efter anställning
+  sources:
+    - K181
+  last_checked: 2026-10-23
+- id: varmland
+  name: Värmland
+  environment: Centrum för klinisk forskning
+  funding_paths: Regionala anslag och ALF via Örebro
+  result: Regionens externa fondlista kan innehålla äldre villkor
+  sources:
+    - K182
+  last_checked: 2026-10-23
+- id: vastmanland
+  name: Västmanland
+  environment: Regional forskningsverksamhet
+  funding_paths: Projektmedel; stimuleringsbidrag; karriärstöd
+  result: Ny karriärutlysning 2026
+  sources:
+    - K184
+    - K183
+  last_checked: 2026-10-23
+- id: sormland
+  name: Sörmland
+  environment: FoU-centrum
+  funding_paths: Forskningsmedel
+  result: Minst 50 % anställning; projektperiod varierar
+  sources:
+    - K185
+  last_checked: 2026-10-23
+- id: halland
+  name: Halland
+  environment: FoU och klinisk forskning
+  funding_paths: Startbidrag; FoU-medel
+  result: Odisputerade kan omfattas av startstöd
+  sources:
+    - K186
+  last_checked: 2026-10-23
+- id: jonkopings-lan
+  name: Jönköpings län
+  environment: Futurum
+  funding_paths: Forskningstid och projektmedel
+  result: Två årliga huvudomgångar
+  sources:
+    - K188
+  last_checked: 2026-10-23
+- id: kalmar-lan
+  name: Kalmar län
+  environment: Regional forskningsverksamhet
+  funding_paths: Forskningsmedel via Researchweb
+  result: Extraomgången 2026 är inte ordinarie årscykel
+  sources:
+    - K189
+  last_checked: 2026-10-23
+- id: blekinge
+  name: Blekinge
+  environment: Vetenskapliga rådet
+  funding_paths: FoU-medel
+  result: Årlig höstomgång; mindre bidrag löpande
+  sources:
+    - K191
+  last_checked: 2026-10-23
+- id: kronoberg
+  name: Kronoberg
+  environment: FoU Kronoberg
+  funding_paths: Forsknings- och startmedel
+  result: Två årliga deadlines
+  sources:
+    - K192
+  last_checked: 2026-10-23
+- id: gotland
+  name: Gotland
+  environment: Visby lasarett; Forskningsfonden
+  funding_paths: Lokala forskningsmedel
+  result: Fullständiga villkor på intranät; inte offentligt verifierade
+  sources:
+    - K193
+  last_checked: 2026-10-23

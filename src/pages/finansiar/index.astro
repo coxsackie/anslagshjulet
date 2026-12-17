@@ -1,0 +1,11 @@
+---
+import Directory from '../../layouts/Directory.astro';
+import { loadDataset } from '../../lib/data.ts';
+
+const { funders, programs } = loadDataset();
+const active = programs.filter((p) => p.data.status !== 'Avslutad');
+const entries = funders.map((f) => ({ ...f, count: active.filter((p) => p.data.funder === f.id).length }));
+---
+<Directory title="Finansiärer" path="finansiar" entries={entries}
+  description={`${funders.length} finansiärer av forskning inom medicin och hälsa, från A till Ö.`}
+  lead={`${funders.length} finansiärer av forskning inom medicin och hälsa. Siffran visar antalet program.`} />

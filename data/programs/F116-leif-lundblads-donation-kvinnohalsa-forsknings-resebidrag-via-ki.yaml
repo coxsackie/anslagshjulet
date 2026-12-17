@@ -1,0 +1,57 @@
+id: F116
+slug: leif-lundblads-donation-kvinnohalsa-forsknings-resebidrag-via-ki
+fields:
+  - medicin-halsa
+funder: leif-lundblads-donation-kvinnohalsa
+name: Forsknings-/resebidrag via KI
+subject: Kvinnohälsa; reproduktion; gynekologi; hormoner
+eligibility: KI-anknuten disputerad forskare.
+career_level: Disputerad
+geography: Karolinska Institutet
+amount: Högst 3 MSEK/3 år eller 1 MSEK/år vid kortare projekt
+amount_type: Tak
+duration: Upp till 3 år
+notes: null
+dates:
+  opens_text: 24 augusti
+  closes_text: 28 september
+  basis: Datum gäller 2026; nästa omgång måste bekräftas
+  status: Återkommande period – ej bekräftad för nästa omgång
+  opens_months:
+    - 8
+  opens_precision: month
+  closes_months:
+    - 9
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Alla disputerade
+  topics:
+    - Diabetes, endokrinologi och metabolism
+    - Kvinnohälsa och reproduktion
+  support_type: Projekt / drift
+  funder_type: Privat stiftelse
+  geo_level: Lokal / regional
+  profession_requirement: null
+  institutions:
+    - karolinska-institutet
+  regions: []
+status: Aktiv
+sources:
+  - K122
+source_status: Centrala villkor kontrollerade
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-04-18
+evidence:
+  - field: tags.support_type
+    old: Resa / vistelse
+    new: Projekt / drift
+    date: 2026-12-15
+    by: human
+    quote: Donationen är avsedd att användas för forskning kring kvinnohälsa.
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/leif-lundblads-donation-medel-till-forskning-om-kvinnohalsa
+    note: Godkänt av Fotis 2026-12-15. Stödformen rättad efter vad källan säger att pengarna går till.
+status_history: []

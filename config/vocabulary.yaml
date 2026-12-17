@@ -1,0 +1,159 @@
+# Gemensam vokabulär. Filter, validering, dokumentation och flöden läser samma fil.
+# Värdena är exakt de som används i data/programs/*.yaml. Ändra aldrig ett värde utan att ändra i alla program.
+
+fields:
+  - id: medicin-halsa
+    label: Medicin och hälsa
+
+# kind: step = karriärsteg, profession = klinisk yrkesgrupp, badge = visas som märke, other = bara i listans filter
+career_tags:
+  - { value: Doktorand, kind: step }
+  - { value: Postdok, kind: step, after_phd: true }
+  - { value: Tidig forskare, kind: step, after_phd: true }
+  - { value: Etablerad, kind: step, after_phd: true, label: Etablerad forskare }
+  - { value: Senior, kind: step, after_phd: true, label: Senior forskare }
+  - { value: Alla disputerade, kind: all_after_phd }
+  - { value: Läkare, kind: profession }
+  - { value: Kliniskt verksam, kind: profession }
+  - { value: Vårdprofession, kind: profession }
+  - { value: Student, kind: other }
+  - { value: Konsortium/organisation, kind: badge, label: Söks av grupp }
+  - { value: Nominering, kind: badge, label: Söks via lärosätet }
+  - { value: Se villkor, kind: badge, label: Kontrollera vem som får söka, all_steps: true }
+
+# Startsidans val "… och arbetar kliniskt som". tags = professionstaggar som hör till valet.
+profession_choices:
+  - { id: lakare, label: Läkare, tags: [Läkare, Kliniskt verksam] }
+  - { id: sjukskoterska, label: Sjuksköterska eller barnmorska, tags: [Vårdprofession, Kliniskt verksam] }
+  - { id: annan-vardprofession, label: Annan vårdprofession, tags: [Vårdprofession, Kliniskt verksam] }
+  - { id: ej-kliniskt, label: Arbetar inte kliniskt, tags: [] }
+
+# exclusive = källan säger att bara den angivna professionen får söka. Bara då döljs programmet för andra.
+profession_requirement:
+  - { value: exclusive, label: Endast angiven profession }
+  - { value: open, label: Även öppet för andra }
+  - { value: unclear, label: Kontrollera vem som får söka }
+
+# Rubrikerna som ämnena visas under, i den här ordningen. Under varje rubrik står ämnena i bokstavsordning.
+topic_groups:
+  - { id: sjukdomar, label: Sjukdomar och organ }
+  - { id: grupper, label: Livsfaser och patientgrupper }
+  - { id: vard, label: "Vård, hälsa och samhälle" }
+  - { id: metoder, label: "Grundforskning, metoder och teknik" }
+  - { id: brett, label: Öppet eller övrigt }
+
+# field = vilket forskningsfält ämnet hör till. open = visas för varje ämnesval inom fältet. group = rubriken ovan.
+# terms = ord som leder till ämnet i sökrutan, bl.a. från Standard för svensk indelning av forskningsämnen 2025 (SCB).
+# terms ändrar inte vilka program som hör till ämnet.
+topic_tags:
+  - { value: Öppet ämne inom medicin och hälsa, field: medicin-halsa, open: true, group: brett }
+  - { value: Cancer, field: medicin-halsa, group: sjukdomar, terms: "onkologi, hematologi" }
+  - { value: "Hjärta, kärl och lunga", field: medicin-halsa, group: sjukdomar, terms: "kardiologi, kardiovaskulära sjukdomar, lungmedicin, hjärtsjukdom, stroke" }
+  - { value: "Hjärna, nervsystem och demens", field: medicin-halsa, group: sjukdomar, terms: "neurologi, neurovetenskap, alzheimer, parkinson" }
+  - { value: "Psykiatri, psykologi och beroende", field: medicin-halsa, group: sjukdomar, terms: "psykisk hälsa, psykisk ohälsa, beroendelära, missbruk" }
+  - { value: "Diabetes, endokrinologi och metabolism", field: medicin-halsa, group: sjukdomar, terms: "hormoner, ämnesomsättning, fetma, obesitas" }
+  - { value: "Infektion, immunologi och allergi", field: medicin-halsa, group: sjukdomar, terms: "infektionsmedicin, mikrobiologi, astma, autoimmunitet" }
+  - { value: "Rörelseorgan, reumatologi och hud", field: medicin-halsa, group: sjukdomar, terms: "ortopedi, dermatologi, venereologi, psoriasis" }
+  - { value: "Njure, mage och tarm", field: medicin-halsa, group: sjukdomar, terms: "njurmedicin, nefrologi, gastroenterologi, hepatologi, lever" }
+  - { value: Barn och unga, field: medicin-halsa, group: grupper, terms: "pediatrik, barnmedicin" }
+  - { value: Äldre och geriatrik, field: medicin-halsa, group: grupper, terms: "gerontologi, äldreforskning, åldrande" }
+  - { value: Kvinnohälsa och reproduktion, field: medicin-halsa, group: grupper, terms: "gynekologi, obstetrik, förlossning, mödravård" }
+  - { value: "Syn, hörsel och kommunikation", field: medicin-halsa, group: sjukdomar, terms: "oftalmologi, ögon, audiologi, logopedi, öron näsa hals, oto-rhino-laryngologi" }
+  - { value: Funktionsnedsättning och rehabilitering, field: medicin-halsa, group: grupper, terms: "rehabiliteringsmedicin, fysioterapi, arbetsterapi, habilitering" }
+  - { value: Omvårdnad och vårdvetenskap, field: medicin-halsa, group: vard, terms: "sjuksköterska, barnmorska" }
+  - { value: "Folkhälsa, arbetsliv och välfärd", field: medicin-halsa, group: vard, terms: "folkhälsovetenskap, global hälsa, arbetsmedicin, epidemiologi" }
+  - { value: Klinisk forskning och behandlingsstudier, field: medicin-halsa, group: metoder, terms: "klinisk prövning, kliniska studier" }
+  - { value: "Precisionsmedicin, data och AI", field: medicin-halsa, group: metoder, terms: "genomik, bioinformatik, medicinsk informatik, artificiell intelligens" }
+  - { value: Medicinteknik och innovation, field: medicin-halsa, group: metoder, terms: "medicinsk teknik, biomaterial, bioteknologi" }
+  - { value: Vårdsystem och organisation, field: medicin-halsa, group: vard, terms: "hälso- och sjukvårdsorganisation, hälsoekonomi, implementering" }
+  - { value: Odontologi, field: medicin-halsa, group: sjukdomar, terms: "tandvård, tandläkare, oral hälsa" }
+  - { value: Grundforskning och livsvetenskap, field: medicin-halsa, group: metoder, terms: "cellbiologi, molekylärbiologi, fysiologi, farmakologi" }
+  - { value: Övrigt / se ämne, field: medicin-halsa, group: brett }
+
+support_types:
+  - Projekt / drift
+  - Lön / karriär / stipendium
+  - Resa / vistelse
+  - Utrustning / infrastruktur
+  - Nätverk / konferens
+  - Innovation / samverkan
+  - Nominering
+
+funder_types:
+  - Statlig finansiär
+  - Privat stiftelse
+  - Privat stiftelse (nationellt program)
+  - Insamlings- / patientorganisation
+  - Akademi / yrkesförening
+  - Försäkringsbolag (kollektivavtal)
+  - Region / ALF
+  - Lärosäte (lokala medel)
+  - Nordisk
+  - EU / europeiskt partnerskap
+  - Internationell / mobilitet
+
+geo_levels: [Nationell, Lokal / regional, Regional, Norden, Europa, Internationell]
+
+# Knapparna "Visa anslag som är …". Varje nivå ovan ska finnas i exakt en grupp.
+geo_groups:
+  - { id: lokala, label: Lokala och regionala, levels: [Lokal / regional, Regional] }
+  - { id: nationella, label: Nationella, levels: [Nationell] }
+  - { id: internationella, label: Internationella, levels: [Norden, Europa, Internationell] }
+
+date_statuses:
+  - Bekräftad kommande deadline
+  - Senaste omgång passerad – nästa ej bekräftad
+  - Återkommande period – ej bekräftad för nästa omgång
+  - Löpande ansökan
+  - Okänd / per utlysning
+  - Pausad
+
+# month = källtexten anger månad. season = källtexten anger bara årstid, och då får ingen månad visas.
+date_precision: [month, season]
+
+# Valfritt fält. Saknas det gäller datumen varje år.
+# biennial = vartannat år, med nästa år i next_year. irregular = ingen fast cykel, så inga framtida händelser beräknas.
+date_recurrence: [biennial, irregular]
+
+# Valfritt fält. announcement = månaden är när utlysningen annonseras, inte när den öppnar.
+opens_kinds: [announcement]
+
+program_statuses: [Aktiv, Nominering, Pausad, Avslutad]
+
+# Hur väl uppgifterna är kontrollerade. Semikolon ingår i värdet; det är inte flera värden.
+source_statuses:
+  - Centrala villkor kontrollerade
+  - Delvis kontrollerad
+  - Primärkälla; vissa fält återstår
+  - Identifierad; detaljvillkor behöver kontrolleras
+
+# Källsidans tekniska status på sidan /kallor. Trasig stoppar bygget, så att en ny källa måste läggas in först.
+link_statuses: [Ej kontrollerad, OK, Ändrad, Flyttad, Trasig]
+# Förklaringarna som visas på /kallor.
+link_status_help:
+  Ej kontrollerad: Vi har inte kunnat bekräfta länken. Sidan kan vara borttagen eller stängd för automatiska besök.
+  OK: Sidan finns på adressen.
+  Ändrad: Innehållet har ändrats sedan vi läste sidan och ska läsas igen.
+  Flyttad: Webbplatsen skickar vidare till en ny adress.
+  Trasig: Sidan finns inte längre.
+
+# import = uppgiften kommer från Excel-filen 2026-12-10.
+checked_by: [import, human, agent, contributor]
+
+# Valfritt fält. Sätts av agenten och visas överst på programsidan.
+attention:
+  - { value: unclear, label: Kontrollera hos finansiären., text: Vi kunde inte bekräfta alla uppgifter vid den senaste kontrollen. }
+  - { value: differs, label: Datumen avviker från tidigare år., text: Kontrollera dem hos finansiären innan du planerar. }
+
+# Startsidans årshjul. Ringarna ritas utifrån och in. tags = karriärtaggar som hör till ringen.
+# Hjulet visar bara program med öppet ämne. Sidan Årshjulet visar alla.
+# views = hjulets två lägen. Det första visas från början, det andra när bara dess grupp är vald.
+wheel:
+  views:
+    - { id: breda, groups: [nationella, internationella], label: nationella och internationella }
+    - { id: lokala, groups: [lokala], label: lokala och regionala }
+  rings:
+    - { id: etablerad, label: Etablerad och senior forskare, tags: [Etablerad, Senior] }
+    - { id: tidig, label: Tidig forskare, tags: [Tidig forskare] }
+    - { id: doktorand-postdok, label: Doktorand och postdok, tags: [Doktorand, Postdok] }
+    - { id: kliniskt, label: Kliniskt verksamma, tags: [Läkare, Kliniskt verksam, Vårdprofession] }

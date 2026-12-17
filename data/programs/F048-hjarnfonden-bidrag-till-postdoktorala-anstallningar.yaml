@@ -1,0 +1,48 @@
+id: F048
+slug: hjarnfonden-bidrag-till-postdoktorala-anstallningar
+fields:
+  - medicin-halsa
+funder: hjarnfonden
+name: Bidrag till postdoktorala anställningar
+subject: Hjärnan och nervsystemet
+eligibility: Svensk doktorsexamen högst 5 år; disputation senast 31 oktober under ansökningsåret kan tillåtas.
+career_level: Postdok högst 5 år
+geography: Svensk doktorsexamen; Sverige eller utland
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Varierar mellan utlysningar
+notes: Lönebaserat stöd till anställning; kontrollera aktuella belopp och omfattning.
+dates:
+  opens_text: 23 juni
+  closes_text: 31 augusti
+  basis: Datum gäller 2026; nästa omgång måste bekräftas
+  status: Återkommande period – ej bekräftad för nästa omgång
+  opens_months:
+    - 6
+  opens_precision: month
+  closes_months:
+    - 8
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Postdok
+  topics:
+    - Hjärna, nervsystem och demens
+  support_type: Lön / karriär / stipendium
+  funder_type: Insamlings- / patientorganisation
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K048
+  - K049
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-02-16
+evidence: []
+status_history: []

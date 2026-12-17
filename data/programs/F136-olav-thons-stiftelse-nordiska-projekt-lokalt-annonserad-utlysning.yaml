@@ -1,0 +1,64 @@
+id: F136
+slug: olav-thons-stiftelse-nordiska-projekt-lokalt-annonserad-utlysning
+fields:
+  - medicin-halsa
+funder: olav-thons-stiftelse-nordiska-projekt
+name: Lokalt annonserad utlysning
+subject: Medicin
+eligibility: Behörighet måste kontrolleras i den enskilda utlysningen.
+career_level: Forskargrupp
+geography: Uppsala universitet / enligt fond
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Ej verifierat i offentlig källa
+notes: Utskicksmånad är en bevakningssignal, inte bekräftad öppningsdag.
+dates:
+  opens_text: April (utskick)
+  closes_text: Se enskild utlysning
+  basis: UU:s återkommande utskicksmånad
+  status: Okänd / per utlysning
+  opens_months:
+    - 4
+  opens_precision: month
+  closes_months: []
+  closes_precision: null
+  next_opening: null
+  next_deadline: null
+  opens_kind: announcement
+tags:
+  career:
+    - Etablerad
+  topics:
+    - Öppet ämne inom medicin och hälsa
+  support_type: Projekt / drift
+  funder_type: Nordisk
+  geo_level: Norden
+  profession_requirement: null
+  institutions: &a1 []
+  regions: []
+status: Aktiv
+sources:
+  - K138
+source_status: Identifierad; detaljvillkor behöver kontrolleras
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2026-12-17
+evidence:
+  - field: dates.opens_kind
+    old: null
+    new: announcement
+    date: 2026-12-15
+    by: human
+    quote: Utlysningarna skickas vanligen ut via e-post den månad som anges.
+    url: https://www.uu.se/medarbetare/ingang/forskning/forskningsfinansiering/hitta-forskningsfinansiering/finansiarer-och-finansieringskallor/finansiarer-medicin-och-farmaci/stipendier-och-lokalt-hanterade-fonder
+    note: Godkänt av Fotis 2026-12-15. Månaden är när universitetet skickar ut utlysningen, inte en bekräftad öppning.
+  - field: tags.institutions
+    old:
+      - uppsala-universitet
+    new: *a1
+    date: 2026-12-15
+    by: human
+    quote: Olav Thons stiftelse (nordiska projekt i medicin)
+    url: https://www.uu.se/medarbetare/ingang/forskning/forskningsfinansiering/hitta-forskningsfinansiering/finansiarer-och-finansieringskallor/finansiarer-medicin-och-farmaci/stipendier-och-lokalt-hanterade-fonder
+    note: Godkänt av Fotis 2026-12-15. Nordisk finansiär; Uppsala universitet annonserar bara.
+status_history: []

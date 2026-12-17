@@ -1,0 +1,64 @@
+id: F147
+slug: crafoordska-stiftelsen-vetenskapliga-forskningsanslag
+fields:
+  - medicin-halsa
+funder: crafoordska-stiftelsen
+name: Vetenskapliga forskningsanslag
+subject: Bred vetenskap, inklusive medicin
+eligibility: Anknytning till lärosäte inom stiftelsens geografiska område; övriga krav per kategori.
+career_level: Doktorand; disputerad enligt villkor
+geography: LU; Malmö; Linné; HKR; Halmstad; BTH; SLU Alnarp
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: 1–2 år; större stöd separat
+notes: Kontrollera skillnaden mellan mindre och större anslag.
+dates:
+  opens_text: 15 december 2026
+  closes_text: 4 februari 2027
+  basis: Nästa publicerade omgång; normalt första torsdagen i februari
+  status: Bekräftad kommande deadline
+  opens_months:
+    - 12
+  opens_precision: month
+  closes_months:
+    - 2
+  closes_precision: month
+  next_opening: 2026-12-15
+  next_deadline: 2027-02-04
+tags:
+  career:
+    - Doktorand
+    - Alla disputerade
+  topics:
+    - Öppet ämne inom medicin och hälsa
+  support_type: Projekt / drift
+  funder_type: Privat stiftelse
+  geo_level: Lokal / regional
+  profession_requirement: null
+  institutions:
+    - lunds-universitet
+    - hogskolan-kristianstad
+    - malmo-universitet
+    - linneuniversitetet
+    - hogskolan-i-halmstad
+    - blekinge-tekniska-hogskola
+    - sveriges-lantbruksuniversitet
+  regions: []
+status: Aktiv
+sources:
+  - K142
+  - K143
+source_status: Primärkälla; vissa fält återstår
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-01-07
+evidence:
+  - field: tags.geo_level
+    old: Nationell
+    new: Lokal / regional
+    date: 2026-12-15
+    by: human
+    quote: Bidrag till forskning beviljas sökande vid Lund universitet, Malmö universitet och Linnéuniversitetet
+    url: https://www.crafoord.se/ansok/villkor/vetenskaplig-forskning/
+    note: Godkänt av Fotis 2026-12-15. Geografisk nivå rättad efter källans geografi.
+status_history: []

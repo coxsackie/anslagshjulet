@@ -1,0 +1,47 @@
+id: F020
+slug: svenska-sallskapet-for-medicinsk-forskning-ssmf-postdoctoral-grant-sverige
+fields:
+  - medicin-halsa
+funder: svenska-sallskapet-for-medicinsk-forskning-ssmf
+name: Postdoctoral Grant – Sverige
+subject: Alla medicinska områden
+eligibility: Doktorsexamen högst 3 år före deadline eller senast 31 januari följande år; minst 6 månaders forskning i Sverige; ej docent.
+career_level: Postdok högst 3 år
+geography: Sverige
+amount: 1 000 000 SEK/år heltid; 700 000 SEK/år klinisk halvtid
+amount_type: Schablon
+duration: 3 år
+notes: Lön via lärosäte; vissa avbrott får räknas av, högst 24 månader.
+dates:
+  opens_text: 15 oktober
+  closes_text: 17 november
+  basis: Årlig period enligt finansiären; kontrollera årets datum
+  status: Återkommande period – ej bekräftad för nästa omgång
+  opens_months:
+    - 10
+  opens_precision: month
+  closes_months:
+    - 11
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Postdok
+  topics:
+    - Öppet ämne inom medicin och hälsa
+  support_type: Lön / karriär / stipendium
+  funder_type: Privat stiftelse
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K019
+source_status: Centrala villkor kontrollerade
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-06-18
+evidence: []
+status_history: []

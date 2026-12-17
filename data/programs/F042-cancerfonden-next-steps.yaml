@@ -1,0 +1,55 @@
+id: F042
+slug: cancerfonden-next-steps
+fields:
+  - medicin-halsa
+funder: cancerfonden
+name: Next Steps
+subject: Implementering av cancerforskningsresultat
+eligibility: Sökande och samverkan enligt särskild utlysning.
+career_level: Disputerad; konsortium
+geography: Sverige
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Ej verifierat i offentlig källa
+notes: Ny utlysning; ska inte beskrivas som etablerad årlig cykel.
+dates:
+  opens_text: 2 september
+  closes_text: 15 december 2026
+  basis: Datum gäller 2026; nästa omgång måste bekräftas
+  status: Bekräftad kommande deadline
+  opens_months:
+    - 9
+  opens_precision: month
+  closes_months:
+    - 12
+  closes_precision: month
+  next_opening: null
+  next_deadline: 2026-12-15
+  recurrence: irregular
+tags:
+  career:
+    - Konsortium/organisation
+    - Alla disputerade
+  topics:
+    - Cancer
+  support_type: Projekt / drift
+  funder_type: Insamlings- / patientorganisation
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K044
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-05-19
+evidence:
+  - field: dates.recurrence
+    old: null
+    new: irregular
+    date: 2026-12-15
+    by: human
+    note: Godkänt av Fotis 2026-12-15. Ingen etablerad årlig utlysning; inga framtida händelser ska beräknas. Se anteckningen.
+status_history: []

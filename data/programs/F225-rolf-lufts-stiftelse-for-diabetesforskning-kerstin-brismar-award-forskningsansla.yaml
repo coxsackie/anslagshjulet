@@ -1,0 +1,47 @@
+id: F225
+slug: rolf-lufts-stiftelse-for-diabetesforskning-kerstin-brismar-award-forskningsansla
+fields:
+  - medicin-halsa
+funder: rolf-lufts-stiftelse-for-diabetesforskning
+name: Kerstin Brismar Award – forskningsanslag
+subject: Translationell diabetesforskning
+eligibility: Behörighets- och anknytningskrav behöver läsas i fullständig utlysning.
+career_level: Forskare enligt utlysning
+geography: Enligt utlysning
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Ej verifierat i offentlig källa
+notes: Detta forskningsanslag skiljs från Rolf Luft Award, som är ett pris.
+dates:
+  opens_text: 2026; publicerad i maj
+  closes_text: Ej verifierat
+  basis: 2026-utlysning identifierad
+  status: Okänd / per utlysning
+  opens_months:
+    - 5
+  opens_precision: month
+  closes_months: []
+  closes_precision: null
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Alla disputerade
+  topics:
+    - Diabetes, endokrinologi och metabolism
+    - Klinisk forskning och behandlingsstudier
+  support_type: Projekt / drift
+  funder_type: Privat stiftelse
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K241
+source_status: Identifierad; detaljvillkor behöver kontrolleras
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-01-16
+evidence: []
+status_history: []

@@ -1,0 +1,59 @@
+id: F179
+slug: region-norrbotten-fou-alf-visare-norr
+fields:
+  - medicin-halsa
+funder: region-norrbotten
+name: FoU; ALF; Visare Norr
+subject: Klinisk forskning; vård; hälsa
+eligibility: Regionanknuten forskare; predoktoral, doktorand och disputerad kategori.
+career_level: Doktorand; disputerad enligt stödform
+geography: Norrbotten / norra sjukvårdsregionen
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Varierar mellan utlysningar
+notes: Mindre stöd kan sökas löpande; Visare Norr har separat samverkansvillkor.
+dates:
+  opens_text: 1 september
+  closes_text: 15 oktober
+  basis: Årlig period enligt finansiären; kontrollera årets datum
+  status: Återkommande period – ej bekräftad för nästa omgång
+  opens_months:
+    - 9
+  opens_precision: month
+  closes_months:
+    - 10
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Doktorand
+    - Alla disputerade
+  topics:
+    - Öppet ämne inom medicin och hälsa
+    - Klinisk forskning och behandlingsstudier
+  support_type: Innovation / samverkan
+  funder_type: Region / ALF
+  geo_level: Regional
+  profession_requirement: null
+  institutions: []
+  regions:
+    - norrbotten
+status: Aktiv
+sources:
+  - K178
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-05-19
+evidence:
+  - field: sources
+    old:
+      - K178
+      - K179
+    new:
+      - K178
+    date: 2026-12-16
+    by: human
+    note: "Godkänt av Fotis 2026-12-16. K179 är borttagen: sidan finns inte längre. Uppgifterna finns på K178."
+status_history: []

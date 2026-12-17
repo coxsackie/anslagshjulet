@@ -1,0 +1,56 @@
+id: F103
+slug: karolinska-institutet-doktorandresor-forsknings-resebidrag-via-ki
+fields:
+  - medicin-halsa
+funder: karolinska-institutet-doktorandresor
+name: Forsknings-/resebidrag via KI
+subject: Forskningsvistelse vid annat lärosäte
+eligibility: Registrerad KI-doktorand; forskningsvistelse 2 veckor–3 månader.
+career_level: Doktorand
+geography: Karolinska Institutet
+amount: Högst 30 000 SEK
+amount_type: Tak
+duration: 2 veckor–3 månader
+notes: Inte konferens eller kurs.
+dates:
+  opens_text: Vår + höst; höst 1 september
+  closes_text: "Höst: 15 september"
+  basis: Datum gäller 2026; nästa omgång måste bekräftas
+  status: Återkommande period – ej bekräftad för nästa omgång
+  opens_months:
+    - 9
+  opens_precision: month
+  closes_months:
+    - 9
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Doktorand
+  topics:
+    - Öppet ämne inom medicin och hälsa
+  support_type: Resa / vistelse
+  funder_type: Lärosäte (lokala medel)
+  geo_level: Lokal / regional
+  profession_requirement: null
+  institutions:
+    - karolinska-institutet
+  regions: []
+status: Aktiv
+sources:
+  - K109
+source_status: Centrala villkor kontrollerade
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-05-19
+evidence:
+  - field: tags.support_type
+    old: Nätverk / konferens
+    new: Resa / vistelse
+    date: 2026-12-15
+    by: human
+    quote: Resebidrag kan sökas för vistelse vid lärosäte eller forskningsinstitution inom och utanför Sverige.
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/ki-resebidrag-for-forskningsvistelser-for-doktorander-hosten
+    note: Godkänt av Fotis 2026-12-15. Stödformen rättad efter vad källan säger att pengarna går till.
+status_history: []

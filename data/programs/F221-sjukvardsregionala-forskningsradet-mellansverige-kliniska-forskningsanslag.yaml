@@ -1,0 +1,48 @@
+id: F221
+slug: sjukvardsregionala-forskningsradet-mellansverige-kliniska-forskningsanslag
+fields:
+  - medicin-halsa
+funder: sjukvardsregionala-forskningsradet-mellansverige
+name: Kliniska forskningsanslag
+subject: Klinisk forskning; vårdens strukturer och resurser
+eligibility: Samarbets- och anknytningskrav enligt rådets anvisningar.
+career_level: Disputerad; regionalt samarbete
+geography: Sjukvårdsregion Mellansverige
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Grund-/fortsättningsansökan
+notes: Skiljs från enskilda regioners lokala FoU-medel.
+dates:
+  opens_text: 15 augusti
+  closes_text: 15 september 2026
+  basis: Datum gäller 2026; nästa omgång måste bekräftas
+  status: Senaste omgång passerad – nästa ej bekräftad
+  opens_months:
+    - 8
+  opens_precision: month
+  closes_months:
+    - 9
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Alla disputerade
+  topics:
+    - Klinisk forskning och behandlingsstudier
+    - Vårdsystem och organisation
+  support_type: Projekt / drift
+  funder_type: Region / ALF
+  geo_level: Regional
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K237
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-04-18
+evidence: []
+status_history: []

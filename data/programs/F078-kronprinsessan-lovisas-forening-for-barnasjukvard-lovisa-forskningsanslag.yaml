@@ -1,0 +1,56 @@
+id: F078
+slug: kronprinsessan-lovisas-forening-for-barnasjukvard-lovisa-forskningsanslag
+fields:
+  - medicin-halsa
+funder: kronprinsessan-lovisas-forening-for-barnasjukvard-lovisa
+name: Forskningsanslag
+subject: Barns sjukdomar och hälsa
+eligibility: Yngre forskare vid svensk institution; cancerprojekt omfattas inte.
+career_level: Yngre forskare
+geography: Sverige
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Ej verifierat i offentlig källa
+notes: Kontrollera vilket exakt datum ansökningssystemet stänger.
+dates:
+  opens_text: 15 januari
+  closes_text: Före 1 mars
+  basis: Årlig period enligt finansiären; kontrollera årets datum
+  status: Återkommande period – ej bekräftad för nästa omgång
+  opens_months:
+    - 1
+  opens_precision: month
+  closes_months: &a1
+    - 2
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Tidig forskare
+  topics:
+    - Barn och unga
+  support_type: Projekt / drift
+  funder_type: Insamlings- / patientorganisation
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K082
+source_status: Primärkälla; vissa fält återstår
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2026-12-10
+evidence:
+  - field: dates.closes_months
+    old:
+      - 3
+    new: *a1
+    date: 2026-12-15
+    by: human
+    quote: Ansökan ska vara registrerad före den 1 mars.
+    url: https://www.kronprinsessanlovisa.se/om-lovisa/
+    note: Godkänt av Fotis 2026-12-15. Före 1 mars betyder att sista dagen är i februari.
+status_history: []

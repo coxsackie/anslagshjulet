@@ -1,0 +1,47 @@
+id: F224
+slug: stiftelsen-konung-gustaf-v-s-80-arsfond-forskningsanslag-och-stipendier
+fields:
+  - medicin-halsa
+funder: stiftelsen-konung-gustaf-vs-80-arsfond
+name: Forskningsanslag och stipendier
+subject: Reumatologi; polio och dess följder
+eligibility: Forskning om invalidiserande folksjukdomar inom fondens ändamål; fullständiga personkrav i ansökningssystemet.
+career_level: Forskare enligt stödform
+geography: Sverige
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Ej verifierat i offentlig källa
+notes: Återkommande höstutlysning.
+dates:
+  opens_text: 26 oktober 2026 kl. 08.30
+  closes_text: 30 november 2026 kl. 24
+  basis: Datum gäller 2026; nästa omgång måste bekräftas
+  status: Senaste omgång passerad – nästa ej bekräftad
+  opens_months:
+    - 10
+  opens_precision: month
+  closes_months:
+    - 11
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Alla disputerade
+  topics:
+    - Rörelseorgan, reumatologi och hud
+  support_type: Lön / karriär / stipendium
+  funder_type: Privat stiftelse
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K240
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-06-18
+evidence: []
+status_history: []

@@ -1,0 +1,137 @@
+---
+/**
+ * Sökruta som visar träffar medan man skriver. Träffarna är vanliga länkar: Tabb och piltangenterna fungerar, Escape stänger.
+ * choices = formuläret vars val ska följa med när man väljer ett ämne. list = listan på samma sida som sökningen redan filtrerar.
+ */
+interface Props { id: string; choices?: string; list?: string }
+const { id, choices, list } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+<search-box data-base={base} data-choices={choices} data-list={list}>
+  <label for={id}>Sök på finansiär, program eller ämne</label>
+  <input type="search" id={id} name="q" autocomplete="off" spellcheck="false" aria-describedby={`${id}-status`} placeholder="Till exempel Vetenskapsrådet eller kardiologi" />
+  <p class="visually-hidden" id={`${id}-status`} aria-live="polite"></p>
+  <div class="hits" hidden></div>
+</search-box>
+
+<script>
+  import { readForm } from '../lib/form.ts';
+  import { findEntries, type Entry } from '../lib/search.ts';
+
+  let loading: Promise<Entry[]> | undefined;
+  const load = (base: string) => (loading ??= fetch(`${base}/sok.json`)
+    .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
+    .catch((error) => { loading = undefined; throw error; }));
+
+  function element<K extends keyof HTMLElementTagNameMap>(tag: K, text = '', className = ''): HTMLElementTagNameMap[K] {
+    const el = document.createElement(tag);
+    el.textContent = text;
+    el.className = className;
+    return el;
+  }
+
+  class SearchBox extends HTMLElement {
+    connectedCallback() {
+      const input = this.querySelector('input')!;
+      const hits = this.querySelector<HTMLElement>('.hits')!;
+      const status = this.querySelector<HTMLElement>('[aria-live]')!;
+      const { base = '', choices, list } = this.dataset;
+      const links = () => [...hits.querySelectorAll('a')];
+      const close = () => { hits.hidden = true; };
+
+      /** Ämnet läggs till bland de val som redan är gjorda på sidan. */
+      const topicLink = (topic: string) => {
+        const form = choices ? document.querySelector<HTMLFormElement>(choices) : list ? input.form : null;
+        const params = form ? readForm(form) : new URLSearchParams();
+        params.delete('q');
+        params.set('amne', topic);
+        return `${base}/program?${params}`;
+      };
+
+      const show = async () => {
+        const query = input.value.trim();
+        if (!query) { close(); status.textContent = ''; return; }
+        let entries: Entry[];
+        // Går filen inte att hämta fungerar rutan som en vanlig sökruta.
+        try { entries = await load(base); } catch { return; }
+        if (input.value.trim() !== query) return;
+
+        const groups = findEntries(entries, query);
+        hits.replaceChildren(...groups.map((group) => {
+          const section = element('section');
+          section.append(element('p', group.total > group.found.length ? `${group.label} (${group.found.length} av ${group.total})` : group.label, 'kind'));
+          const ul = element('ul');
+          ul.setAttribute('role', 'list');
+          for (const entry of group.found) {
+            const a = element('a');
+            a.href = group.kind === 'amne' ? topicLink(entry.id) : `${base}/${group.kind}/${entry.id}`;
+            a.append(element('span', entry.name, 'name'));
+            if (entry.detail) a.append(element('span', entry.detail, 'detail'));
+            const li = element('li');
+            li.append(a);
+            ul.append(li);
+          }
+          section.append(ul);
+          return section;
+        }));
+        const programs = groups.find((g) => g.kind === 'program')?.total ?? 0;
+        if (groups.length === 0) hits.append(element('p', 'Inga träffar. Prova ett kortare eller annat ord.', 'none'));
+        if (list || programs > 0) {
+          const all = element('a', list ? 'Visa träffarna i listan' : 'Visa alla träffar i listan', 'all');
+          all.href = list ?? `${base}/program?${new URLSearchParams({ q: query })}`;
+          if (groups.length > 0) hits.append(all);
+        }
+        const total = groups.reduce((sum, g) => sum + g.total, 0);
+        status.textContent = total === 1 ? '1 träff' : `${total || 'Inga'} träffar`;
+        hits.hidden = document.activeElement !== input && !hits.contains(document.activeElement);
+      };
+
+      input.addEventListener('focus', () => { load(base).catch(() => {}); show(); });
+      input.addEventListener('input', show);
+      this.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && !hits.hidden) {
+          event.preventDefault();
+          input.focus();
+          close();
+        } else if (event.key === 'Enter' && event.target === input && list) {
+          close();
+        } else if ((event.key === 'ArrowDown' || event.key === 'ArrowUp') && !hits.hidden) {
+          event.preventDefault();
+          const all = [input, ...links()];
+          const step = event.key === 'ArrowDown' ? 1 : -1;
+          all[(all.indexOf(document.activeElement as HTMLInputElement) + step + all.length) % all.length].focus();
+        }
+      });
+      this.addEventListener('focusout', (event) => { if (!this.contains(event.relatedTarget as Node | null)) close(); });
+      // Utan detta tappar rutan fokus, och träffarna stängs, innan klicket på en rubrik eller kant hinner fram.
+      hits.addEventListener('mousedown', (event) => event.preventDefault());
+      hits.addEventListener('click', (event) => {
+        if ((event.target as Element).closest('.all') && list) {
+          event.preventDefault();
+          close();
+          const target = document.querySelector<HTMLElement>(list)!;
+          target.focus({ preventScroll: true });
+          target.scrollIntoView();
+        }
+      });
+    }
+  }
+  customElements.define('search-box', SearchBox);
+</script>
+
+<style>
+  search-box { position: relative; display: flex; flex-direction: column; gap: 8px; width: 100%; max-width: 560px; min-width: 0; }
+  label { font-weight: 600; font-size: 0.9375rem; }
+  input { width: 100%; min-height: 48px; padding: 0 12px; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); color: var(--text); font: inherit; }
+  input::placeholder { color: var(--text-muted); opacity: 1; }
+  .hits { position: absolute; z-index: 2; inset: calc(100% + 6px) 0 auto; max-height: min(60vh, 520px); overflow-y: auto; padding: 8px 0; border: 1px solid var(--text); border-radius: 10px; background: var(--surface); }
+  .hits[hidden] { display: none; }
+  .hits :global(ul) { margin: 0; padding: 0; list-style: none; }
+  .hits :global(.kind) { padding: 10px 14px 4px; font-family: var(--font-mono); font-size: 0.75rem; text-transform: uppercase; color: var(--text-muted); }
+  .hits :global(a) { display: flex; flex-direction: column; justify-content: center; min-height: 44px; padding: 6px 14px; text-decoration: none; line-height: 1.35; overflow-wrap: anywhere; }
+  .hits :global(a:hover), .hits :global(a:focus-visible) { background: var(--section); color: var(--text); outline-offset: -3px; }
+  .hits :global(.name) { font-weight: 600; font-size: 0.9375rem; }
+  .hits :global(.detail) { font-size: 0.8125rem; color: var(--text-secondary); }
+  .hits :global(.all) { margin-top: 8px; border-top: 1px solid var(--line); font-weight: 600; font-size: 0.9375rem; text-decoration: underline; }
+  .hits :global(.none) { padding: 12px 14px; font-size: 0.9375rem; color: var(--text-secondary); }
+</style>

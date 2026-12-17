@@ -1,0 +1,56 @@
+id: F049
+slug: hjart-lungfonden-projektbidrag
+fields:
+  - medicin-halsa
+funder: hjart-lungfonden
+name: Projektbidrag
+subject: Hjärt-, kärl- och lungsjukdom
+eligibility: Projektledare och medelsförvaltare enligt fondens forskningsstrategi.
+career_level: Disputerad; etablerad
+geography: Sverige
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: 1–3 år
+notes: Projekt, forskartjänster, forskarmånader och resor söks separat.
+dates:
+  opens_text: Vår; se ordinarie portal
+  closes_text: Vår; se ordinarie portal
+  basis: Återkommande huvudutlysning; exakta datum ej säkert verifierade
+  status: Återkommande period – ej bekräftad för nästa omgång
+  opens_months:
+    - 3
+  opens_precision: season
+  closes_months:
+    - 3
+  closes_precision: season
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Etablerad
+    - Alla disputerade
+  topics:
+    - Hjärta, kärl och lunga
+  support_type: Projekt / drift
+  funder_type: Insamlings- / patientorganisation
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K050
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-02-01
+evidence:
+  - field: tags.support_type
+    old: Resa / vistelse
+    new: Projekt / drift
+    date: 2026-12-15
+    by: human
+    quote: Vi ger stöd till forskningsprojekt som kan sökas för en projektperiod om ett till tre år
+    url: https://www.hjart-lungfonden.se/forskning/var-roll/forskningsstrategi/
+    note: Godkänt av Fotis 2026-12-15. Stödformen rättad efter vad källan säger att pengarna går till.
+status_history: []

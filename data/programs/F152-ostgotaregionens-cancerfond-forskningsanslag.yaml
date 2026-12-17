@@ -1,0 +1,47 @@
+id: F152
+slug: ostgotaregionens-cancerfond-forskningsanslag
+fields:
+  - medicin-halsa
+funder: ostgotaregionens-cancerfond
+name: Forskningsanslag
+subject: Cancer
+eligibility: Regionalt förankrat cancerprojekt enligt fondens villkor.
+career_level: Forskare
+geography: Linköpings universitet / Universitetssjukhuset i Linköping
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Ej verifierat i offentlig källa
+notes: Lokal möjlighet utöver Cancerfonden.
+dates:
+  opens_text: Se årets utlysning
+  closes_text: Se årets utlysning
+  basis: Period ej verifierad
+  status: Okänd / per utlysning
+  opens_months: []
+  opens_precision: null
+  closes_months: []
+  closes_precision: null
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Alla disputerade
+  topics:
+    - Cancer
+  support_type: Projekt / drift
+  funder_type: Insamlings- / patientorganisation
+  geo_level: Lokal / regional
+  profession_requirement: null
+  institutions:
+    - linkopings-universitet
+  regions:
+    - ostergotland
+status: Aktiv
+sources:
+  - K149
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-04-23
+evidence: []
+status_history: []

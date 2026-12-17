@@ -1,0 +1,50 @@
+id: F166
+slug: vastra-gotalandsregionen-lokala-fou-medel-goteborg-och-sodra-bohuslan
+fields:
+  - medicin-halsa
+funder: vastra-gotalandsregionen
+name: Lokala FoU-medel Göteborg och Södra Bohuslän
+subject: Klinisk forskning; vård; hälsa
+eligibility: Anställd och projekt enligt lokal primärvårdsutlysning.
+career_level: Doktorand; disputerad enligt stödform
+geography: Primärvård Göteborg/Södra Bohuslän
+amount: Predoktoralt stöd högst 100 000 SEK; andra kategorier varierar
+amount_type: Ej standardiserat
+duration: Varierar mellan utlysningar
+notes: Det finns separata lokala råd för bland annat Fyrbodal, Skaraborg och Södra Älvsborg.
+dates:
+  opens_text: 1 september
+  closes_text: 30 september
+  basis: Datum gäller 2026; nästa omgång måste bekräftas
+  status: Återkommande period – ej bekräftad för nästa omgång
+  opens_months:
+    - 9
+  opens_precision: month
+  closes_months:
+    - 9
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Doktorand
+    - Alla disputerade
+  topics:
+    - Öppet ämne inom medicin och hälsa
+    - Klinisk forskning och behandlingsstudier
+  support_type: Projekt / drift
+  funder_type: Region / ALF
+  geo_level: Regional
+  profession_requirement: null
+  institutions: []
+  regions:
+    - vastra-gotaland
+status: Aktiv
+sources:
+  - K165
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-05-19
+evidence: []
+status_history: []

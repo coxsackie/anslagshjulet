@@ -1,0 +1,50 @@
+id: F237
+slug: henning-och-johan-throne-holsts-stiftelse-stipendier-och-projektanslag-i-human-n
+fields:
+  - medicin-halsa
+funder: henning-och-johan-throne-holsts-stiftelse
+name: Stipendier och projektanslag i human nutrition
+subject: Human nutrition och näraliggande vetenskaper
+eligibility: Forskare och forskarstuderande i Sverige eller Norge. Postdokstipendier och projektanslag inom 6 år efter disputation; sökande ska initiera och leda projektet.
+career_level: Doktorand; postdok; tidig forskare
+geography: Sverige; Norge
+amount: Ej verifierat per mottagare (stiftelsen delar ut 1–2 MSEK/år totalt)
+amount_type: Ej standardiserat
+duration: Stipendier 1–2 år; projekt 1 år
+notes: 1–2 MSEK är stiftelsens totala årliga utdelning, inte belopp per mottagare. Kontrollera throneholst.org. Tidigare i Fler att verifiera.
+dates:
+  opens_text: Hösten före ansökningsåret
+  closes_text: 1 mars 2026
+  basis: Datum gäller 2026; nästa omgång måste bekräftas
+  status: Senaste omgång passerad – nästa ej bekräftad
+  opens_months:
+    - 9
+  opens_precision: season
+  closes_months:
+    - 3
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Doktorand
+    - Postdok
+    - Tidig forskare
+  topics:
+    - Folkhälsa, arbetsliv och välfärd
+  support_type: Lön / karriär / stipendium
+  funder_type: Privat stiftelse
+  geo_level: Norden
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K290
+  - K291
+source_status: Delvis kontrollerad
+last_checked: 2026-12-10
+checked_by: import
+next_check: 2027-05-19
+evidence: []
+status_history: []

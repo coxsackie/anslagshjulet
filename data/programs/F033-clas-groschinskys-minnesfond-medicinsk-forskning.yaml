@@ -1,0 +1,60 @@
+id: F033
+slug: clas-groschinskys-minnesfond-medicinsk-forskning
+fields:
+  - medicin-halsa
+funder: clas-groschinskys-minnesfond
+name: Medicinsk forskning
+subject: Infektion; cancerimmunterapi; autoimmun endokrinologi; psykiatrisk immunologi
+eligibility: "2026: disputation 2017–2025; inte permanent universitetsanställd eller innehavare av stort femårigt anslag."
+career_level: Postdok; tidig forskare
+geography: Sverige
+amount: Högst 300 000 SEK
+amount_type: Tak
+duration: 1 år; möjlighet till förnyelse
+notes: Ämnen och karriärgränser måste återkontrolleras för 2027.
+dates:
+  opens_text: 1 december 2026
+  closes_text: 31 januari 2027
+  basis: Nästa publicerade omgång 2026/2027
+  status: Bekräftad kommande deadline
+  opens_months:
+    - 12
+  opens_precision: month
+  closes_months:
+    - 1
+  closes_precision: month
+  next_opening: 2026-12-01
+  next_deadline: 2027-01-31
+tags:
+  career:
+    - Postdok
+    - Tidig forskare
+  topics:
+    - Cancer
+    - Psykiatri, psykologi och beroende
+    - Diabetes, endokrinologi och metabolism
+    - Infektion, immunologi och allergi
+  support_type: Projekt / drift
+  funder_type: Privat stiftelse
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K034
+  - K035
+source_status: Centrala villkor kontrollerade
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-01-03
+evidence:
+  - field: tags.support_type
+    old: Lön / karriär / stipendium
+    new: Projekt / drift
+    date: 2026-12-15
+    by: human
+    quote: Anslag beviljas normalt för högst två år, ett år i taget. Undantag kan göras för särskilt prioriterade projekt
+    url: https://www.groschinsky.org/medicinsk-forskning/
+    note: Godkänt av Fotis 2026-12-15. Stödformen rättad efter vad källan säger att pengarna går till.
+status_history: []

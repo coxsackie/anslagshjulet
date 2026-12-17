@@ -1,0 +1,52 @@
+id: F164
+slug: region-stockholm-innovationsfonden
+fields:
+  - medicin-halsa
+funder: region-stockholm
+name: Innovationsfonden
+subject: Klinisk forskning; vård; hälsa
+eligibility: Minst 50 % anställning hos regionen eller avtalad vårdgivare enligt villkor.
+career_level: Doktorand; disputerad enligt stödform
+geography: Region Stockholm / avtalad vård
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Innovationsprojekt
+notes: Inte enbart forskning; bedöm klinisk nytta och innovationshöjd.
+dates:
+  opens_text: 8 september 2026 / 1 januari 2027
+  closes_text: 19 oktober 2026 / 1 februari 2027
+  basis: Publicerade höst- och våromgångar
+  status: Bekräftad kommande deadline
+  opens_months:
+    - 9
+    - 1
+  opens_precision: month
+  closes_months:
+    - 10
+    - 2
+  closes_precision: month
+  next_opening: 2027-01-01
+  next_deadline: 2027-02-01
+tags:
+  career:
+    - Doktorand
+    - Alla disputerade
+  topics:
+    - Öppet ämne inom medicin och hälsa
+    - Klinisk forskning och behandlingsstudier
+  support_type: Innovation / samverkan
+  funder_type: Region / ALF
+  geo_level: Regional
+  profession_requirement: null
+  institutions: []
+  regions:
+    - stockholm
+status: Aktiv
+sources:
+  - K163
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-01-04
+evidence: []
+status_history: []

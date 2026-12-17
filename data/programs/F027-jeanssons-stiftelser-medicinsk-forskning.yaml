@@ -1,0 +1,47 @@
+id: F027
+slug: jeanssons-stiftelser-medicinsk-forskning
+fields:
+  - medicin-halsa
+funder: jeanssons-stiftelser
+name: Medicinsk forskning
+subject: Medicinsk forskning
+eligibility: "2026: disputerad 2020 eller senare; särskilda regler för avräkning och tidigare stöd."
+career_level: Tidig självständig forskare
+geography: Svenskt lärosäte, institut eller klinik
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Se utlysningen
+notes: Högst två anslag enligt verifierade villkor.
+dates:
+  opens_text: 18 maj
+  closes_text: 26 juni
+  basis: Datum gäller 2026; nästa omgång måste bekräftas
+  status: Återkommande period – ej bekräftad för nästa omgång
+  opens_months:
+    - 5
+  opens_precision: month
+  closes_months:
+    - 6
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Tidig forskare
+  topics:
+    - Öppet ämne inom medicin och hälsa
+  support_type: Projekt / drift
+  funder_type: Privat stiftelse
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K026
+source_status: Primärkälla; vissa fält återstår
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-01-16
+evidence: []
+status_history: []

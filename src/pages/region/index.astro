@@ -1,0 +1,11 @@
+---
+import Directory from '../../layouts/Directory.astro';
+import { loadDataset } from '../../lib/data.ts';
+
+const { regions, programs } = loadDataset();
+const active = programs.filter((p) => p.data.status !== 'Avslutad');
+const entries = regions.map((x) => ({ ...x, count: active.filter((p) => p.data.tags.regions.includes(x.id)).length }));
+---
+<Directory title="Regioner" path="region" entries={entries}
+  description={`Lokala medel för forskning inom medicin och hälsa vid ${regions.length} regioner.`}
+  lead="Här ser du vilka program som är knutna till varje region och vad vi har hittat i öppna källor. Siffran visar antalet program." />

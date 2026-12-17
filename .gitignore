@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.astro/
+.DS_Store
+.env*
+*.log
+
+# Interna dokument ligger i det privata förrådet (anslagshjulet-agent/projekt).
+# CLAUDE.md här är en länk dit, så att reglerna gäller i varje session.
+CLAUDE.md
+CLAUDE.local.md

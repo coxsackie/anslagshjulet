@@ -1,0 +1,48 @@
+id: F082
+slug: norrbacka-eugeniastiftelsen-forskningsanslag
+fields:
+  - medicin-halsa
+funder: norrbacka-eugeniastiftelsen
+name: Forskningsanslag
+subject: Rörelsenedsättning; habilitering; rehabilitering
+eligibility: Kliniskt tillämpad forskning inom ändamålet; grundforskning prioriteras sällan.
+career_level: Doktorand; disputerad enligt villkor
+geography: Sverige
+amount: Vanligen högst 300 000 SEK/år
+amount_type: Publicerat riktvärde
+duration: Se beslut
+notes: Kontrollera handledarkrav för doktorander.
+dates:
+  opens_text: 1 mars
+  closes_text: 30 april
+  basis: Årlig period enligt finansiären; kontrollera årets datum
+  status: Återkommande period – ej bekräftad för nästa omgång
+  opens_months:
+    - 3
+  opens_precision: month
+  closes_months:
+    - 4
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Doktorand
+    - Alla disputerade
+  topics:
+    - Funktionsnedsättning och rehabilitering
+  support_type: Projekt / drift
+  funder_type: Privat stiftelse
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K087
+source_status: Centrala villkor kontrollerade
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-02-01
+evidence: []
+status_history: []

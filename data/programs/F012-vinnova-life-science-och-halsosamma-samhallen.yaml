@@ -1,0 +1,56 @@
+id: F012
+slug: vinnova-life-science-och-halsosamma-samhallen
+fields:
+  - medicin-halsa
+funder: vinnova
+name: Life science och hälsosamma samhällen
+subject: Medicinteknik; digital hälsa; precisionsmedicin; innovation
+eligibility: Universitet, vård, företag och andra aktörer enligt utlysning; ofta samverkanskrav.
+career_level: Disputerad; etablerad; konsortium
+geography: Sverige; internationellt
+amount: Varierar mellan utlysningar
+amount_type: Ej standardiserat
+duration: Varierar mellan utlysningar
+notes: Organisationen söker. Akademisk karriärålder är sällan huvudkriteriet.
+dates:
+  opens_text: Löpande olika utlysningar
+  closes_text: Per utlysning
+  basis: Utlysningsberoende
+  status: Löpande ansökan
+  opens_months: []
+  opens_precision: null
+  closes_months: []
+  closes_precision: null
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Etablerad
+    - Konsortium/organisation
+    - Alla disputerade
+  topics:
+    - Precisionsmedicin, data och AI
+    - Medicinteknik och innovation
+  support_type: Innovation / samverkan
+  funder_type: Statlig finansiär
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K011
+source_status: Primärkälla; vissa fält återstår
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-04-23
+evidence:
+  - field: tags.support_type
+    old: Lön / karriär / stipendium
+    new: Innovation / samverkan
+    date: 2026-12-15
+    by: human
+    quote: Vinnova stöttar olika initiativ inom hälsa och life science, såväl via egna utlysningar som europeiska samfinansierade partnerskap
+    url: https://www.vinnova.se/innovation/life-science
+    note: Godkänt av Fotis 2026-12-15. Stödformen rättad efter vad källan säger att pengarna går till.
+status_history: []

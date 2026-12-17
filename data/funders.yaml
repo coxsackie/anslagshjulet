@@ -1,0 +1,396 @@
+- id: afa-forsakring
+  name: Afa Försäkring
+- id: aina-borjesons-stiftelse
+  name: Aina Börjesons stiftelse
+- id: ake-wibergs-stiftelse
+  name: Åke Wibergs stiftelse
+- id: aktiestinsen-lennart-israelssons-stiftelse-hhj
+  name: Aktiestinsen Lennart Israelssons stiftelse – HHJ
+- id: alex-och-eva-wallstroms-stiftelse
+  name: Alex och Eva Wallströms stiftelse
+- id: alfred-osterlunds-stiftelse
+  name: Alfred Österlunds stiftelse
+- id: alice-lindstroms-studiefond
+  name: Alice Lindströms studiefond
+- id: alzheimerfonden
+  name: Alzheimerfonden
+- id: anna-cederbergs-stiftelse-liu
+  name: Anna Cederbergs stiftelse – LiU
+- id: anna-cederbergs-stiftelse-uu
+  name: Anna Cederbergs stiftelse – UU
+- id: astma-och-allergiforbundets-forskningsfond
+  name: Astma- och Allergiförbundets Forskningsfond
+- id: axel-hirschs-stiftelse
+  name: Axel Hirschs stiftelse
+- id: axel-hirschs-stiftelse-hirsch-fellowship
+  name: Axel Hirschs stiftelse – Hirsch fellowship
+- id: barncancerfonden
+  name: Barncancerfonden
+- id: barndiabetesfonden
+  name: Barndiabetesfonden
+- id: barnets-lyckopenning
+  name: Barnets lyckopenning
+- id: birgit-backmarks-donation
+  name: Birgit Backmarks donation
+- id: blodcancerfonden
+  name: Blodcancerfonden
+- id: bojana-nathorst-boos-stiftelse
+  name: Bojana Nathorst-Böös stiftelse
+- id: brostcancerforbundet
+  name: Bröstcancerförbundet
+- id: cancerfonden
+  name: Cancerfonden
+- id: cancerforskningsfonden-i-norrland
+  name: Cancerforskningsfonden i Norrland
+- id: carl-axel-palms-omvardnads-och-utvecklingsstiftelse
+  name: Carl-Axel Palms omvårdnads- och utvecklingsstiftelse
+- id: centrum-for-idrottsforskning-cif
+  name: Centrum för idrottsforskning (CIF)
+- id: clas-groschinskys-minnesfond
+  name: Clas Groschinskys Minnesfond
+- id: cost-association-eu
+  name: COST Association (EU)
+- id: crafoordska-stiftelsen
+  name: Crafoordska stiftelsen
+- id: david-och-astrid-hagelens-stiftelse
+  name: David och Astrid Hageléns stiftelse
+- id: demensfonden
+  name: Demensfonden
+- id: diabetes-wellness-sverige
+  name: Diabetes Wellness Sverige
+- id: diabetesfonden
+  name: Diabetesfonden
+- id: dr-ake-olssons-stiftelse
+  name: Dr Åke Olssons stiftelse
+- id: ebba-danelius-stiftelse
+  name: Ebba Danelius stiftelse
+- id: ebbe-och-lena-krooks-donation
+  name: Ebbe och Lena Krooks donation
+- id: embo
+  name: EMBO
+- id: ep-permed-nationella-medfinansiarer
+  name: EP PerMed / nationella medfinansiärer
+- id: era4health-nationella-medfinansiarer
+  name: ERA4Health / nationella medfinansiärer
+- id: erdera-nationella-medfinansiarer
+  name: ERDERA / nationella medfinansiärer
+- id: erik-och-edith-fernstroms-stiftelse-ki
+  name: Erik och Edith Fernströms stiftelse – KI
+- id: erling-perssons-stiftelse
+  name: Erling-Perssons stiftelse
+- id: eu-horizon-europe
+  name: EU – Horizon Europe
+- id: eu-innovative-health-initiative-ihi
+  name: EU / Innovative Health Initiative (IHI)
+- id: eu-marie-sklodowska-curie-actions-msca
+  name: EU – Marie Skłodowska-Curie Actions (MSCA)
+- id: european-research-council-erc
+  name: European Research Council (ERC)
+- id: familjen-ernfors-fond
+  name: Familjen Ernfors fond
+- id: familjen-kamprads-stiftelse
+  name: Familjen Kamprads stiftelse
+- id: fonden-for-psykisk-halsa
+  name: Fonden för Psykisk Hälsa
+- id: formas
+  name: Formas
+- id: forskarskola-for-sjukskoterskor-uppsala-universitet
+  name: Forskarskola för sjuksköterskor (Uppsala universitet)
+- id: forss-forskningsradet-i-sydostra-sverige
+  name: FORSS – Forskningsrådet i sydöstra Sverige
+- id: forte
+  name: Forte
+- id: forte-thcs
+  name: Forte / THCS
+- id: fredrik-och-ingrid-thurings-stiftelse
+  name: Fredrik och Ingrid Thurings stiftelse
+- id: fulbright-sverige
+  name: Fulbright Sverige
+- id: fysioterapeuterna
+  name: Fysioterapeuterna
+- id: gosta-a-karlssons-60-arsfond
+  name: Gösta A. Karlssons 60-årsfond
+- id: gosta-fraenckels-stiftelse
+  name: Gösta Fraenckels stiftelse
+- id: goteborgs-lakaresallskap
+  name: Göteborgs läkaresällskap
+- id: gunnar-arnbrinks-stiftelse
+  name: Gunnar Arnbrinks stiftelse
+- id: gustaf-prims-reumatikerstiftelse
+  name: Gustaf Prims Reumatikerstiftelse
+- id: henning-och-johan-throne-holsts-stiftelse
+  name: Henning och Johan Throne-Holsts stiftelse
+- id: hildegun-och-mats-guldbrands-forskningsstiftelse
+  name: Hildegun och Mats Guldbrands forskningsstiftelse
+- id: hjarnfonden
+  name: Hjärnfonden
+- id: hjart-lungfonden
+  name: Hjärt-Lungfonden
+- id: hogskolan-i-boras-centrum-for-valfardsstudier
+  name: Högskolan i Borås – Centrum för välfärdsstudier
+- id: hogskolan-kristianstad-halsa-i-samverkan
+  name: Högskolan Kristianstad – Hälsa i samverkan
+- id: horselforskningsfonden-hrf
+  name: Hörselforskningsfonden (HRF)
+- id: hudfonden
+  name: Hudfonden
+- id: human-frontier-science-program-hfsp
+  name: Human Frontier Science Program (HFSP)
+- id: ingabritt-och-arne-lundbergs-forskningsstiftelse
+  name: IngaBritt och Arne Lundbergs Forskningsstiftelse
+- id: insamlingsfonden-bissen-brainwalk
+  name: Insamlingsfonden Bissen Brainwalk
+- id: jeanssons-stiftelser
+  name: Jeanssons Stiftelser
+- id: jerringfonden
+  name: Jerringfonden
+- id: kacke-gotricks-stiftelse
+  name: Kacke Götricks stiftelse
+- id: karolinska-institutet
+  name: Karolinska Institutet
+- id: karolinska-institutet-centrum-for-allergiforskning-cfa
+  name: Karolinska Institutet – Centrum för allergiforskning (CfA)
+- id: karolinska-institutet-doktorandresor
+  name: Karolinska Institutet – doktorandresor
+- id: karolinska-institutet-forskarskolan-i-halsovetenskap-fih
+  name: Karolinska Institutet – Forskarskolan i hälsovetenskap (FiH)
+- id: karolinska-institutets-forskningsbidrag
+  name: Karolinska Institutets Forskningsbidrag
+- id: karolinska-institutets-stiftelse-for-virusforskning
+  name: Karolinska Institutets stiftelse för virusforskning
+- id: kis-stiftelse-for-koagulationsforskning-margareta-blomback
+  name: KI:s stiftelse för koagulationsforskning (Margareta Blombäck)
+- id: kis-stiftelsemedel-for-ogonforskning
+  name: KI:s stiftelsemedel för ögonforskning
+- id: kis-stiftelsemedel-for-reumatologiforskning
+  name: KI:s stiftelsemedel för reumatologiforskning
+- id: kk-stiftelsen
+  name: KK-stiftelsen
+- id: knut-och-alice-wallenbergs-stiftelse
+  name: Knut och Alice Wallenbergs Stiftelse
+- id: konsul-th-c-berghs-stiftelse
+  name: Konsul Th C Berghs stiftelse
+- id: kronprinsessan-lovisas-forening-for-barnasjukvard-lovisa
+  name: Kronprinsessan Lovisas förening för barnasjukvård (Lovisa)
+- id: kungl-fysiografiska-sallskapet-i-lund
+  name: Kungl. Fysiografiska Sällskapet i Lund
+- id: kungl-vetenskapsakademien
+  name: Kungl. Vetenskapsakademien
+- id: lars-hiertas-minne
+  name: Lars Hiertas Minne
+- id: leif-lundblads-donation-alzheimer
+  name: Leif Lundblads donation – Alzheimer
+- id: leif-lundblads-donation-kvinnohalsa
+  name: Leif Lundblads donation – kvinnohälsa
+- id: lena-wapplings-stiftelse
+  name: Lena Wäpplings stiftelse
+- id: lennanders-stiftelse
+  name: Lennanders stiftelse
+- id: linnestiftelsen
+  name: Linnéstiftelsen
+- id: lions-cancerforskningsfond-mellansverige-uppsala-orebro
+  name: Lions Cancerforskningsfond Mellansverige Uppsala–Örebro
+- id: loo-och-hans-ostermans-stiftelse
+  name: Loo och Hans Ostermans stiftelse
+- id: magn-bergvalls-stiftelse
+  name: Magn. Bergvalls Stiftelse
+- id: maj-och-lennart-lindgrens-stiftelse
+  name: Maj och Lennart Lindgrens stiftelse
+- id: marta-lundqvists-stiftelse
+  name: Märta Lundqvists stiftelse
+- id: matilda-sjolunds-fond
+  name: Matilda Sjölunds fond
+- id: neurofonden
+  name: Neurofonden
+- id: njurfonden
+  name: Njurfonden
+- id: nordforsk
+  name: NordForsk
+- id: norrbacka-eugeniastiftelsen
+  name: Norrbacka-Eugeniastiftelsen
+- id: novo-nordisk-fonden
+  name: Novo Nordisk Fonden
+- id: nyckelfonden-region-orebro-lan
+  name: Nyckelfonden / Region Örebro län
+- id: ogonfonden
+  name: Ögonfonden
+- id: olav-thons-stiftelse-nordiska-projekt
+  name: Olav Thons stiftelse – nordiska projekt
+- id: olle-engkvists-stiftelse
+  name: Olle Engkvists Stiftelse
+- id: ostgotaregionens-cancerfond
+  name: Östgötaregionens Cancerfond
+- id: parkinsonfonden
+  name: Parkinsonfonden
+- id: prostatacancerfonden
+  name: Prostatacancerfonden
+- id: psoriasisfonden
+  name: Psoriasisfonden
+- id: radiumhemmets-forskningsfonder
+  name: Radiumhemmets Forskningsfonder
+- id: ragnar-soderbergs-stiftelse
+  name: Ragnar Söderbergs stiftelse
+- id: ragnhild-och-einar-lundstroms-minne
+  name: Ragnhild och Einar Lundströms minne
+- id: region-blekinge
+  name: Region Blekinge
+- id: region-dalarna-ckf
+  name: Region Dalarna – CKF
+- id: region-gavleborg
+  name: Region Gävleborg
+- id: region-gotland-forskningsfonden
+  name: Region Gotland – Forskningsfonden
+- id: region-halland
+  name: Region Halland
+- id: region-jamtland-harjedalen
+  name: Region Jämtland Härjedalen
+- id: region-jonkopings-lan-futurum
+  name: Region Jönköpings län – Futurum
+- id: region-kalmar-lan
+  name: Region Kalmar län
+- id: region-kronoberg
+  name: Region Kronoberg
+- id: region-norrbotten
+  name: Region Norrbotten
+- id: region-orebro-lan-orebro-universitet
+  name: Region Örebro län / Örebro universitet
+- id: region-ostergotland-linkopings-universitet
+  name: Region Östergötland / Linköpings universitet
+- id: region-skane-lunds-universitet
+  name: Region Skåne / Lunds universitet
+- id: region-sormland
+  name: Region Sörmland
+- id: region-stockholm
+  name: Region Stockholm
+- id: region-stockholm-ki
+  name: Region Stockholm / KI
+- id: region-uppsala
+  name: Region Uppsala
+- id: region-uppsala-uppsala-universitet
+  name: Region Uppsala / Uppsala universitet
+- id: region-varmland
+  name: Region Värmland
+- id: region-vasterbotten
+  name: Region Västerbotten
+- id: region-vasterbotten-umea-universitet
+  name: Region Västerbotten / Umeå universitet
+- id: region-vasternorrland
+  name: Region Västernorrland
+- id: region-vasternorrland-stream
+  name: Region Västernorrland / STREAM
+- id: region-vastmanland
+  name: Region Västmanland
+- id: reumatikerforbundet
+  name: Reumatikerförbundet
+- id: riksbankens-jubileumsfond
+  name: Riksbankens Jubileumsfond
+- id: robert-lundbergs-minnesstiftelse
+  name: Robert Lundbergs minnesstiftelse
+- id: rodakorshemmets-stiftelsefond-for-studier-och-studieresor
+  name: Rödakorshemmets Stiftelsefond för studier och studieresor
+- id: rolf-lufts-stiftelse-for-diabetesforskning
+  name: Rolf Lufts Stiftelse för Diabetesforskning
+- id: rut-och-arvid-wolffs-minnesstiftelse
+  name: Rut och Arvid Wolffs minnesstiftelse
+- id: ruth-och-richard-julins-stiftelse
+  name: Ruth och Richard Julins stiftelse
+- id: scilifelab-wallenberg-ddls
+  name: SciLifeLab & Wallenberg DDLS
+- id: selanders-stiftelse
+  name: Selanders stiftelse
+- id: sepsisfonden
+  name: Sepsisfonden
+- id: sjobergstiftelsen
+  name: Sjöbergstiftelsen
+- id: sjukskoterskor-for-palliativ-omvardnad-sfpo
+  name: Sjuksköterskor för Palliativ Omvårdnad (SFPO)
+- id: sjukvardsregionala-forskningsradet-mellansverige
+  name: Sjukvårdsregionala forskningsrådet Mellansverige
+- id: stiftelsen-for-alderssjukdomar-vid-ki
+  name: Stiftelsen för ålderssjukdomar vid KI
+- id: stiftelsen-for-strategisk-forskning-ssf
+  name: Stiftelsen för Strategisk Forskning (SSF)
+- id: stiftelsen-greta-och-johan-kocks-minne
+  name: Stiftelsen Greta och Johan Kocks minne
+- id: stiftelsen-handlanden-herman-svenssons-fond-for-blinda-och-synsvaga
+  name: Stiftelsen Handlanden Herman Svenssons fond för blinda och synsvaga
+- id: stiftelsen-handlanden-hjalmar-svenssons-forskningsfond
+  name: Stiftelsen Handlanden Hjalmar Svenssons forskningsfond
+- id: stiftelsen-konung-gustaf-vs-80-arsfond
+  name: Stiftelsen Konung Gustaf V:s 80-årsfond
+- id: stiftelsen-maja-j-p-ahlen
+  name: Stiftelsen Maja & J.P. Åhlén
+- id: stiftelsen-promobilia
+  name: Stiftelsen Promobilia
+- id: stiftelsen-samariten
+  name: Stiftelsen Samariten
+- id: stiftelsen-savstaholm
+  name: Stiftelsen Sävstaholm
+- id: stiftelsen-solstickan
+  name: Stiftelsen Solstickan
+- id: stiftelsen-sunnerdahls-handikappfond
+  name: Stiftelsen Sunnerdahls Handikappfond
+- id: stiftelsen-ulrica-crones-fond
+  name: Stiftelsen Ulrica Cronés fond
+- id: stint
+  name: STINT
+- id: strokefonden
+  name: Strokefonden
+- id: svensk-sjukskoterskeforening
+  name: Svensk sjuksköterskeförening
+- id: svenska-lakaresallskapet-sls
+  name: Svenska Läkaresällskapet (SLS)
+- id: svenska-lakaresallskapets-sarskilda-fonder
+  name: Svenska Läkaresällskapets särskilda fonder
+- id: svenska-sallskapet-for-medicinsk-forskning-ssmf
+  name: Svenska Sällskapet för Medicinsk Forskning (SSMF)
+- id: svenska-spels-oberoende-forskningsrad
+  name: Svenska Spels oberoende forskningsråd
+- id: svenska-tandlakare-sallskapet
+  name: Svenska Tandläkare-Sällskapet
+- id: sverige-amerika-stiftelsen
+  name: Sverige-Amerika Stiftelsen
+- id: sveriges-arbetsterapeuters-stipendiefond
+  name: Sveriges Arbetsterapeuters Stipendiefond
+- id: swedish-foundations-starting-grant-sfsg
+  name: Swedish Foundations Starting Grant (SFSG)
+- id: syskonen-perssons-donationsfond
+  name: Syskonen Perssons donationsfond
+- id: systembolagets-alkoholforskningsrad
+  name: Systembolagets Alkoholforskningsråd
+- id: tore-nilsons-stiftelse
+  name: Tore Nilsons stiftelse
+- id: torsten-och-ragnar-soderbergs-stiftelse-vid-uu
+  name: Torsten och Ragnar Söderbergs stiftelse vid UU
+- id: torsten-soderbergs-stiftelse
+  name: Torsten Söderbergs Stiftelse
+- id: ulla-hamberg-angeby-och-lennart-angebys-stiftelse
+  name: Ulla Hamberg Angeby och Lennart Angebys Stiftelse
+- id: ulla-hamberg-angeby-och-lennart-angebys-stiftelse-stroke
+  name: Ulla Hamberg Angeby och Lennart Angebys Stiftelse – Stroke
+- id: ulla-och-gustaf-af-ugglas-stiftelse
+  name: Ulla och Gustaf af Ugglas stiftelse
+- id: umea-universitet-mims
+  name: Umeå universitet – MIMS
+- id: umea-universitets-insamlingsstiftelse
+  name: Umeå universitets insamlingsstiftelse
+- id: vastra-gotalandsregionen
+  name: Västra Götalandsregionen
+- id: vastra-gotalandsregionen-goteborgs-universitet
+  name: Västra Götalandsregionen / Göteborgs universitet
+- id: vetenskapsradet-vr
+  name: Vetenskapsrådet (VR)
+- id: vetenskapsradet-vr-era4health
+  name: Vetenskapsrådet (VR) / ERA4Health
+- id: viking-olov-bjorks-fond
+  name: Viking Olov Björks fond
+- id: vinnova
+  name: Vinnova
+- id: wasp-hs-wallenbergstiftelserna
+  name: WASP-HS / Wallenbergstiftelserna
+- id: wenner-gren-stiftelserna
+  name: Wenner-Gren Stiftelserna
+- id: wilhelm-och-martina-lundgrens-vetenskapsfond
+  name: Wilhelm och Martina Lundgrens Vetenskapsfond
+- id: zetterlings-stiftelse
+  name: Zetterlings stiftelse

@@ -1,0 +1,48 @@
+id: F011
+slug: forte-program-och-tematiska-bidrag
+fields:
+  - medicin-halsa
+funder: forte
+name: Program- och tematiska bidrag
+subject: Vårdsystem; prevention; folkhälsa; arbetsliv; socialtjänst
+eligibility: Forskargrupper/organisationer enligt respektive temautlysning.
+career_level: Disputerad; etablerad; konsortium
+geography: Sverige
+amount: Varierar mellan utlysningar
+amount_type: Ej standardiserat
+duration: Varierar mellan utlysningar
+notes: Följ Fortes utlysningar; teman och stödformer skiftar.
+dates:
+  opens_text: Ingen gemensam period
+  closes_text: Ingen gemensam deadline
+  basis: Utlysningsberoende
+  status: Okänd / per utlysning
+  opens_months: []
+  opens_precision: null
+  closes_months: []
+  closes_precision: null
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Etablerad
+    - Konsortium/organisation
+    - Alla disputerade
+  topics:
+    - Folkhälsa, arbetsliv och välfärd
+    - Vårdsystem och organisation
+  support_type: Projekt / drift
+  funder_type: Statlig finansiär
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K010
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-04-23
+evidence: []
+status_history: []

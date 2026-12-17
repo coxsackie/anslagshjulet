@@ -1,0 +1,48 @@
+id: F075
+slug: jerringfonden-forskningsanslag-och-stipendier
+fields:
+  - medicin-halsa
+funder: jerringfonden
+name: Forskningsanslag och stipendier
+subject: Barn/unga under 18 år med särskilda behov
+eligibility: Patientnära forskning inom hälsa, omsorg eller utbildning; kategori styr behörigheten.
+career_level: Doktorand; disputerad
+geography: Sverige
+amount: "Stipendium: 15 000 SEK/mån doktorand; 18 000 SEK/mån disputerad"
+amount_type: Schablon för stipendium
+duration: Enligt kategori
+notes: Projektanslag har andra kostnadsregler än personliga stipendier; kontrollera senaste guide.
+dates:
+  opens_text: 1 september
+  closes_text: 20 september
+  basis: Årlig period enligt finansiären; kontrollera årets datum
+  status: Återkommande period – ej bekräftad för nästa omgång
+  opens_months:
+    - 9
+  opens_precision: month
+  closes_months:
+    - 9
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Doktorand
+    - Alla disputerade
+  topics:
+    - Barn och unga
+  support_type: Lön / karriär / stipendium
+  funder_type: Insamlings- / patientorganisation
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K079
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-05-19
+evidence: []
+status_history: []

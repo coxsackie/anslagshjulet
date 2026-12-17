@@ -1,0 +1,432 @@
+- name: Aroseniusfonden
+  relevance: Listad som relevant av UU; ämnesvillkor ej kontrollerade
+  eligibility: Ej verifierat
+  amount: Ej verifierat
+  opens: Ej verifierat
+  closes: Ej verifierat
+  review_status: Identifierad finansiär; ingen bekräftad aktuell utlysning
+  source: K280
+  moved_to: null
+- name: Beijerstiftelsen
+  relevance: Listad som relevant av UU; ämnesvillkor ej kontrollerade
+  eligibility: Ej verifierat
+  amount: Ej verifierat
+  opens: Ej verifierat
+  closes: Ej verifierat
+  review_status: Identifierad finansiär; ingen bekräftad aktuell utlysning
+  source: K280
+  moved_to: null
+- name: Cathrine Everts forskningsstiftelse
+  relevance: Listad som relevant av UU; ämnesvillkor ej kontrollerade
+  eligibility: Ej verifierat
+  amount: Ej verifierat
+  opens: Ej verifierat
+  closes: Ej verifierat
+  review_status: Identifierad finansiär; ingen bekräftad aktuell utlysning
+  source: K280
+  moved_to: null
+- name: Henning och Ida Perssons stiftelse
+  relevance: Listad som relevant av UU; ämnesvillkor ej kontrollerade
+  eligibility: Ej verifierat
+  amount: Ej verifierat
+  opens: Ej verifierat
+  closes: Ej verifierat
+  review_status: Identifierad finansiär; ingen bekräftad aktuell utlysning
+  source: K280
+  moved_to: null
+- name: Henning och Johan Throne-Holsts stiftelse
+  relevance: Listad som relevant av UU; ämnesvillkor ej kontrollerade
+  eligibility: Ej verifierat
+  amount: Ej verifierat
+  opens: Ej verifierat
+  closes: Ej verifierat
+  review_status: Flyttad till Finansiering (F237) 2026-12-10
+  source: K280
+  moved_to: F237
+- name: Konsul Berghs stiftelse
+  relevance: Listad som relevant av UU; ämnesvillkor ej kontrollerade
+  eligibility: Ej verifierat
+  amount: Ej verifierat
+  opens: Ej verifierat
+  closes: Ej verifierat
+  review_status: Flyttad till Finansiering (F244) 2026-12-10
+  source: K280
+  moved_to: F244
+- name: Kronprinsessan Margaretas arbetsnämnd för synskadade (KMA)
+  relevance: Listad som relevant av UU; ämnesvillkor ej kontrollerade
+  eligibility: Ej verifierat
+  amount: Ej verifierat
+  opens: Ej verifierat
+  closes: Ej verifierat
+  review_status: Identifierad finansiär; ingen bekräftad aktuell utlysning
+  source: K280
+  moved_to: null
+- name: Lena Wäpplings stiftelse
+  relevance: Listad som relevant av UU; ämnesvillkor ej kontrollerade
+  eligibility: Ej verifierat
+  amount: Ej verifierat
+  opens: Ej verifierat
+  closes: Ej verifierat
+  review_status: Flyttad till Finansiering (F245) 2026-12-10
+  source: K280
+  moved_to: F245
+- name: Linnéa och Josef Carlssons stiftelse
+  relevance: Listad som relevant av UU; ämnesvillkor ej kontrollerade
+  eligibility: Ej verifierat
+  amount: Ej verifierat
+  opens: Ej verifierat
+  closes: Ej verifierat
+  review_status: Identifierad finansiär; ingen bekräftad aktuell utlysning
+  source: K280
+  moved_to: null
+- name: Mary Beves stiftelse för barncancerforskning
+  relevance: Listad som relevant av UU; ämnesvillkor ej kontrollerade
+  eligibility: Ej verifierat
+  amount: Ej verifierat
+  opens: Ej verifierat
+  closes: Ej verifierat
+  review_status: Identifierad finansiär; ingen bekräftad aktuell utlysning
+  source: K280
+  moved_to: null
+- name: Mats Klebergs stiftelse
+  relevance: Listad som relevant av UU; ämnesvillkor ej kontrollerade
+  eligibility: Ej verifierat
+  amount: Ej verifierat
+  opens: Ej verifierat
+  closes: Ej verifierat
+  review_status: Identifierad finansiär; ingen bekräftad aktuell utlysning
+  source: K280
+  moved_to: null
+- name: Maud och Birger Gustavssons stiftelse
+  relevance: Listad som relevant av UU; ämnesvillkor ej kontrollerade
+  eligibility: Ej verifierat
+  amount: Ej verifierat
+  opens: Ej verifierat
+  closes: Ej verifierat
+  review_status: Identifierad finansiär; ingen bekräftad aktuell utlysning
+  source: K280
+  moved_to: null
+- name: Norlins stiftelse för medicinsk forskning
+  relevance: Listad som relevant av UU; ämnesvillkor ej kontrollerade
+  eligibility: Ej verifierat
+  amount: Ej verifierat
+  opens: Ej verifierat
+  closes: Ej verifierat
+  review_status: Identifierad finansiär; ingen bekräftad aktuell utlysning
+  source: K280
+  moved_to: null
+- name: Nilsson-Ehle-donationerna
+  relevance: Listad som relevant av UU; ämnesvillkor ej kontrollerade
+  eligibility: Ej verifierat
+  amount: Ej verifierat
+  opens: Ej verifierat
+  closes: Ej verifierat
+  review_status: Identifierad finansiär; ingen bekräftad aktuell utlysning
+  source: K280
+  moved_to: null
+- name: O. E. och Edla Johanssons stiftelse
+  relevance: Listad som relevant av UU; ämnesvillkor ej kontrollerade
+  eligibility: Ej verifierat
+  amount: Ej verifierat
+  opens: Ej verifierat
+  closes: Ej verifierat
+  review_status: Identifierad finansiär; ingen bekräftad aktuell utlysning
+  source: K280
+  moved_to: null
+- name: Ollie och Elof Ericssons stiftelse
+  relevance: Listad som relevant av UU; ämnesvillkor ej kontrollerade
+  eligibility: Ej verifierat
+  amount: Ej verifierat
+  opens: Ej verifierat
+  closes: Ej verifierat
+  review_status: Identifierad finansiär; ingen bekräftad aktuell utlysning
+  source: K280
+  moved_to: null
+- name: PAR Foundation
+  relevance: Listad som relevant av UU; ämnesvillkor ej kontrollerade
+  eligibility: Ej verifierat
+  amount: Ej verifierat
+  opens: Ej verifierat
+  closes: Ej verifierat
+  review_status: Identifierad finansiär; ingen bekräftad aktuell utlysning
+  source: K280
+  moved_to: null
+- name: Stiftelsen Blanceflor Boncompagni Ludovisi, née Bildt
+  relevance: Listad som relevant av UU; ämnesvillkor ej kontrollerade
+  eligibility: Ej verifierat
+  amount: Ej verifierat
+  opens: Ej verifierat
+  closes: Ej verifierat
+  review_status: Identifierad finansiär; ingen bekräftad aktuell utlysning
+  source: K280
+  moved_to: null
+- name: Apotekarsocieteten
+  relevance: Listad som relevant av UU; ämnesvillkor ej kontrollerade
+  eligibility: Ej verifierat
+  amount: Ej verifierat
+  opens: Ej verifierat
+  closes: Ej verifierat
+  review_status: Identifierad finansiär; ingen bekräftad aktuell utlysning
+  source: K280
+  moved_to: null
+- name: Apotekare Hedbergs stiftelse
+  relevance: Listad som relevant av UU; ämnesvillkor ej kontrollerade
+  eligibility: Ej verifierat
+  amount: Ej verifierat
+  opens: Ej verifierat
+  closes: Ej verifierat
+  review_status: Identifierad finansiär; ingen bekräftad aktuell utlysning
+  source: K280
+  moved_to: null
+- name: Dr P Håkanssons stiftelse
+  relevance: Listad som relevant av UU; ämnesvillkor ej kontrollerade
+  eligibility: Ej verifierat
+  amount: Ej verifierat
+  opens: Ej verifierat
+  closes: Ej verifierat
+  review_status: Identifierad finansiär; ingen bekräftad aktuell utlysning
+  source: K280
+  moved_to: null
+- name: Erik Philip-Sörensens stiftelse
+  relevance: Listad som relevant av UU; ämnesvillkor ej kontrollerade
+  eligibility: Ej verifierat
+  amount: Ej verifierat
+  opens: Ej verifierat
+  closes: Ej verifierat
+  review_status: Identifierad finansiär; ingen bekräftad aktuell utlysning
+  source: K280
+  moved_to: null
+- name: Forska utan djurförsök
+  relevance: Listad som relevant av UU; ämnesvillkor ej kontrollerade
+  eligibility: Ej verifierat
+  amount: Ej verifierat
+  opens: Ej verifierat
+  closes: Ej verifierat
+  review_status: Identifierad finansiär; ingen bekräftad aktuell utlysning
+  source: K280
+  moved_to: null
+- name: Gelinstiftelsen
+  relevance: Listad som relevant av UU; ämnesvillkor ej kontrollerade
+  eligibility: Ej verifierat
+  amount: Ej verifierat
+  opens: Ej verifierat
+  closes: Ej verifierat
+  review_status: Identifierad finansiär; ingen bekräftad aktuell utlysning
+  source: K280
+  moved_to: null
+- name: Gillbergska stiftelsen
+  relevance: Listad som relevant av UU; ämnesvillkor ej kontrollerade
+  eligibility: Ej verifierat
+  amount: Ej verifierat
+  opens: Ej verifierat
+  closes: Ej verifierat
+  review_status: Identifierad finansiär; ingen bekräftad aktuell utlysning
+  source: K280
+  moved_to: null
+- name: Gun och Bertil Stohnes stiftelse
+  relevance: Listad som relevant av UU; ämnesvillkor ej kontrollerade
+  eligibility: Ej verifierat
+  amount: Ej verifierat
+  opens: Ej verifierat
+  closes: Ej verifierat
+  review_status: Identifierad finansiär; ingen bekräftad aktuell utlysning
+  source: K280
+  moved_to: null
+- name: Göran Gustafssons stiftelser
+  relevance: Listad som relevant av UU; ämnesvillkor ej kontrollerade
+  eligibility: Ej verifierat
+  amount: Ej verifierat
+  opens: Ej verifierat
+  closes: Ej verifierat
+  review_status: Identifierad finansiär; ingen bekräftad aktuell utlysning
+  source: K280
+  moved_to: null
+- name: Jane och Dan Olssons Stiftelse
+  relevance: Listad som relevant av UU; ämnesvillkor ej kontrollerade
+  eligibility: Ej verifierat
+  amount: Ej verifierat
+  opens: Ej verifierat
+  closes: Ej verifierat
+  review_status: Identifierad finansiär; ingen bekräftad aktuell utlysning
+  source: K280
+  moved_to: null
+- name: Svenska celiakiförbundet
+  relevance: Listad som relevant av UU; ämnesvillkor ej kontrollerade
+  eligibility: Ej verifierat
+  amount: Ej verifierat
+  opens: Ej verifierat
+  closes: Ej verifierat
+  review_status: Identifierad finansiär; ingen bekräftad aktuell utlysning
+  source: K280
+  moved_to: null
+- name: European Foundation for the Study of Diabetes (EFSD)
+  relevance: Listad som relevant av UU; ämnesvillkor ej kontrollerade
+  eligibility: Ej verifierat
+  amount: Ej verifierat
+  opens: Ej verifierat
+  closes: Ej verifierat
+  review_status: Identifierad finansiär; ingen bekräftad aktuell utlysning
+  source: K280
+  moved_to: null
+- name: European Hematology Association
+  relevance: Listad som relevant av UU; ämnesvillkor ej kontrollerade
+  eligibility: Ej verifierat
+  amount: Ej verifierat
+  opens: Ej verifierat
+  closes: Ej verifierat
+  review_status: Identifierad finansiär; ingen bekräftad aktuell utlysning
+  source: K280
+  moved_to: null
+- name: Laerdal Foundation for Acute Medicine
+  relevance: Listad som relevant av UU; ämnesvillkor ej kontrollerade
+  eligibility: Ej verifierat
+  amount: Ej verifierat
+  opens: Ej verifierat
+  closes: Ej verifierat
+  review_status: Identifierad finansiär; ingen bekräftad aktuell utlysning
+  source: K280
+  moved_to: null
+- name: Nordic Cancer Union
+  relevance: Listad som relevant av UU; ämnesvillkor ej kontrollerade
+  eligibility: Ej verifierat
+  amount: Ej verifierat
+  opens: Ej verifierat
+  closes: Ej verifierat
+  review_status: Identifierad finansiär; ingen bekräftad aktuell utlysning
+  source: K280
+  moved_to: null
+- name: Wellcome
+  relevance: Listad som relevant av UU; ämnesvillkor ej kontrollerade
+  eligibility: Ej verifierat
+  amount: Ej verifierat
+  opens: Ej verifierat
+  closes: Ej verifierat
+  review_status: Identifierad finansiär; ingen bekräftad aktuell utlysning
+  source: K280
+  moved_to: null
+- name: World Cancer Research Fund
+  relevance: Listad som relevant av UU; ämnesvillkor ej kontrollerade
+  eligibility: Ej verifierat
+  amount: Ej verifierat
+  opens: Ej verifierat
+  closes: Ej verifierat
+  review_status: Identifierad finansiär; ingen bekräftad aktuell utlysning
+  source: K280
+  moved_to: null
+- name: Worldwide Cancer Research
+  relevance: Listad som relevant av UU; ämnesvillkor ej kontrollerade
+  eligibility: Ej verifierat
+  amount: Ej verifierat
+  opens: Ej verifierat
+  closes: Ej verifierat
+  review_status: Identifierad finansiär; ingen bekräftad aktuell utlysning
+  source: K280
+  moved_to: null
+- name: Selma Anderssons stiftelse
+  relevance: Listad som relevant av UU; ämnesvillkor ej kontrollerade
+  eligibility: Ej verifierat
+  amount: Ej verifierat
+  opens: Ej verifierat
+  closes: Ej verifierat
+  review_status: Identifierad finansiär; ingen bekräftad aktuell utlysning
+  source: K138
+  moved_to: null
+- name: E. och R. Börjesons fond
+  relevance: Listad som relevant av UU; ämnesvillkor ej kontrollerade
+  eligibility: Ej verifierat
+  amount: Ej verifierat
+  opens: Ej verifierat
+  closes: Ej verifierat
+  review_status: Identifierad finansiär; ingen bekräftad aktuell utlysning
+  source: K138
+  moved_to: null
+- name: G. A. Johanssons fond
+  relevance: Listad som relevant av UU; ämnesvillkor ej kontrollerade
+  eligibility: Ej verifierat
+  amount: Ej verifierat
+  opens: Ej verifierat
+  closes: Ej verifierat
+  review_status: Identifierad finansiär; ingen bekräftad aktuell utlysning
+  source: K138
+  moved_to: null
+- name: Marcus Borgströms stiftelse
+  relevance: Listad som relevant av UU; ämnesvillkor ej kontrollerade
+  eligibility: Ej verifierat
+  amount: Ej verifierat
+  opens: Ej verifierat
+  closes: Ej verifierat
+  review_status: Identifierad finansiär; ingen bekräftad aktuell utlysning
+  source: K138
+  moved_to: null
+- name: K. och O. F. Hedströms stiftelse
+  relevance: Listad som relevant av UU; ämnesvillkor ej kontrollerade
+  eligibility: Ej verifierat
+  amount: Ej verifierat
+  opens: Ej verifierat
+  closes: Ej verifierat
+  review_status: Identifierad finansiär; ingen bekräftad aktuell utlysning
+  source: K138
+  moved_to: null
+- name: Medicinska fakultetens i Uppsala stiftelse för psykiatrisk och neurologisk forskning
+  relevance: Listad som relevant av UU; ämnesvillkor ej kontrollerade
+  eligibility: Ej verifierat
+  amount: Ej verifierat
+  opens: Ej verifierat
+  closes: Ej verifierat
+  review_status: Identifierad finansiär; ingen bekräftad aktuell utlysning
+  source: K138
+  moved_to: null
+- name: Olga Jönssons fond
+  relevance: Listad som relevant av UU; ämnesvillkor ej kontrollerade
+  eligibility: Ej verifierat
+  amount: Ej verifierat
+  opens: Ej verifierat
+  closes: Ej verifierat
+  review_status: Identifierad finansiär; ingen bekräftad aktuell utlysning
+  source: K138
+  moved_to: null
+- name: Jubelfeststipendier – medicinsk och farmaceutisk fakultet
+  relevance: Listad som relevant av UU; ämnesvillkor ej kontrollerade
+  eligibility: Ej verifierat
+  amount: Ej verifierat
+  opens: Ej verifierat
+  closes: Ej verifierat
+  review_status: Identifierad finansiär; ingen bekräftad aktuell utlysning
+  source: K138
+  moved_to: null
+- name: Agnes och Mac Rudbergs fond
+  relevance: Listad som relevant av UU; ämnesvillkor ej kontrollerade
+  eligibility: Ej verifierat
+  amount: Ej verifierat
+  opens: Ej verifierat
+  closes: Ej verifierat
+  review_status: Identifierad finansiär; ingen bekräftad aktuell utlysning
+  source: K138
+  moved_to: null
+- name: Swartz-fonden
+  relevance: Listad som relevant av UU; ämnesvillkor ej kontrollerade
+  eligibility: Ej verifierat
+  amount: Ej verifierat
+  opens: Ej verifierat
+  closes: Ej verifierat
+  review_status: Identifierad finansiär; ingen bekräftad aktuell utlysning
+  source: K138
+  moved_to: null
+- name: Thuréus för geriatrisk forskning
+  relevance: Listad som relevant av UU; ämnesvillkor ej kontrollerade
+  eligibility: Ej verifierat
+  amount: Ej verifierat
+  opens: Ej verifierat
+  closes: Ej verifierat
+  review_status: Identifierad finansiär; ingen bekräftad aktuell utlysning
+  source: K138
+  moved_to: null
+- name: National Institutes of Health (NIH, USA)
+  relevance: Utländska institutioner kan i vissa program söka; relevant för medicin
+  eligibility: Ej verifierat
+  amount: Ej verifierat
+  opens: Ej verifierat
+  closes: Ej verifierat
+  review_status: Identifierad; NIH ändrade 2025 reglerna för utländska underleverantörer – kontrollera aktuell policy innan posten flyttas
+  source: null
+  moved_to: null

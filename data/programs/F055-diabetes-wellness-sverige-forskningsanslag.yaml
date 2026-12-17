@@ -1,0 +1,46 @@
+id: F055
+slug: diabetes-wellness-sverige-forskningsanslag
+fields:
+  - medicin-halsa
+funder: diabetes-wellness-sverige
+name: Forskningsanslag
+subject: Diabetes
+eligibility: Programspecifika krav; juniora och större projektstöd förekommer.
+career_level: Disputerad; yngre forskare
+geography: Sverige
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Varierar mellan utlysningar
+notes: Verifiera beloppsnivå direkt hos fonden; projektbeslut är inte normalbelopp.
+dates:
+  opens_text: Se årets utlysning
+  closes_text: Se årets utlysning
+  basis: Ej verifierad period
+  status: Okänd / per utlysning
+  opens_months: []
+  opens_precision: null
+  closes_months: []
+  closes_precision: null
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Tidig forskare
+    - Alla disputerade
+  topics:
+    - Diabetes, endokrinologi och metabolism
+  support_type: Projekt / drift
+  funder_type: Insamlings- / patientorganisation
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K054
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-04-23
+evidence: []
+status_history: []

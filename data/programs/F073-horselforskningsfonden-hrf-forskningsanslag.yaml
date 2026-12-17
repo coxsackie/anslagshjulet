@@ -1,0 +1,45 @@
+id: F073
+slug: horselforskningsfonden-hrf-forskningsanslag
+fields:
+  - medicin-halsa
+funder: horselforskningsfonden-hrf
+name: Forskningsanslag
+subject: Hörsel; tinnitus
+eligibility: Sökande enligt fondens anvisningar; tinnitus prioriteras 2026.
+career_level: Forskargrupp
+geography: Sverige
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Varierar mellan utlysningar
+notes: Varken äldre deadline eller total utdelning har använts som aktuellt individuellt villkor.
+dates:
+  opens_text: Ej säkert verifierat
+  closes_text: Ej säkert verifierat
+  basis: Aktuell anvisning identifierad; sidan delvis otillgänglig
+  status: Okänd / per utlysning
+  opens_months: []
+  opens_precision: null
+  closes_months: []
+  closes_precision: null
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Etablerad
+  topics:
+    - Syn, hörsel och kommunikation
+  support_type: Projekt / drift
+  funder_type: Insamlings- / patientorganisation
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K077
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-04-23
+evidence: []
+status_history: []

@@ -1,0 +1,51 @@
+id: F195
+slug: european-research-council-erc-synergy-grant
+fields:
+  - medicin-halsa
+funder: european-research-council-erc
+name: Synergy Grant
+subject: Gränsöverskridande banbrytande forskning
+eligibility: Grupp om 2–4 PI med kompletterande kompetens och en gemensam forskningsutmaning.
+career_level: Etablerad; senior; flera PI
+geography: EU/associerat land; särskilda regler för extern PI
+amount: Högst 10 MEUR totalt; tillägg upp till 4 MEUR möjligt
+amount_type: Tak
+duration: 6 år
+notes: "Inte en vanlig samarbetsansökan: synergikravet måste motiveras vetenskapligt."
+dates:
+  opens_text: Februari 2027; exakt dag kontrolleras
+  closes_text: 11 maj 2027
+  basis: ERC-2027-SYG
+  status: Bekräftad kommande deadline
+  opens_months:
+    - 2
+  opens_precision: month
+  closes_months:
+    - 5
+  closes_precision: month
+  next_opening: null
+  next_deadline: 2027-05-11
+tags:
+  career:
+    - Etablerad
+    - Senior
+    - Konsortium/organisation
+  topics:
+    - Öppet ämne inom medicin och hälsa
+  support_type: Lön / karriär / stipendium
+  funder_type: EU / europeiskt partnerskap
+  geo_level: Europa
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K198
+  - K198
+  - K195
+source_status: Primärkälla; vissa fält återstår
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-01-04
+evidence: []
+status_history: []

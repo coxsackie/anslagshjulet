@@ -1,0 +1,46 @@
+---
+import Collection from '../layouts/Collection.astro';
+import type { Row } from '../lib/listing.ts';
+import { shortDate } from '../lib/schedule.ts';
+import type { Source } from '../lib/schema.ts';
+
+/** Gemensam sida för lärosäten och regioner: knutna program och det som hittats i öppna källor. */
+interface Props {
+  kind: { label: string; path: 'larosate' | 'region' };
+  id: string;
+  name: string;
+  rows: Row[];
+  sources: Source[];
+  checked: string;
+  notes: [string, string][];
+}
+const { kind, id, name, rows, sources, checked, notes } = Astro.props;
+const active = rows.filter((r) => r.program.status !== 'Avslutad');
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+<Collection
+  kind={kind} name={name} rows={active} ended={rows.filter((r) => r.program.status === 'Avslutad')}
+  intro={active.length > 0
+    ? 'Här är programmen som är knutna hit. Det kan finnas fler som bara annonseras internt.'
+    : 'Vi har inte hittat något öppet program som är knutet hit. Det betyder inte att det saknas, eftersom lokala medel ibland bara annonseras internt.'}
+>
+  <p class="more"><a href={`${base}/program?${kind.path}=${id}`}>Visa även nationella och internationella program</a></p>
+  <section>
+    <h2>Lokal information</h2>
+    <dl>
+      {notes.map(([label, text]) => <div><dt>{label}</dt><dd>{text}</dd></div>)}
+      <div><dt>{sources.length === 1 ? 'Källa' : 'Källor'}</dt><dd>{sources.map((s) => <a href={s.url} rel="noopener">{s.title}</a>)}</dd></div>
+      <div><dt>Senast kontrollerad</dt><dd>{shortDate(checked)}</dd></div>
+    </dl>
+  </section>
+</Collection>
+
+<style>
+  .more { margin-top: 20px; }
+  dl { max-width: 820px; margin: 0; border-top: 1px solid var(--text); font-size: 0.9375rem; overflow-wrap: anywhere; }
+  div { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 2px 20px; padding-block: 10px; border-bottom: 1px solid var(--line); }
+  dt { font-weight: 600; }
+  dd { margin: 0; color: var(--text-secondary); }
+  dd a { display: block; }
+  @media (max-width: 560px) { div { grid-template-columns: minmax(0, 1fr); } }
+</style>

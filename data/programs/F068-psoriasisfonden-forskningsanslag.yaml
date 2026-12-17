@@ -1,0 +1,45 @@
+id: F068
+slug: psoriasisfonden-forskningsanslag
+fields:
+  - medicin-halsa
+funder: psoriasisfonden
+name: Forskningsanslag
+subject: Psoriasis och psoriasisartrit
+eligibility: Disputerad forskare enligt fondens anvisningar.
+career_level: Disputerad
+geography: Sverige
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Varierar mellan utlysningar
+notes: Ordinarie fond och särskilda startstöd skiljer sig.
+dates:
+  opens_text: Se utlysningen
+  closes_text: Se utlysningen
+  basis: Ej verifierad period
+  status: Okänd / per utlysning
+  opens_months: []
+  opens_precision: null
+  closes_months: []
+  closes_precision: null
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Alla disputerade
+  topics:
+    - Rörelseorgan, reumatologi och hud
+  support_type: Projekt / drift
+  funder_type: Insamlings- / patientorganisation
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K071
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-04-23
+evidence: []
+status_history: []

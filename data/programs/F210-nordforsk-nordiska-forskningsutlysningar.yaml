@@ -1,0 +1,57 @@
+id: F210
+slug: nordforsk-nordiska-forskningsutlysningar
+fields:
+  - medicin-halsa
+funder: nordforsk
+name: Nordiska forskningsutlysningar
+subject: Hälsa; välfärd; register; tvärvetenskap beroende på tema
+eligibility: Forskningsorganisationer i angivet antal nordiska länder; nationella regler kan tillkomma.
+career_level: Disputerad; senior; konsortium
+geography: Nordiskt konsortium
+amount: Varierar mellan utlysningar
+amount_type: Ej standardiserat
+duration: Varierar mellan utlysningar
+notes: Inte ett kontinuerligt allmänt projektbidrag.
+dates:
+  opens_text: Tematiskt; ingen fast årlig period
+  closes_text: Per utlysning
+  basis: Aktuell utlysningsportal
+  status: Okänd / per utlysning
+  opens_months: []
+  opens_precision: null
+  closes_months: []
+  closes_precision: null
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Senior
+    - Konsortium/organisation
+    - Alla disputerade
+  topics: &a1
+    - Folkhälsa, arbetsliv och välfärd
+    - Precisionsmedicin, data och AI
+  support_type: Projekt / drift
+  funder_type: Nordisk
+  geo_level: Norden
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K225
+source_status: Primärkälla; vissa fält återstår
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-04-23
+evidence:
+  - field: tags.topics
+    old:
+      - Psykiatri, psykologi och beroende
+      - Folkhälsa, arbetsliv och välfärd
+      - Precisionsmedicin, data och AI
+    new: *a1
+    date: 2026-12-15
+    by: human
+    note: Godkänt av Fotis 2026-12-15. Taggen kom från orden "beroende på tema" i ämnestexten, inte från ämnet beroende.
+status_history: []

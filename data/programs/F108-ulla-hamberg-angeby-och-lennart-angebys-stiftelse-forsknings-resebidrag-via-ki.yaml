@@ -1,0 +1,56 @@
+id: F108
+slug: ulla-hamberg-angeby-och-lennart-angebys-stiftelse-forsknings-resebidrag-via-ki
+fields:
+  - medicin-halsa
+funder: ulla-hamberg-angeby-och-lennart-angebys-stiftelse
+name: Forsknings-/resebidrag via KI
+subject: Artros
+eligibility: KI-anknuten disputerad forskare.
+career_level: Disputerad
+geography: Karolinska Institutet
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Enligt beslut
+notes: 2026 fördelas totalt 2,5 MSEK till 1–2 forskare; individuellt normalbelopp saknas.
+dates:
+  opens_text: 29 september
+  closes_text: 13 oktober
+  basis: Datum gäller 2026; nästa omgång måste bekräftas
+  status: Återkommande period – ej bekräftad för nästa omgång
+  opens_months:
+    - 9
+  opens_precision: month
+  closes_months:
+    - 10
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Alla disputerade
+  topics:
+    - Rörelseorgan, reumatologi och hud
+  support_type: Projekt / drift
+  funder_type: Privat stiftelse
+  geo_level: Lokal / regional
+  profession_requirement: null
+  institutions:
+    - karolinska-institutet
+  regions: []
+status: Aktiv
+sources:
+  - K114
+source_status: Primärkälla; vissa fält återstår
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-05-19
+evidence:
+  - field: tags.support_type
+    old: Resa / vistelse
+    new: Projekt / drift
+    date: 2026-12-15
+    by: human
+    quote: Stiftelsens ändamål är att stödja forskning kring artros.
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/ulla-hamberg-angeby-och-lennart-angebys-stiftelse
+    note: Godkänt av Fotis 2026-12-15. Stödformen rättad efter vad källan säger att pengarna går till.
+status_history: []

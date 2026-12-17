@@ -1,0 +1,49 @@
+id: F155
+slug: hogskolan-i-boras-centrum-for-valfardsstudier-planeringsbidrag
+fields:
+  - medicin-halsa
+funder: hogskolan-i-boras-centrum-for-valfardsstudier
+name: Planeringsbidrag
+subject: Välfärd; vård- och omsorgsorganisation
+eligibility: Sökande enligt CVS:s utlysning.
+career_level: Forskare
+geography: Högskolan i Borås / enligt utlysning
+amount: 125 000 SEK inklusive OH
+amount_type: Fast belopp
+duration: Planeringsprojekt
+notes: Separata riktade forskningsutlysningar förekommer.
+dates:
+  opens_text: Oktober 2026
+  closes_text: 27 november 2026
+  basis: Datum gäller 2026; nästa omgång måste bekräftas
+  status: Senaste omgång passerad – nästa ej bekräftad
+  opens_months:
+    - 10
+  opens_precision: month
+  closes_months:
+    - 11
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Alla disputerade
+  topics:
+    - Folkhälsa, arbetsliv och välfärd
+    - Vårdsystem och organisation
+  support_type: Projekt / drift
+  funder_type: Lärosäte (lokala medel)
+  geo_level: Lokal / regional
+  profession_requirement: null
+  institutions:
+    - hogskolan-i-boras
+  regions: []
+status: Aktiv
+sources:
+  - K152
+source_status: Centrala villkor kontrollerade
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-06-18
+evidence: []
+status_history: []

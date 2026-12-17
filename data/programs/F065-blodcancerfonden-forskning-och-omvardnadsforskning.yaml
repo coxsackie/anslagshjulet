@@ -1,0 +1,50 @@
+id: F065
+slug: blodcancerfonden-forskning-och-omvardnadsforskning
+fields:
+  - medicin-halsa
+funder: blodcancerfonden
+name: Forskning och omvårdnadsforskning
+subject: Blodcancer; hematologi; omvårdnad
+eligibility: Separata ansökningar för forsknings- och omvårdnadsprojekt.
+career_level: Doktorand; disputerad enligt stödform
+geography: Sverige
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Varierar mellan utlysningar
+notes: Behörighet och belopp verifieras per stödform.
+dates:
+  opens_text: Ej verifierat
+  closes_text: 15 oktober
+  basis: Årlig period enligt finansiären; kontrollera årets datum
+  status: Återkommande period – ej bekräftad för nästa omgång
+  opens_months: []
+  opens_precision: null
+  closes_months:
+    - 10
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Doktorand
+    - Vårdprofession
+    - Alla disputerade
+  topics:
+    - Cancer
+    - Omvårdnad och vårdvetenskap
+  support_type: Projekt / drift
+  funder_type: Insamlings- / patientorganisation
+  geo_level: Nationell
+  profession_requirement: unclear
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K067
+  - K068
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-03-18
+evidence: []
+status_history: []

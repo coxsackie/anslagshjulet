@@ -1,0 +1,108 @@
+id: F125
+slug: axel-hirschs-stiftelse-hirsch-fellowship-forsknings-resebidrag-via-ki
+fields:
+  - medicin-halsa
+funder: axel-hirschs-stiftelse-hirsch-fellowship
+name: Forsknings-/resebidrag via KI
+subject: Kirurgi; utlandsvistelse
+eligibility: KI-anknuten läkare med minst 2 års anställning vid kirurgisk undervisningsklinik.
+career_level: Doktorand; tidig disputerad läkare
+geography: Karolinska Institutet
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Forskningsvistelse
+notes: Tidigt disputerade prioriteras; separat från korta resebidrag.
+dates:
+  opens_text: 5 januari 2027
+  closes_text: 19 januari 2027 kl. 14
+  basis: Publicerad omgång 2027 (vår); även höstomgång
+  status: Bekräftad kommande deadline
+  opens_months:
+    - 1
+  opens_precision: month
+  closes_months:
+    - 1
+  closes_precision: month
+  next_opening: 2027-01-05
+  next_deadline: 2027-01-19
+tags:
+  career:
+    - Doktorand
+    - Tidig forskare
+    - Läkare
+  topics:
+    - Klinisk forskning och behandlingsstudier
+  support_type: Resa / vistelse
+  funder_type: Privat stiftelse
+  geo_level: Lokal / regional
+  profession_requirement: exclusive
+  institutions:
+    - karolinska-institutet
+  regions: []
+status: Aktiv
+sources:
+  - K131
+source_status: Primärkälla; vissa fält återstår
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2026-12-10
+evidence:
+  - field: tags.profession_requirement
+    old: unclear
+    new: exclusive
+    date: 2026-12-15
+    by: human
+    quote: Sökande ska också vara läkare
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/hirsch-fellowship-varen
+    note: Godkänt av Fotis 2026-12-15. Yrkeskravet kontrollerat mot källan.
+  - field: dates.opens_text
+    old: "Vår: 6 januari; även höstomgång"
+    new: 5 januari 2027
+    date: 2026-12-15
+    by: human
+    quote: 5 – 19 januari 2027. Ansökan öppnar klockan 10.00 den 5 januari och stänger klockan 14.00 den 19 januari
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/hirsch-fellowship-varen
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+  - field: dates.next_opening
+    old: null
+    new: 2027-01-05
+    date: 2026-12-15
+    by: human
+    quote: 5 – 19 januari 2027. Ansökan öppnar klockan 10.00 den 5 januari och stänger klockan 14.00 den 19 januari
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/hirsch-fellowship-varen
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+  - field: dates.closes_text
+    old: "Vår: 20 januari"
+    new: 19 januari 2027 kl. 14
+    date: 2026-12-15
+    by: human
+    quote: 5 – 19 januari 2027. Ansökan öppnar klockan 10.00 den 5 januari och stänger klockan 14.00 den 19 januari
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/hirsch-fellowship-varen
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+  - field: dates.basis
+    old: Datum gäller 2026; nästa omgång måste bekräftas
+    new: Publicerad omgång 2027 (vår); även höstomgång
+    date: 2026-12-15
+    by: human
+    quote: 5 – 19 januari 2027. Ansökan öppnar klockan 10.00 den 5 januari och stänger klockan 14.00 den 19 januari
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/hirsch-fellowship-varen
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+  - field: dates.status
+    old: Återkommande period – ej bekräftad för nästa omgång
+    new: Bekräftad kommande deadline
+    date: 2026-12-15
+    by: human
+    quote: 5 – 19 januari 2027. Ansökan öppnar klockan 10.00 den 5 januari och stänger klockan 14.00 den 19 januari
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/hirsch-fellowship-varen
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+  - field: dates.next_deadline
+    old: null
+    new: 2027-01-19
+    date: 2026-12-15
+    by: human
+    quote: 5 – 19 januari 2027. Ansökan öppnar klockan 10.00 den 5 januari och stänger klockan 14.00 den 19 januari
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/hirsch-fellowship-varen
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+status_history:
+  - date: 2026-12-15
+    note: "Omgång 2026: 6 januari–20 januari. Nästa omgång införd."

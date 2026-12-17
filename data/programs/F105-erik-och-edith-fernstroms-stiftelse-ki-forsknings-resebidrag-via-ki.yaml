@@ -1,0 +1,47 @@
+id: F105
+slug: erik-och-edith-fernstroms-stiftelse-ki-forsknings-resebidrag-via-ki
+fields:
+  - medicin-halsa
+funder: erik-och-edith-fernstroms-stiftelse-ki
+name: Forsknings-/resebidrag via KI
+subject: Forskning utomlands
+eligibility: KI-anknuten forskare eller doktorand; forskningsvistelse utomlands.
+career_level: Doktorand; disputerad
+geography: Karolinska Institutet
+amount: 50 000–400 000 SEK
+amount_type: Publicerat normalintervall
+duration: 1–6 månader
+notes: Inte egen lön.
+dates:
+  opens_text: Se årets utlysning
+  closes_text: Se årets utlysning
+  basis: Datum gäller 2026; nästa omgång måste bekräftas
+  status: Okänd / per utlysning
+  opens_months: []
+  opens_precision: null
+  closes_months: []
+  closes_precision: null
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Doktorand
+    - Alla disputerade
+  topics:
+    - Öppet ämne inom medicin och hälsa
+  support_type: Resa / vistelse
+  funder_type: Lärosäte (lokala medel)
+  geo_level: Lokal / regional
+  profession_requirement: null
+  institutions:
+    - karolinska-institutet
+  regions: []
+status: Aktiv
+sources:
+  - K111
+source_status: Primärkälla; vissa fält återstår
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-04-23
+evidence: []
+status_history: []

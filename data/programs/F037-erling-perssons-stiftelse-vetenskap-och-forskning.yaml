@@ -1,0 +1,100 @@
+id: F037
+slug: erling-perssons-stiftelse-vetenskap-och-forskning
+fields:
+  - medicin-halsa
+funder: erling-perssons-stiftelse
+name: Vetenskap och forskning
+subject: Tillämpad medicin; tvärvetenskap
+eligibility: Huvudsökande bör ha senior position och organisationsanknytning.
+career_level: Etablerad; senior
+geography: Sverige
+amount: Inga fasta beloppsgränser
+amount_type: Budgetberoende
+duration: Vanligen 2–5 år
+notes: Inte individuella doktorand-/postdokstudier, ren grundforskning eller löpande verksamhet.
+dates:
+  opens_text: Ej verifierat
+  closes_text: 30 april 2027
+  basis: Publicerad omgång 2027
+  status: Bekräftad kommande deadline
+  opens_months: []
+  opens_precision: null
+  closes_months:
+    - 4
+  closes_precision: month
+  next_opening: null
+  next_deadline: 2027-04-30
+tags:
+  career:
+    - Etablerad
+    - Senior
+  topics: &a1
+    - Klinisk forskning och behandlingsstudier
+    - Öppet ämne inom medicin och hälsa
+  support_type: Projekt / drift
+  funder_type: Privat stiftelse
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K040
+  - K041
+source_status: Primärkälla; vissa fält återstår
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2026-12-10
+evidence:
+  - field: tags.topics
+    old:
+      - Klinisk forskning och behandlingsstudier
+    new: *a1
+    date: 2026-12-15
+    by: human
+    quote: Anslag ges främst till forsknings- eller utbildningsprojekt inom medicin
+    url: https://www.erlingperssonsstiftelse.se/article/ansokan
+    note: "Godkänt av Fotis 2026-12-15. Ämnestagg tillagd: källan begränsar inte ämnet inom medicin."
+  - field: tags.support_type
+    old: Lön / karriär / stipendium
+    new: Projekt / drift
+    date: 2026-12-15
+    by: human
+    quote: Sökta projekt kan normalt vara 2-5 år långa
+    url: https://www.erlingperssonsstiftelse.se/article/ansokan
+    note: Godkänt av Fotis 2026-12-15. Stödformen rättad efter vad källan säger att pengarna går till.
+  - field: dates.closes_text
+    old: 24 april 2026
+    new: 30 april 2027
+    date: 2026-12-15
+    by: human
+    quote: Nästa ansökningsomgång på område Vetenskap & Forskning har sista ansökningsdag 30 april 2027.
+    url: https://www.erlingperssonsstiftelse.se/ansokningsformular
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+  - field: dates.basis
+    old: Datum gäller 2026; nästa omgång måste bekräftas
+    new: Publicerad omgång 2027
+    date: 2026-12-15
+    by: human
+    quote: Nästa ansökningsomgång på område Vetenskap & Forskning har sista ansökningsdag 30 april 2027.
+    url: https://www.erlingperssonsstiftelse.se/ansokningsformular
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+  - field: dates.status
+    old: Senaste omgång passerad – nästa ej bekräftad
+    new: Bekräftad kommande deadline
+    date: 2026-12-15
+    by: human
+    quote: Nästa ansökningsomgång på område Vetenskap & Forskning har sista ansökningsdag 30 april 2027.
+    url: https://www.erlingperssonsstiftelse.se/ansokningsformular
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+  - field: dates.next_deadline
+    old: null
+    new: 2027-04-30
+    date: 2026-12-15
+    by: human
+    quote: Nästa ansökningsomgång på område Vetenskap & Forskning har sista ansökningsdag 30 april 2027.
+    url: https://www.erlingperssonsstiftelse.se/ansokningsformular
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+status_history:
+  - date: 2026-12-15
+    note: "Omgång 2026: stängde 24 april. Nästa omgång införd."

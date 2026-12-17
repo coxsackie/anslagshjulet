@@ -1,0 +1,69 @@
+id: F007
+slug: vetenskapsradet-vr-klinisk-behandlingsforskning
+fields:
+  - medicin-halsa
+funder: vetenskapsradet-vr
+name: Klinisk behandlingsforskning
+subject: Kliniska studier och behandling
+eligibility: Projektledare och 4–10 medverkande forskare; minst fem regioner representerade om inte särskilda skäl finns.
+career_level: Disputerad; etablerad; konsortium
+geography: Sverige
+amount: Minst 1 MSEK/år; högst 20 MSEK totalt
+amount_type: Sökintervall/tak
+duration: 4 år
+notes: Från 2027 sker ansökan i ett steg. Kontrollera det nya upplägget och stödbrev.
+dates:
+  opens_text: "Steg 1: 14 januari 2026"
+  closes_text: "Steg 1: 17 februari; steg 2: 25 augusti 2026"
+  basis: Datum gäller 2026; nästa omgång måste bekräftas
+  status: Senaste omgång passerad – nästa ej bekräftad
+  opens_months:
+    - 1
+  opens_precision: month
+  closes_months: &a2
+    - 2
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Etablerad
+    - Konsortium/organisation
+    - Alla disputerade
+  topics: &a1
+    - Klinisk forskning och behandlingsstudier
+    - Öppet ämne inom medicin och hälsa
+  support_type: Projekt / drift
+  funder_type: Statlig finansiär
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K006
+source_status: Centrala villkor kontrollerade
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2026-12-10
+evidence:
+  - field: tags.topics
+    old:
+      - Klinisk forskning och behandlingsstudier
+    new: *a1
+    date: 2026-12-15
+    by: human
+    quote: Syftet med bidraget är att ge stöd till kliniska behandlingsstudier som är motiverade av den svenska hälso- och sjukvårdens behov
+    url: https://www.vr.se/soka-finansiering/utlysningar/2025-11-11-bidrag-till-klinisk-studie-inom-behandlingsforskning.html
+    note: "Godkänt av Fotis 2026-12-15. Ämnestagg tillagd: källan begränsar inte ämnet inom medicin."
+  - field: dates.closes_months
+    old:
+      - 2
+      - 8
+    new: *a2
+    date: 2026-12-15
+    by: human
+    quote: 2027 års utlysning ska ske i ett steg
+    url: https://www.vr.se/soka-finansiering/utlysningar/2025-11-11-bidrag-till-klinisk-studie-inom-behandlingsforskning.html
+    note: Godkänt av Fotis 2026-12-15. Ett steg från 2027; steg 2 i augusti upphör.
+status_history: []

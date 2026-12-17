@@ -1,0 +1,46 @@
+id: F056
+slug: alzheimerfonden-vetenskapliga-forskningsanslag
+fields:
+  - medicin-halsa
+funder: alzheimerfonden
+name: Vetenskapliga forskningsanslag
+subject: Alzheimer och andra demenssjukdomar
+eligibility: Disputerad eller doktorand som har fullgjort halvtidskontroll.
+career_level: Doktorand efter halvtid; disputerad
+geography: Universitet eller motsvarande
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: 1 eller 2 år från 2026
+notes: Andra årets stöd är villkorat av fondens ekonomiska förutsättningar.
+dates:
+  opens_text: Se ansökningssystemet
+  closes_text: Se ansökningssystemet
+  basis: Ingen säker period verifierad
+  status: Okänd / per utlysning
+  opens_months: []
+  opens_precision: null
+  closes_months: []
+  closes_precision: null
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Doktorand
+    - Alla disputerade
+  topics:
+    - Hjärna, nervsystem och demens
+  support_type: Projekt / drift
+  funder_type: Insamlings- / patientorganisation
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K055
+source_status: Primärkälla; vissa fält återstår
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-04-23
+evidence: []
+status_history: []

@@ -1,0 +1,48 @@
+id: F182
+slug: region-varmland-regionala-forskningsmedel-alf-via-orebro
+fields:
+  - medicin-halsa
+funder: region-varmland
+name: Regionala forskningsmedel; ALF via Örebro
+subject: Klinisk forskning; vård; hälsa
+eligibility: Regional/avtalad anställning; ALF kräver särskild akademisk anknytning.
+career_level: Doktorand; disputerad enligt stödform
+geography: Värmland
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Varierar mellan utlysningar
+notes: null
+dates:
+  opens_text: Per stödform
+  closes_text: Per stödform
+  basis: Regionens offentliga finansieringsöversikt
+  status: Okänd / per utlysning
+  opens_months: []
+  opens_precision: null
+  closes_months: []
+  closes_precision: null
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Doktorand
+    - Alla disputerade
+  topics:
+    - Öppet ämne inom medicin och hälsa
+    - Klinisk forskning och behandlingsstudier
+  support_type: Projekt / drift
+  funder_type: Region / ALF
+  geo_level: Regional
+  profession_requirement: null
+  institutions: []
+  regions:
+    - varmland
+status: Aktiv
+sources:
+  - K182
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-04-23
+evidence: []
+status_history: []

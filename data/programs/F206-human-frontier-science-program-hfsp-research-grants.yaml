@@ -1,0 +1,48 @@
+id: F206
+slug: human-frontier-science-program-hfsp-research-grants
+fields:
+  - medicin-halsa
+funder: human-frontier-science-program-hfsp
+name: Research Grants
+subject: Tvärvetenskaplig grundforskning om levande system
+eligibility: Självständiga forskningsledare i internationellt, tvärdisciplinärt team.
+career_level: Tidig självständig; etablerad; konsortium
+geography: Internationellt
+amount: Beror på teamets storlek; se aktuell riktlinje
+amount_type: Ej standardiserat
+duration: Vanligen 3 år
+notes: Inte generell klinisk behandlingsforskning.
+dates:
+  opens_text: Årlig omgång; se call
+  closes_text: LOI först; fullständig ansökan efter inbjudan
+  basis: Återkommande program; exakta datum ej verifierade
+  status: Okänd / per utlysning
+  opens_months: []
+  opens_precision: null
+  closes_months: []
+  closes_precision: null
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Tidig forskare
+    - Etablerad
+    - Konsortium/organisation
+  topics:
+    - Grundforskning och livsvetenskap
+  support_type: Projekt / drift
+  funder_type: Internationell / mobilitet
+  geo_level: Internationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K219
+  - K220
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-04-23
+evidence: []
+status_history: []

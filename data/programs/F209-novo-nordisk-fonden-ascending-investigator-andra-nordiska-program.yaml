@@ -1,0 +1,46 @@
+id: F209
+slug: novo-nordisk-fonden-ascending-investigator-andra-nordiska-program
+fields:
+  - medicin-halsa
+funder: novo-nordisk-fonden
+name: Ascending Investigator / andra nordiska program
+subject: Endokrinologi; metabolism
+eligibility: Karriärnivå och nordisk institution enligt programmet.
+career_level: Självständig; mellankarriär
+geography: Norden
+amount: Varierar mellan utlysningar
+amount_type: Ej standardiserat
+duration: Varierar mellan utlysningar
+notes: Kontrollera också tematiska Collaborative Grants.
+dates:
+  opens_text: Per program
+  closes_text: Per program
+  basis: Program identifierat
+  status: Okänd / per utlysning
+  opens_months: []
+  opens_precision: null
+  closes_months: []
+  closes_precision: null
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Etablerad
+  topics:
+    - Diabetes, endokrinologi och metabolism
+  support_type: Projekt / drift
+  funder_type: Nordisk
+  geo_level: Norden
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K223
+  - K224
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-04-23
+evidence: []
+status_history: []

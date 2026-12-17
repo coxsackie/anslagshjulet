@@ -1,0 +1,49 @@
+id: F092
+slug: sveriges-arbetsterapeuters-stipendiefond-utvecklings-och-forskningsstipendium
+fields:
+  - medicin-halsa
+funder: sveriges-arbetsterapeuters-stipendiefond
+name: Utvecklings- och forskningsstipendium
+subject: Arbetsterapi
+eligibility: Legitimerad arbetsterapeut med utbildning som ger medlemsbehörighet.
+career_level: Doktorand; disputerad; kliniskt verksam
+geography: Sverige
+amount: Högst 75 000 SEK
+amount_type: Tak
+duration: Projekt
+notes: Forskning eller utvecklingsarbete som utvecklar arbetsterapi.
+dates:
+  opens_text: 2026; datum ej angivet
+  closes_text: 31 oktober 2026
+  basis: Datum gäller 2026; nästa omgång måste bekräftas
+  status: Senaste omgång passerad – nästa ej bekräftad
+  opens_months: []
+  opens_precision: null
+  closes_months:
+    - 10
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Doktorand
+    - Kliniskt verksam
+    - Vårdprofession
+    - Alla disputerade
+  topics:
+    - Funktionsnedsättning och rehabilitering
+  support_type: Lön / karriär / stipendium
+  funder_type: Akademi / yrkesförening
+  geo_level: Nationell
+  profession_requirement: unclear
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K098
+source_status: Centrala villkor kontrollerade
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-03-18
+evidence: []
+status_history: []

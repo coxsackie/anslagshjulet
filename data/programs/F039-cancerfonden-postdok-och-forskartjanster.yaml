@@ -1,0 +1,50 @@
+id: F039
+slug: cancerfonden-postdok-och-forskartjanster
+fields:
+  - medicin-halsa
+funder: cancerfonden
+name: Postdok och forskartjänster
+subject: Cancer; vårdvetenskap
+eligibility: Separata stöd för postdok, Junior/Senior Investigator och kliniska forskartjänster; behörighet skiljer sig.
+career_level: Postdok; tidig självständig; senior
+geography: Sverige / utland beroende på stöd
+amount: Varierar mellan utlysningar
+amount_type: Ej standardiserat
+duration: Flerårigt
+notes: Lön/karriärstöd; kontrollera exakt program innan ansökan.
+dates:
+  opens_text: 20 augusti
+  closes_text: 1 oktober
+  basis: Datum gäller 2026; nästa omgång måste bekräftas
+  status: Återkommande period – ej bekräftad för nästa omgång
+  opens_months:
+    - 8
+  opens_precision: month
+  closes_months:
+    - 10
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Postdok
+    - Tidig forskare
+    - Senior
+  topics:
+    - Cancer
+    - Omvårdnad och vårdvetenskap
+  support_type: Lön / karriär / stipendium
+  funder_type: Insamlings- / patientorganisation
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K044
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-04-18
+evidence: []
+status_history: []

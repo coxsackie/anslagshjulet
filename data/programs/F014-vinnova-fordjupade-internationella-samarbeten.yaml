@@ -1,0 +1,47 @@
+id: F014
+slug: vinnova-fordjupade-internationella-samarbeten
+fields:
+  - medicin-halsa
+funder: vinnova
+name: Fördjupade internationella samarbeten
+subject: Hälsosamma och resilienta samhällen
+eligibility: Aktörskonstellationer som planerar långsiktigt internationellt innovationssamarbete.
+career_level: Konsortium
+geography: Sverige + internationella partner
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Ej verifierat i offentlig källa
+notes: Förberedande samarbete; kontrollera nästa omgång.
+dates:
+  opens_text: 2026; ej verifierat datum
+  closes_text: 15 juni 2026
+  basis: Datum gäller 2026; nästa omgång måste bekräftas
+  status: Senaste omgång passerad – nästa ej bekräftad
+  opens_months: []
+  opens_precision: null
+  closes_months:
+    - 6
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Konsortium/organisation
+    - Alla disputerade
+  topics:
+    - Folkhälsa, arbetsliv och välfärd
+  support_type: Innovation / samverkan
+  funder_type: Statlig finansiär
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K013
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-02-01
+evidence: []
+status_history: []

@@ -1,0 +1,51 @@
+id: F201
+slug: ep-permed-nationella-medfinansiarer-joint-transnational-call
+fields:
+  - medicin-halsa
+funder: ep-permed-nationella-medfinansiarer
+name: Joint Transnational Call
+subject: Personanpassad medicin
+eligibility: Multinationella forskargrupper; varje svensk partner måste uppfylla svensk medfinansiärs regler.
+career_level: Disputerad; etablerad; konsortium
+geography: Internationellt; svensk finansiering måste kontrolleras
+amount: Varierar mellan utlysningar
+amount_type: Ej standardiserat
+duration: Enligt call
+notes: "2026: hjärt-kärl/metabolism/njure. 2027: cell- och genterapi; nya villkor gäller."
+dates:
+  opens_text: 2026-utlysning; nästa 2027 förannonserad
+  closes_text: "2026: skiss 10 februari; fullständig 9 juni"
+  basis: 2026 CARMEN; 2027 CGT4PM förannonserad
+  status: Återkommande period – ej bekräftad för nästa omgång
+  opens_months: []
+  opens_precision: null
+  closes_months:
+    - 2
+    - 6
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Etablerad
+    - Konsortium/organisation
+    - Alla disputerade
+  topics:
+    - Precisionsmedicin, data och AI
+  support_type: Innovation / samverkan
+  funder_type: EU / europeiskt partnerskap
+  geo_level: Europa
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K209
+  - K210
+  - K211
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-07-19
+evidence: []
+status_history: []

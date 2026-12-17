@@ -1,0 +1,31 @@
+---
+import Base from './Base.astro';
+
+/** Alfabetisk lista över finansiärer, lärosäten eller regioner. */
+interface Props { title: string; description: string; lead: string; path: string; entries: { id: string; name: string; count: number }[] }
+const { title, description, lead, path, entries } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const sorted = [...entries].sort((a, b) => a.name.localeCompare(b.name, 'sv'));
+const others = [['finansiar', 'Finansiärer'], ['larosate', 'Lärosäten'], ['region', 'Regioner']];
+---
+<Base title={`${title} – Anslagshjulet`} description={description}>
+  <div class="wrap page">
+    <h1>{title}</h1>
+    <p class="lead">{lead}</p>
+    <nav aria-label="Finansiärer och platser">{others.map(([href, label]) => <a href={`${base}/${href}`} aria-current={href === path ? 'page' : undefined}>{label}</a>)}</nav>
+    <ul role="list">{sorted.map((e) => <li><a href={`${base}/${path}/${e.id}`}>{e.name}</a> <span>{e.count}<span class="visually-hidden"> program</span></span></li>)}</ul>
+  </div>
+</Base>
+
+<style>
+  .page { padding-block: 48px 64px; }
+  h1 { font-size: clamp(2.25rem, 5vw, 3.25rem); }
+  .lead { max-width: 680px; margin-block: 14px 20px; font-size: 1.125rem; color: var(--text-secondary); }
+  nav { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
+  nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border: 1px solid var(--border); border-radius: 999px; background: var(--surface); font-size: 0.9375rem; text-decoration: none; }
+  nav a[aria-current] { background: var(--text); border-color: var(--text); color: var(--surface); }
+  ul { margin: 0; padding: 0; list-style: none; columns: 2 380px; column-gap: 48px; border-top: 1px solid var(--text); }
+  li { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; break-inside: avoid; padding-block: 10px; border-bottom: 1px solid var(--line); }
+  li a { overflow-wrap: anywhere; }
+  li span { font-family: var(--font-mono); font-size: 0.8125rem; color: var(--text-muted); }
+</style>

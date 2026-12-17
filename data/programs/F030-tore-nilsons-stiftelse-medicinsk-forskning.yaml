@@ -1,0 +1,48 @@
+id: F030
+slug: tore-nilsons-stiftelse-medicinsk-forskning
+fields:
+  - medicin-halsa
+funder: tore-nilsons-stiftelse
+name: Medicinsk forskning
+subject: Klinisk medicin
+eligibility: Tidigt i klinisk forskarkarriär; vissa avbrott kan förlänga fönstret med högst 2 år.
+career_level: Disputerad högst 5 år
+geography: Sverige
+amount: Högst 250 000 SEK
+amount_type: Tak
+duration: Se utlysningen
+notes: Ämnesprioriteringar och begränsningar vid annan stor finansiering ska kontrolleras.
+dates:
+  opens_text: 1 augusti
+  closes_text: 1 september
+  basis: Årlig period enligt finansiären; kontrollera årets datum
+  status: Återkommande period – ej bekräftad för nästa omgång
+  opens_months:
+    - 8
+  opens_precision: month
+  closes_months:
+    - 9
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Postdok
+  topics:
+    - Klinisk forskning och behandlingsstudier
+  support_type: Projekt / drift
+  funder_type: Privat stiftelse
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K029
+  - K030
+source_status: Centrala villkor kontrollerade
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-04-18
+evidence: []
+status_history: []

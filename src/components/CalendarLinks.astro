@@ -1,0 +1,44 @@
+---
+/** Tre sätt att få in en kalender: prenumerera direkt, kopiera adressen eller hämta filen en gång. */
+interface Props { path: string }
+const { path } = Astro.props;
+const url = new URL(path, Astro.site).href;
+---
+<div class="links" data-calendar>
+  <a class="button" data-webcal href={url.replace(/^https?:/, 'webcal:')}>Prenumerera</a>
+  <label>Adress till kalendern <input type="text" readonly value={url} /></label>
+  <div class="row">
+    <button type="button" data-copy>Kopiera adressen</button>
+    <a data-file href={path} download>Hämta som fil</a>
+  </div>
+  <p class="status" role="status"></p>
+</div>
+
+<script>
+  for (const box of document.querySelectorAll<HTMLElement>('[data-calendar]')) {
+    const input = box.querySelector('input')!;
+    const status = box.querySelector<HTMLElement>('.status')!;
+    input.addEventListener('focus', () => input.select());
+    box.querySelector('[data-copy]')!.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(input.value);
+        status.textContent = 'Adressen är kopierad.';
+      } catch {
+        input.focus();
+        status.textContent = 'Det gick inte att kopiera. Adressen är markerad, så att du kan kopiera den själv.';
+      }
+    });
+  }
+</script>
+
+<style>
+  .links { display: flex; flex-direction: column; gap: 12px; }
+  label { display: flex; flex-direction: column; gap: 6px; font-size: 0.875rem; }
+  input { width: 100%; min-height: 44px; padding: 0 12px; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); color: var(--text); font-family: var(--font-mono); font-size: 0.8125rem; }
+  .row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; font-size: 0.9375rem; }
+  button { min-height: 44px; padding: 0 16px; border: 1px solid var(--text); border-radius: 10px; background: none; color: var(--text); font: inherit; cursor: pointer; }
+  button:hover { color: var(--accent); border-color: var(--accent); }
+  .row a { display: inline-flex; align-items: center; min-height: 44px; }
+  .status { font-size: 0.875rem; color: var(--green); }
+  .status:empty { display: none; }
+</style>

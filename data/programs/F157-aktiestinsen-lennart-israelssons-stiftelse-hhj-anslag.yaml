@@ -1,0 +1,70 @@
+id: F157
+slug: aktiestinsen-lennart-israelssons-stiftelse-hhj-anslag
+fields:
+  - medicin-halsa
+funder: aktiestinsen-lennart-israelssons-stiftelse-hhj
+name: Anslag
+subject: Äldres aktivitet; arbetsterapi
+eligibility: Forskare, studenter och praktiker inom ändamålet; anställda normalt högst 50 % forskningstid.
+career_level: Student; doktorand; disputerad; kliniker
+geography: Hälsohögskolan Jönköping / enligt villkor
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Ej verifierat i offentlig källa
+notes: 600 000 SEK är totalpott 2026; individuellt bidrag är inte fast angivet.
+dates:
+  opens_text: 17 augusti
+  closes_text: 9 oktober
+  basis: Datum gäller 2026; nästa omgång måste bekräftas
+  status: Återkommande period – ej bekräftad för nästa omgång
+  opens_months:
+    - 8
+  opens_precision: month
+  closes_months:
+    - 10
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Student
+    - Doktorand
+    - Kliniskt verksam
+    - Vårdprofession
+    - Alla disputerade
+  topics:
+    - Äldre och geriatrik
+    - Funktionsnedsättning och rehabilitering
+  support_type: Projekt / drift
+  funder_type: Lärosäte (lokala medel)
+  geo_level: Lokal / regional
+  profession_requirement: open
+  institutions:
+    - jonkoping-university
+  regions: []
+status: Aktiv
+sources:
+  - K154
+source_status: Primärkälla; vissa fält återstår
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-04-18
+evidence:
+  - field: tags.profession_requirement
+    old: unclear
+    new: open
+    date: 2026-12-15
+    by: human
+    quote: ett antal stipendier till studenter, forskare och entreprenörer
+    url: https://old.ju.se/student/aktuellt/nyhetsarkiv/2026-08-17-sok-aktiestinsens-stipendium-inom-aldres-aktivitet-och-halsa-2026.html
+    note: Godkänt av Fotis 2026-12-15. Yrkeskravet kontrollerat mot källan.
+  - field: sources
+    old:
+      - K154
+      - K155
+    new:
+      - K154
+    date: 2026-12-16
+    by: human
+    note: "Godkänt av Fotis 2026-12-16. K155 är borttagen: sidan finns inte längre."
+status_history: []

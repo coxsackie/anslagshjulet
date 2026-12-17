@@ -1,0 +1,81 @@
+id: F240
+slug: umea-universitet-mims-mims-clinical-research-fellowships-2027
+fields:
+  - medicin-halsa
+funder: umea-universitet-mims
+name: MIMS Clinical Research Fellowships 2027
+subject: Molekylär infektionsmedicin; klinisk forskning
+eligibility: Kliniker med stark forskningsbakgrund; anknytning till MIMS och Umeå enligt utlysningen.
+career_level: Disputerad kliniker
+geography: Umeå universitet / Region Västerbotten
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Ej verifierat i offentlig källa
+notes: Ansökan per e-post till crfmims@umu.se.
+dates:
+  opens_text: Hösten 2026
+  closes_text: 29 januari 2027
+  basis: Bekräftad omgång 2027
+  status: Bekräftad kommande deadline
+  opens_months:
+    - 9
+  opens_precision: season
+  closes_months:
+    - 1
+  closes_precision: month
+  next_opening: null
+  next_deadline: 2027-01-29
+tags:
+  career: &a2
+    - Alla disputerade
+    - Läkare
+  topics:
+    - Infektion, immunologi och allergi
+    - Klinisk forskning och behandlingsstudier
+    - Grundforskning och livsvetenskap
+  support_type: Lön / karriär / stipendium
+  funder_type: Lärosäte (lokala medel)
+  geo_level: Lokal / regional
+  profession_requirement: exclusive
+  institutions:
+    - umea-universitet
+  regions:
+    - vasterbotten
+status: Aktiv
+sources:
+  - K294
+source_status: Primärkälla; vissa fält återstår
+last_checked: 2026-12-10
+checked_by: import
+next_check: 2027-01-01
+evidence:
+  - field: tags.profession_requirement
+    old: unclear
+    new: exclusive
+    date: 2026-12-15
+    by: human
+    quote: Hold a medical degree and a PhD and be active as clinician.
+    url: https://www.umu.se/en/mims/research/clinical-research-fellows/call-mims-clinical-research-fellowship/
+    note: Godkänt av Fotis 2026-12-15. Yrkeskravet kontrollerat mot källan.
+  - field: tags.career
+    old:
+      - Kliniskt verksam
+      - Alla disputerade
+    new: &a1
+      - Kliniskt verksam
+      - Alla disputerade
+      - Läkare
+    date: 2026-12-15
+    by: human
+    quote: Hold a medical degree and a PhD and be active as clinician.
+    url: https://www.umu.se/en/mims/research/clinical-research-fellows/call-mims-clinical-research-fellowship/
+    note: Godkänt av Fotis 2026-12-15. Källan kräver läkarexamen.
+  - field: tags.career
+    old: *a1
+    new: *a2
+    date: 2026-12-15
+    by: human
+    quote: Hold a medical degree and a PhD and be active as clinician.
+    url: https://www.umu.se/en/mims/research/clinical-research-fellows/call-mims-clinical-research-fellowship/
+    note: Godkänt av Fotis 2026-12-15. Källan kräver läkarexamen, så taggen Läkare räcker. Kliniskt verksam gjorde att programmet visades för sjuksköterskor.
+status_history: []

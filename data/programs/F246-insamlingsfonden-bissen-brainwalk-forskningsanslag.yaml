@@ -1,0 +1,47 @@
+id: F246
+slug: insamlingsfonden-bissen-brainwalk-forskningsanslag
+fields:
+  - medicin-halsa
+funder: insamlingsfonden-bissen-brainwalk
+name: Forskningsanslag
+subject: Hjärnsjukdomar och hjärnskador
+eligibility: Ej verifierat i offentlig källa
+career_level: Enligt utlysning
+geography: Sverige
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Ej verifierat i offentlig källa
+notes: null
+dates:
+  opens_text: Hösten 2026
+  closes_text: 22 december 2026
+  basis: Deadline 2026 enligt UU:s utlysningslista
+  status: Bekräftad kommande deadline
+  opens_months:
+    - 9
+  opens_precision: season
+  closes_months:
+    - 12
+  closes_precision: month
+  next_opening: null
+  next_deadline: 2026-12-22
+tags:
+  career:
+    - Se villkor
+  topics:
+    - Hjärna, nervsystem och demens
+  support_type: Projekt / drift
+  funder_type: Insamlings- / patientorganisation
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K298
+source_status: Identifierad; detaljvillkor behöver kontrolleras
+last_checked: 2026-12-10
+checked_by: import
+next_check: 2027-05-19
+evidence: []
+status_history: []

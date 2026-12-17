@@ -1,0 +1,49 @@
+id: F066
+slug: blodcancerfonden-utbildnings-och-resestipendier
+fields:
+  - medicin-halsa
+funder: blodcancerfonden
+name: Utbildnings- och resestipendier
+subject: Blodcancer
+eligibility: Blodcancerrelaterad utbildning eller forskningsresa enligt villkor.
+career_level: Doktorand; kliniskt verksam; disputerad
+geography: Sverige + resa
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Resa/kurs
+notes: Inte full doktorandförsörjning.
+dates:
+  opens_text: Två omgångar
+  closes_text: 1 april / 15 oktober
+  basis: Period enligt publicerad information
+  status: Återkommande period – ej bekräftad för nästa omgång
+  opens_months: []
+  opens_precision: null
+  closes_months:
+    - 4
+    - 10
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Doktorand
+    - Kliniskt verksam
+    - Alla disputerade
+  topics:
+    - Cancer
+  support_type: Resa / vistelse
+  funder_type: Insamlings- / patientorganisation
+  geo_level: Nationell
+  profession_requirement: unclear
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K067
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2026-12-10
+evidence: []
+status_history: []

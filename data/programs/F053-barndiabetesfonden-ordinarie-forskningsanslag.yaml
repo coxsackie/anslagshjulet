@@ -1,0 +1,107 @@
+id: F053
+slug: barndiabetesfonden-ordinarie-forskningsanslag
+fields:
+  - medicin-halsa
+funder: barndiabetesfonden
+name: Ordinarie forskningsanslag
+subject: Typ 1-diabetes hos barn och vuxna
+eligibility: Forskare verksam vid svenskt lärosäte med projekt relevant för typ 1-diabetes.
+career_level: Disputerad; etablerad
+geography: Svenskt universitet/högskola
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Se beslut
+notes: Ordinarie och junior prövning kan ske samtidigt.
+dates:
+  opens_text: 16 oktober
+  closes_text: 1 december
+  basis: Årlig period enligt finansiären; kontrollera årets datum
+  status: Återkommande period – ej bekräftad för nästa omgång
+  opens_months:
+    - 10
+  opens_precision: month
+  closes_months:
+    - 12
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Etablerad
+    - Alla disputerade
+  topics:
+    - Diabetes, endokrinologi och metabolism
+    - Barn och unga
+  support_type: Projekt / drift
+  funder_type: Insamlings- / patientorganisation
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K052
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-06-18
+evidence:
+  - field: sources
+    old:
+      - K052
+      - K053
+    new:
+      - K052
+    date: 2026-12-16
+    by: human
+    note: "Godkänt av Fotis 2026-12-16. K053 är ersatt av K052: sidan har flyttat dit."
+  - field: dates.opens_text
+    old: 16 oktober 2026
+    new: 16 oktober
+    date: 2026-12-16
+    by: human
+    quote: "Vi har öppet för ansökan 16 oktober till 1 december."
+    url: https://barndiabetesfonden.se/forskare/ansoka-om-forskningsanslag/
+    note: "Godkänt av Fotis 2026-12-16. Återkommande period enligt finansiärens sida."
+  - field: dates.closes_text
+    old: Ej verifierat
+    new: 1 december
+    date: 2026-12-16
+    by: human
+    quote: "Vi har öppet för ansökan 16 oktober till 1 december."
+    url: https://barndiabetesfonden.se/forskare/ansoka-om-forskningsanslag/
+    note: "Godkänt av Fotis 2026-12-16. Återkommande period enligt finansiärens sida."
+  - field: dates.basis
+    old: Öppning 2026 verifierad
+    new: Årlig period enligt finansiären; kontrollera årets datum
+    date: 2026-12-16
+    by: human
+    quote: "Vi har öppet för ansökan 16 oktober till 1 december."
+    url: https://barndiabetesfonden.se/forskare/ansoka-om-forskningsanslag/
+    note: "Godkänt av Fotis 2026-12-16. Återkommande period enligt finansiärens sida."
+  - field: dates.status
+    old: Okänd / per utlysning
+    new: Återkommande period – ej bekräftad för nästa omgång
+    date: 2026-12-16
+    by: human
+    quote: "Vi har öppet för ansökan 16 oktober till 1 december."
+    url: https://barndiabetesfonden.se/forskare/ansoka-om-forskningsanslag/
+    note: "Godkänt av Fotis 2026-12-16. Återkommande period enligt finansiärens sida."
+  - field: dates.closes_months
+    old: []
+    new:
+      - 12
+    date: 2026-12-16
+    by: human
+    quote: "Vi har öppet för ansökan 16 oktober till 1 december."
+    url: https://barndiabetesfonden.se/forskare/ansoka-om-forskningsanslag/
+    note: "Godkänt av Fotis 2026-12-16. Återkommande period enligt finansiärens sida."
+  - field: dates.closes_precision
+    old: null
+    new: month
+    date: 2026-12-16
+    by: human
+    quote: "Vi har öppet för ansökan 16 oktober till 1 december."
+    url: https://barndiabetesfonden.se/forskare/ansoka-om-forskningsanslag/
+    note: "Godkänt av Fotis 2026-12-16. Återkommande period enligt finansiärens sida."
+status_history: []

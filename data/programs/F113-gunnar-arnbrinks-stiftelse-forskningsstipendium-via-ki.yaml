@@ -1,0 +1,65 @@
+id: F113
+slug: gunnar-arnbrinks-stiftelse-forskningsstipendium-via-ki
+fields:
+  - medicin-halsa
+funder: gunnar-arnbrinks-stiftelse
+name: Forskningsstipendium via KI
+subject: Audiologi
+eligibility: Forskare före eller högst 5 år efter disputation; inga förlängningar enligt villkor.
+career_level: Före disputation; disputerad högst 5 år
+geography: KI administrerar; exakt anknytningskrav kontrolleras
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Enligt beslut
+notes: 40 000 SEK är hela potten 2026, inte automatiskt per person.
+dates:
+  opens_text: Ej verifierat
+  closes_text: 30 april 2026
+  basis: Datum gäller 2026; nästa omgång måste bekräftas
+  status: Senaste omgång passerad – nästa ej bekräftad
+  opens_months: []
+  opens_precision: null
+  closes_months:
+    - 4
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career: &a2
+    - Postdok
+    - Doktorand
+  topics:
+    - Syn, hörsel och kommunikation
+  support_type: Lön / karriär / stipendium
+  funder_type: Privat stiftelse
+  geo_level: Lokal / regional
+  profession_requirement: null
+  institutions: &a1 []
+  regions: []
+status: Aktiv
+sources:
+  - K119
+source_status: Primärkälla; vissa fält återstår
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2026-12-10
+evidence:
+  - field: tags.institutions
+    old:
+      - karolinska-institutet
+    new: *a1
+    date: 2026-12-15
+    by: human
+    quote: Behöriga att söka medel är de som antingen har behörighet att påbörja forskarutbildning eller är registrerade doktorander eller forskare som disputerat för högst 5 år sedan.
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/gunnar-arnbrinks-stiftelse
+    note: Godkänt av Fotis 2026-12-15. KI administrerar; källan kräver ingen anknytning till KI.
+  - field: tags.career
+    old:
+      - Postdok
+    new: *a2
+    date: 2026-12-15
+    by: human
+    quote: registrerade doktorander
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/gunnar-arnbrinks-stiftelse
+    note: Godkänt av Fotis 2026-12-15. Källan omfattar registrerade doktorander.
+status_history: []

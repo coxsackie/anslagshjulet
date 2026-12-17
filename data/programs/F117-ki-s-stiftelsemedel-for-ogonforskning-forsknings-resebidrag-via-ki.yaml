@@ -1,0 +1,56 @@
+id: F117
+slug: ki-s-stiftelsemedel-for-ogonforskning-forsknings-resebidrag-via-ki
+fields:
+  - medicin-halsa
+funder: kis-stiftelsemedel-for-ogonforskning
+name: Forsknings-/resebidrag via KI
+subject: Ögon och syn
+eligibility: KI-anknuten disputerad forskare.
+career_level: Disputerad
+geography: Karolinska Institutet
+amount: 50 000–150 000 SEK
+amount_type: Publicerat normalintervall
+duration: Enligt beslut
+notes: "Gemensam utlysning: KI:s ögonstiftelse, Emil och Laila Villaume samt Eva Ridderstad."
+dates:
+  opens_text: 29 september
+  closes_text: 13 oktober
+  basis: Datum gäller 2026; nästa omgång måste bekräftas
+  status: Återkommande period – ej bekräftad för nästa omgång
+  opens_months:
+    - 9
+  opens_precision: month
+  closes_months:
+    - 10
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Alla disputerade
+  topics:
+    - Syn, hörsel och kommunikation
+  support_type: Projekt / drift
+  funder_type: Lärosäte (lokala medel)
+  geo_level: Lokal / regional
+  profession_requirement: null
+  institutions:
+    - karolinska-institutet
+  regions: []
+status: Aktiv
+sources:
+  - K123
+source_status: Centrala villkor kontrollerade
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-05-19
+evidence:
+  - field: tags.support_type
+    old: Resa / vistelse
+    new: Projekt / drift
+    date: 2026-12-15
+    by: human
+    quote: Stiftelserna har som ändamål att stödja forskningen kring olika ögonsjukdomar.
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/karolinska-institutets-stiftelsemedel-for-ogonforskning
+    note: Godkänt av Fotis 2026-12-15. Stödformen rättad efter vad källan säger att pengarna går till.
+status_history: []

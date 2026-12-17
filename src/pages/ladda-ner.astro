@@ -1,0 +1,51 @@
+---
+import Text from '../layouts/Text.astro';
+import { columnsFor, LICENSE, toCsv, toJson, toXlsx } from '../lib/export.ts';
+import { exportContext } from '../lib/feeds.ts';
+import { shortDate } from '../lib/schedule.ts';
+
+const context = exportContext();
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const size = (content: string | Buffer) => `${Math.max(1, Math.round(Buffer.byteLength(content) / 1024))} kB`;
+const files = [
+  { name: 'Excel', file: 'programs.xlsx', about: 'En rad per program, med filterknappar.', size: size(toXlsx(context)) },
+  { name: 'CSV', file: 'programs.csv', about: 'Samma tabell för statistikprogram och kalkylark. UTF-8, kommatecken mellan fälten. Välj Excel-filen om du ska öppna den i Excel.', size: size(toCsv(context)) },
+  { name: 'JSON', file: 'programs.json', about: 'Alla uppgifter, även citat från källorna och tidigare omgångar. För programmerare.', size: size(toJson(context)) },
+];
+const columns = columnsFor(context);
+---
+<Text
+  title="Ladda ner all data"
+  description="Hämta hela databasen över forskningsfinansiering inom medicin och hälsa som Excel, CSV eller JSON. Fri att använda med angiven källa."
+  lead={`Alla ${context.data.programs.length} program i en fil. Filerna skapades ${shortDate(context.today)} och görs om varje gång sajten uppdateras.`}
+>
+  <ul class="files" role="list">
+    {files.map((f) => (
+      <li><a class="button" href={`${base}/data/${f.file}`} download>Ladda ner {f.name}</a><p>{f.about} <span>{f.size}</span></p></li>
+    ))}
+  </ul>
+
+  <h2>Vad du får göra</h2>
+  <p>Uppgifterna har licensen <a href={LICENSE.url} rel="license noopener">{LICENSE.name}</a>. Du får använda, dela och bearbeta dem, även kommersiellt, om du anger källan och skriver om du har ändrat något. Ange källan så här:</p>
+  <p class="cite">Anslagshjulet, Fotios Papadopoulos. Hämtad {shortDate(context.today)}. {LICENSE.name}.</p>
+  <p>Sajtens kod har licensen MIT.</p>
+
+  <h2>Innan du använder uppgifterna</h2>
+  <ul>
+    <li>Belopp är text. De avser olika saker, så de går inte att summera eller jämföra rakt av.</li>
+    <li>Bekräftade datum och återkommande perioder står i olika kolumner.</li>
+    <li>”Ej verifierat” betyder att uppgiften inte har hittats i en öppen källa, inte att den saknas hos finansiären.</li>
+    <li>Uppgifterna kan vara inaktuella. Kontrollera dem hos finansiären.</li>
+  </ul>
+
+  <h2>Kolumnerna i Excel och CSV</h2>
+  <dl class="rows">{columns.map((c) => <div><dt>{c.title}</dt><dd>{c.about || '–'}</dd></div>)}</dl>
+</Text>
+
+<style>
+  .files { max-width: 820px; margin: 28px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--text); }
+  .files li { display: grid; grid-template-columns: 200px minmax(0, 1fr); align-items: center; gap: 8px 24px; margin: 0; padding-block: 14px; border-bottom: 1px solid var(--line); }
+  .files span { font-family: var(--font-mono); font-size: 0.8125rem; color: var(--text-muted); white-space: nowrap; }
+  .cite { padding: 14px 18px; border: 1px solid var(--line); background: var(--surface); }
+  @media (max-width: 560px) { .files li { grid-template-columns: minmax(0, 1fr); } }
+</style>

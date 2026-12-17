@@ -1,0 +1,51 @@
+id: F239
+slug: vetenskapsradet-vr-era4health-iics4all-2027-multinationella-provarinitierade-kli
+fields:
+  - medicin-halsa
+funder: vetenskapsradet-vr-era4health
+name: IICS4all 2027 – multinationella prövarinitierade kliniska studier
+subject: Kardiovaskulära, autoimmuna, metabola och icke-smittsamma andningssjukdomar
+eligibility: Svensk partner i internationellt konsortium. Svensk projektledare lämnar parallellansökan i Prisma (skiss och fullständig ansökan).
+career_level: Disputerad; senior; konsortium
+geography: Sverige + internationella partner
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Ej verifierat i offentlig källa
+notes: "Två ansökningar krävs: konsortiets hos ERA4Health och den svenska i Prisma. Specificerar F202."
+dates:
+  opens_text: Hösten 2026
+  closes_text: 14 januari 2027 (enligt UU:s sammanställning; Prisma stänger några dagar efter ERA4Health)
+  basis: Bekräftad omgång 2027
+  status: Bekräftad kommande deadline
+  opens_months:
+    - 9
+  opens_precision: season
+  closes_months:
+    - 1
+  closes_precision: month
+  next_opening: null
+  next_deadline: 2027-01-14
+tags:
+  career:
+    - Senior
+    - Konsortium/organisation
+    - Alla disputerade
+  topics:
+    - Hjärta, kärl och lunga
+    - Diabetes, endokrinologi och metabolism
+    - Infektion, immunologi och allergi
+  support_type: Projekt / drift
+  funder_type: EU / europeiskt partnerskap
+  geo_level: Europa
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K293
+source_status: Delvis kontrollerad
+last_checked: 2026-12-10
+checked_by: import
+next_check: 2026-12-17
+evidence: []
+status_history: []

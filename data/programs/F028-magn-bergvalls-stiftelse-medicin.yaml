@@ -1,0 +1,46 @@
+id: F028
+slug: magn-bergvalls-stiftelse-medicin
+fields:
+  - medicin-halsa
+funder: magn-bergvalls-stiftelse
+name: Medicin
+subject: Medicinsk forskning
+eligibility: Svensk medborgare eller minst 5 års boende och forskning i Sverige; övriga villkor gäller.
+career_level: Disputerad högst 7 år vid första ansökan
+geography: Sverige
+amount: Högst 150 000 SEK
+amount_type: Tak
+duration: Se utlysningen
+notes: Kontrollera även villkoren för förnyelse.
+dates:
+  opens_text: 15 augusti
+  closes_text: Ej verifierat exakt datum
+  basis: Startmånad verifierad; slutdatum behöver kontrolleras
+  status: Okänd / per utlysning
+  opens_months:
+    - 8
+  opens_precision: month
+  closes_months: []
+  closes_precision: null
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Tidig forskare
+  topics:
+    - Öppet ämne inom medicin och hälsa
+  support_type: Projekt / drift
+  funder_type: Privat stiftelse
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K027
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-04-18
+evidence: []
+status_history: []

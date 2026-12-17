@@ -1,0 +1,52 @@
+id: F168
+slug: region-uppsala-uppsala-universitet-alf-postdokmanader-forskar-st-apparatur
+fields:
+  - medicin-halsa
+funder: region-uppsala-uppsala-universitet
+name: ALF; postdokmånader; forskar-ST; apparatur
+subject: Klinisk forskning; vård; hälsa
+eligibility: Behörighet via regional anställning/akademisk anknytning enligt stödform.
+career_level: Doktorand; disputerad enligt stödform
+geography: Uppsala; Akademiska sjukhuset
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Varierar mellan utlysningar
+notes: Internationell postdok anges som löpande.
+dates:
+  opens_text: Per stödform
+  closes_text: "2026: ST 4 november; postdokmånader 9 november; apparatur 1 december"
+  basis: Publicerad kalender 2026
+  status: Återkommande period – ej bekräftad för nästa omgång
+  opens_months: []
+  opens_precision: null
+  closes_months:
+    - 11
+    - 12
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Doktorand
+    - Läkare
+    - Alla disputerade
+  topics:
+    - Öppet ämne inom medicin och hälsa
+    - Klinisk forskning och behandlingsstudier
+  support_type: Lön / karriär / stipendium
+  funder_type: Region / ALF
+  geo_level: Regional
+  profession_requirement: unclear
+  institutions:
+    - uppsala-universitet
+  regions:
+    - uppsala
+status: Aktiv
+sources:
+  - K167
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-04-18
+evidence: []
+status_history: []

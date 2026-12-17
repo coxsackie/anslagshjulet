@@ -1,0 +1,47 @@
+id: F203
+slug: erdera-nationella-medfinansiarer-kliniska-studier-och-sallsynta-sjukdomar
+fields:
+  - medicin-halsa
+funder: erdera-nationella-medfinansiarer
+name: Kliniska studier och sällsynta sjukdomar
+subject: Sällsynta sjukdomar
+eligibility: Konsortium och nationell finansieringsbehörighet enligt call text.
+career_level: Disputerad; senior; konsortium
+geography: Internationellt
+amount: Varierar mellan utlysningar
+amount_type: Ej standardiserat
+duration: Varierar mellan utlysningar
+notes: Gemensam EU-utlysning innebär inte automatiskt att alla svenska kostnader är finansieringsbara.
+dates:
+  opens_text: Per utlysning
+  closes_text: Per utlysning
+  basis: Klinisk utlysning 2026 identifierad
+  status: Okänd / per utlysning
+  opens_months: []
+  opens_precision: null
+  closes_months: []
+  closes_precision: null
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Senior
+    - Konsortium/organisation
+    - Alla disputerade
+  topics:
+    - Övrigt / se ämne
+  support_type: Projekt / drift
+  funder_type: EU / europeiskt partnerskap
+  geo_level: Europa
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K213
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-04-23
+evidence: []
+status_history: []

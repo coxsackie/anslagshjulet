@@ -1,0 +1,90 @@
+id: F112
+slug: ki-s-stiftelse-for-koagulationsforskning-margareta-blomback-forsknings-resebidra
+fields:
+  - medicin-halsa
+funder: kis-stiftelse-for-koagulationsforskning-margareta-blomback
+name: Forsknings-/resebidrag via KI
+subject: Koagulation
+eligibility: KI-forskare; doktorander prioriteras.
+career_level: Doktorand; disputerad
+geography: Karolinska Institutet
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: 1–3 månader
+notes: Kortare forskningsstipendium.
+dates:
+  opens_text: Ej verifierat
+  closes_text: 20 april 2027 kl. 14
+  basis: Publicerad omgång 2027
+  status: Bekräftad kommande deadline
+  opens_months: []
+  opens_precision: null
+  closes_months:
+    - 4
+  closes_precision: month
+  next_opening: null
+  next_deadline: 2027-04-20
+tags:
+  career:
+    - Doktorand
+    - Alla disputerade
+  topics:
+    - Hjärta, kärl och lunga
+  support_type: Lön / karriär / stipendium
+  funder_type: Lärosäte (lokala medel)
+  geo_level: Lokal / regional
+  profession_requirement: null
+  institutions:
+    - karolinska-institutet
+  regions: []
+status: Aktiv
+sources:
+  - K118
+source_status: Primärkälla; vissa fält återstår
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2026-12-10
+evidence:
+  - field: tags.support_type
+    old: Resa / vistelse
+    new: Lön / karriär / stipendium
+    date: 2026-12-15
+    by: human
+    quote: Stipendium i 1-3 månader till i första hand doktorand
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/karolinska-institutets-stiftelse-for-koagulationsforskning
+    note: Godkänt av Fotis 2026-12-15. Stödformen rättad efter vad källan säger att pengarna går till.
+  - field: dates.closes_text
+    old: 21 april 2026
+    new: 20 april 2027 kl. 14
+    date: 2026-12-15
+    by: human
+    quote: Sista ansökningsdag är den 20 april 2027, klockan 14.00.
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/karolinska-institutets-stiftelse-for-koagulationsforskning
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+  - field: dates.basis
+    old: Datum gäller 2026; nästa omgång måste bekräftas
+    new: Publicerad omgång 2027
+    date: 2026-12-15
+    by: human
+    quote: Sista ansökningsdag är den 20 april 2027, klockan 14.00.
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/karolinska-institutets-stiftelse-for-koagulationsforskning
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+  - field: dates.status
+    old: Senaste omgång passerad – nästa ej bekräftad
+    new: Bekräftad kommande deadline
+    date: 2026-12-15
+    by: human
+    quote: Sista ansökningsdag är den 20 april 2027, klockan 14.00.
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/karolinska-institutets-stiftelse-for-koagulationsforskning
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+  - field: dates.next_deadline
+    old: null
+    new: 2027-04-20
+    date: 2026-12-15
+    by: human
+    quote: Sista ansökningsdag är den 20 april 2027, klockan 14.00.
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/karolinska-institutets-stiftelse-for-koagulationsforskning
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+status_history:
+  - date: 2026-12-15
+    note: "Omgång 2026: stängde 21 april. Nästa omgång införd."

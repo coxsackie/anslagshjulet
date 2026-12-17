@@ -1,0 +1,50 @@
+id: F143
+slug: wilhelm-och-martina-lundgrens-vetenskapsfond-forskningsanslag
+fields:
+  - medicin-halsa
+funder: wilhelm-och-martina-lundgrens-vetenskapsfond
+name: Forskningsanslag
+subject: Bred vetenskap, inklusive medicin
+eligibility: Anknytning och karriärkrav enligt respektive anslagskategori.
+career_level: Doktorand; forskare enligt villkor
+geography: Främst Göteborgs universitet och Chalmers
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Ej verifierat i offentlig källa
+notes: Lokal stiftelse med bred ämnesrelevans.
+dates:
+  opens_text: 15 januari
+  closes_text: 7 mars
+  basis: Årlig period enligt finansiären; kontrollera årets datum
+  status: Återkommande period – ej bekräftad för nästa omgång
+  opens_months:
+    - 1
+  opens_precision: month
+  closes_months:
+    - 3
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Doktorand
+    - Alla disputerade
+  topics:
+    - Öppet ämne inom medicin och hälsa
+  support_type: Projekt / drift
+  funder_type: Privat stiftelse
+  geo_level: Lokal / regional
+  profession_requirement: null
+  institutions:
+    - goteborgs-universitet
+    - chalmers-tekniska-hogskola
+  regions: []
+status: Aktiv
+sources:
+  - K139
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2026-12-10
+evidence: []
+status_history: []

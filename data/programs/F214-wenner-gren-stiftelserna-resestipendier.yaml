@@ -1,0 +1,56 @@
+id: F214
+slug: wenner-gren-stiftelserna-resestipendier
+fields:
+  - medicin-halsa
+funder: wenner-gren-stiftelserna
+name: Resestipendier
+subject: Alla vetenskapsområden
+eligibility: Disputerad forskare enligt aktuell ålders-/karriärregel; kontrollera anvisningarna.
+career_level: Disputerad
+geography: Svensk anknytning; internationell resa
+amount: Kostnadsbaserat
+amount_type: Ej standardiserat
+duration: Kort resa
+notes: Konferenser, symposier, kurser och kortare forskningsutbyte.
+dates:
+  opens_text: Två omgångar
+  closes_text: 10 mars / 1 oktober
+  basis: Årlig period enligt finansiären; kontrollera årets datum
+  status: Återkommande period – ej bekräftad för nästa omgång
+  opens_months: []
+  opens_precision: null
+  closes_months:
+    - 3
+    - 10
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Alla disputerade
+  topics:
+    - Öppet ämne inom medicin och hälsa
+  support_type: Resa / vistelse
+  funder_type: Privat stiftelse
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K229
+  - K227
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2026-12-10
+evidence:
+  - field: tags.support_type
+    old: Nätverk / konferens
+    new: Resa / vistelse
+    date: 2026-12-15
+    by: human
+    quote: De skattefria stipendierna är avsedda som bidrag till kortare tids aktivt deltagande utomlands
+    url: https://www.swgc.org/reseanslag
+    note: Godkänt av Fotis 2026-12-15. Stödformen rättad efter vad källan säger att pengarna går till.
+status_history: []

@@ -1,0 +1,49 @@
+id: F071
+slug: strokefonden-forskningsanslag
+fields:
+  - medicin-halsa
+funder: strokefonden
+name: Forskningsanslag
+subject: Stroke; rehabilitering; sociala följder
+eligibility: Forskare/kliniker med strokerelevant projekt; läs särskilda krav.
+career_level: Doktorand; disputerad enligt villkor
+geography: Sverige
+amount: 20 000–250 000 SEK
+amount_type: Publicerat intervall
+duration: Se beslut
+notes: Belopp enligt publicerad utlysning.
+dates:
+  opens_text: 1 maj
+  closes_text: 1 september
+  basis: Datum gäller 2026; nästa omgång måste bekräftas
+  status: Återkommande period – ej bekräftad för nästa omgång
+  opens_months:
+    - 5
+  opens_precision: month
+  closes_months:
+    - 9
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Doktorand
+    - Alla disputerade
+  topics:
+    - Hjärna, nervsystem och demens
+    - Funktionsnedsättning och rehabilitering
+  support_type: Projekt / drift
+  funder_type: Insamlings- / patientorganisation
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K074
+source_status: Centrala villkor kontrollerade
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-01-16
+evidence: []
+status_history: []

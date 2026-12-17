@@ -1,0 +1,51 @@
+id: F229
+slug: demensfonden-forskningsanslag
+fields:
+  - medicin-halsa
+funder: demensfonden
+name: Forskningsanslag
+subject: Demens; prevention; omvårdnad; rehabilitering
+eligibility: Projekt som ökar kunskap om demens eller förbättrar livskvalitet; personkrav i Researchweb.
+career_level: Forskare
+geography: Sverige enligt villkor
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Finansiering 2027
+notes: 12,5 MSEK är total fondpott, inte bidrag per projekt.
+dates:
+  opens_text: 1 september
+  closes_text: 30 september 2026
+  basis: Datum gäller 2026; nästa omgång måste bekräftas
+  status: Senaste omgång passerad – nästa ej bekräftad
+  opens_months:
+    - 9
+  opens_precision: month
+  closes_months:
+    - 9
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Vårdprofession
+    - Alla disputerade
+  topics:
+    - Hjärna, nervsystem och demens
+    - Funktionsnedsättning och rehabilitering
+    - Omvårdnad och vårdvetenskap
+    - Folkhälsa, arbetsliv och välfärd
+  support_type: Projekt / drift
+  funder_type: Insamlings- / patientorganisation
+  geo_level: Nationell
+  profession_requirement: unclear
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K245
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-05-19
+evidence: []
+status_history: []

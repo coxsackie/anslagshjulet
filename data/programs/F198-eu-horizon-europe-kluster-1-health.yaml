@@ -1,0 +1,51 @@
+id: F198
+slug: eu-horizon-europe-kluster-1-health
+fields:
+  - medicin-halsa
+funder: eu-horizon-europe
+name: "Kluster 1: Health"
+subject: Prevention; sjukdomar; vårdsystem; hälsodata; teknik
+eligibility: Forskningsorganisationer, vård och företag; konsortie- och landskrav styrs av topic.
+career_level: Etablerad; senior; konsortium
+geography: EU/associerade länder + tillåtna partner
+amount: Topic-specifik projektbudget i EUR
+amount_type: Topic-budget
+duration: Vanligen flerårigt
+notes: Svensk forskare kan koordinera eller vara partner. Ingen gemensam deadline för hela Health.
+dates:
+  opens_text: Enligt arbetsprogram 2026–2027
+  closes_text: Topic-specifik; ibland två steg
+  basis: Arbetsprogram 2026–2027
+  status: Okänd / per utlysning
+  opens_months: []
+  opens_precision: null
+  closes_months: []
+  closes_precision: null
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Etablerad
+    - Senior
+    - Konsortium/organisation
+  topics:
+    - Folkhälsa, arbetsliv och välfärd
+    - Precisionsmedicin, data och AI
+    - Medicinteknik och innovation
+    - Vårdsystem och organisation
+  support_type: Projekt / drift
+  funder_type: EU / europeiskt partnerskap
+  geo_level: Europa
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K204
+  - K205
+source_status: Centrala villkor kontrollerade
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-04-23
+evidence: []
+status_history: []

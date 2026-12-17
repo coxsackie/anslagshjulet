@@ -1,0 +1,48 @@
+id: F238
+slug: vetenskapsradet-vr-forskningsinfrastruktur-av-nationellt-intresse
+fields:
+  - medicin-halsa
+funder: vetenskapsradet-vr
+name: Forskningsinfrastruktur av nationellt intresse
+subject: Forskningsinfrastruktur
+eligibility: Huvudmän för infrastrukturer inom de områden och befintliga infrastrukturer som VR angett för omgången.
+career_level: Senior; konsortium
+geography: Sverige
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Ej verifierat i offentlig källa
+notes: Endast angivna områden och befintliga infrastrukturer kan söka i denna omgång. Kontrollera VR:s utlysningstext.
+dates:
+  opens_text: 2 december 2026
+  closes_text: 16 februari 2027
+  basis: Bekräftad omgång 2026/2027
+  status: Bekräftad kommande deadline
+  opens_months:
+    - 12
+  opens_precision: month
+  closes_months:
+    - 2
+  closes_precision: month
+  next_opening: 2026-12-02
+  next_deadline: 2027-02-16
+tags:
+  career:
+    - Senior
+    - Konsortium/organisation
+  topics:
+    - Öppet ämne inom medicin och hälsa
+  support_type: Utrustning / infrastruktur
+  funder_type: Statlig finansiär
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K292
+source_status: Delvis kontrollerad
+last_checked: 2026-12-10
+checked_by: import
+next_check: 2027-01-19
+evidence: []
+status_history: []

@@ -1,0 +1,46 @@
+id: F016
+slug: formas-utforska
+fields:
+  - medicin-halsa
+funder: formas
+name: Utforska
+subject: Miljö; livsmedel; samhällsbyggande med hälsorelevans
+eligibility: Behörig forskare och svensk medelsförvaltare enligt utlysningen.
+career_level: Disputerad; etablerad
+geography: Sverige
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Varierar mellan utlysningar
+notes: Inte generell biomedicinsk finansiering.
+dates:
+  opens_text: Se årets utlysning
+  closes_text: Se årets utlysning
+  basis: 2026-utlysning identifierad
+  status: Okänd / per utlysning
+  opens_months: []
+  opens_precision: null
+  closes_months: []
+  closes_precision: null
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Etablerad
+    - Alla disputerade
+  topics:
+    - Folkhälsa, arbetsliv och välfärd
+  support_type: Projekt / drift
+  funder_type: Statlig finansiär
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K015
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-04-23
+evidence: []
+status_history: []

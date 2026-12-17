@@ -1,0 +1,49 @@
+id: F194
+slug: european-research-council-erc-advanced-grant
+fields:
+  - medicin-halsa
+funder: european-research-council-erc
+name: Advanced Grant
+subject: Alla ämnen, inklusive medicin och hälsa
+eligibility: Aktiv, ledande forskare med betydande vetenskapliga prestationer; ingen fast gräns för år efter disputation.
+career_level: Etablerad; senior
+geography: Värdinstitution i EU/associerat land
+amount: Högst 2,5 MEUR totalt; särskilt tillägg möjligt
+amount_type: Tak
+duration: 5 år
+notes: Individuell PI leder grupp; inte ett konsortiekrav.
+dates:
+  opens_text: 27 maj 2027
+  closes_text: 26 augusti 2027
+  basis: ERC-2027-ADG
+  status: Bekräftad kommande deadline
+  opens_months:
+    - 5
+  opens_precision: month
+  closes_months:
+    - 8
+  closes_precision: month
+  next_opening: 2027-05-27
+  next_deadline: 2027-08-26
+tags:
+  career:
+    - Etablerad
+    - Senior
+  topics:
+    - Öppet ämne inom medicin och hälsa
+  support_type: Lön / karriär / stipendium
+  funder_type: EU / europeiskt partnerskap
+  geo_level: Europa
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K197
+  - K197
+source_status: Centrala villkor kontrollerade
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-01-16
+evidence: []
+status_history: []

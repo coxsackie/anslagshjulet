@@ -1,0 +1,51 @@
+id: F236
+slug: cost-association-eu-open-call-cost-actions
+fields:
+  - medicin-halsa
+funder: cost-association-eu
+name: Open Call – COST Actions
+subject: Alla områden, inklusive medicin och hälsa
+eligibility: Nätverk av minst sju förslagsställare från COST-länder; minst 50 % från inkluderingsländer och minst 40 % unga forskare/innovatörer. En person får delta i ett förslag per omgång.
+career_level: Doktorand; disputerad; senior; konsortium
+geography: Europa (COST-länder)
+amount: Ca 140 000 EUR första året; i snitt 180 000 EUR/år därefter (nätverkskostnader)
+amount_type: Riktvärde
+duration: 4 år
+notes: Finansierar nätverksaktiviteter (möten, utbyten, träningsskolor), inte forskning eller löner. Bra första EU-steg för yngre forskare.
+dates:
+  opens_text: 31 juli 2026
+  closes_text: 28 oktober 2026 kl. 12
+  basis: Årlig Open Call; datum gäller 2026
+  status: Senaste omgång passerad – nästa ej bekräftad
+  opens_months:
+    - 7
+  opens_precision: month
+  closes_months:
+    - 10
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Doktorand
+    - Senior
+    - Konsortium/organisation
+    - Alla disputerade
+  topics:
+    - Öppet ämne inom medicin och hälsa
+  support_type: Nätverk / konferens
+  funder_type: EU / europeiskt partnerskap
+  geo_level: Europa
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K288
+  - K289
+source_status: Centrala villkor kontrollerade
+last_checked: 2026-12-10
+checked_by: import
+next_check: 2027-03-18
+evidence: []
+status_history: []

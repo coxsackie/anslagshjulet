@@ -1,0 +1,47 @@
+id: F208
+slug: novo-nordisk-fonden-distinguished-investigator-endocrinology-and-metabolism
+fields:
+  - medicin-halsa
+funder: novo-nordisk-fonden
+name: Distinguished Investigator – Endocrinology and Metabolism
+subject: Endokrinologi; metabolism
+eligibility: Etablerad professor/forskningsledare vid nordisk institution enligt villkoren.
+career_level: Senior; professor
+geography: Norden
+amount: Upp till 12 500 000 DKK
+amount_type: Tak
+duration: Enligt utlysning
+notes: Senior karriärfinansiering; övriga program har andra karriärfönster.
+dates:
+  opens_text: 12 november 2025
+  closes_text: 20 januari 2026
+  basis: 2026 omgång
+  status: Senaste omgång passerad – nästa ej bekräftad
+  opens_months:
+    - 11
+  opens_precision: month
+  closes_months:
+    - 1
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Senior
+  topics:
+    - Diabetes, endokrinologi och metabolism
+  support_type: Lön / karriär / stipendium
+  funder_type: Nordisk
+  geo_level: Norden
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K222
+source_status: Centrala villkor kontrollerade
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-07-19
+evidence: []
+status_history: []

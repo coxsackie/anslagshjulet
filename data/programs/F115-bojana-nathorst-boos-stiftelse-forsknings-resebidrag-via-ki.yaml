@@ -1,0 +1,108 @@
+id: F115
+slug: bojana-nathorst-boos-stiftelse-forsknings-resebidrag-via-ki
+fields:
+  - medicin-halsa
+funder: bojana-nathorst-boos-stiftelse
+name: Forsknings-/resebidrag via KI
+subject: Barnmedicinsk fortbildning
+eligibility: KI-anknuten läkare/sjuksköterska inom barnhälsa i Region Stockholm.
+career_level: Läkare; sjuksköterska; forskare
+geography: Karolinska Institutet
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Resa/utbildning
+notes: Resor/fortbildning; totalt 500 000 SEK i fondpott, inte per sökande.
+dates:
+  opens_text: 5 januari 2027
+  closes_text: 2 februari 2027 kl. 14
+  basis: Publicerad omgång 2027
+  status: Bekräftad kommande deadline
+  opens_months:
+    - 1
+  opens_precision: month
+  closes_months:
+    - 2
+  closes_precision: month
+  next_opening: 2027-01-05
+  next_deadline: 2027-02-02
+tags:
+  career:
+    - Läkare
+    - Vårdprofession
+    - Alla disputerade
+  topics:
+    - Barn och unga
+  support_type: Resa / vistelse
+  funder_type: Privat stiftelse
+  geo_level: Lokal / regional
+  profession_requirement: exclusive
+  institutions:
+    - karolinska-institutet
+  regions: []
+status: Aktiv
+sources:
+  - K121
+source_status: Primärkälla; vissa fält återstår
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2026-12-10
+evidence:
+  - field: tags.profession_requirement
+    old: unclear
+    new: exclusive
+    date: 2026-12-15
+    by: human
+    quote: Behöriga att söka medel är läkare och sjuksköterskor anställda eller anknutna till Karolinska Institutet inom barnsjukvård.
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/bojana-nathorst-boos-stiftelse-for-barnmedicinsk-fortbildning
+    note: Godkänt av Fotis 2026-12-15. Yrkeskravet kontrollerat mot källan.
+  - field: dates.opens_text
+    old: 6 januari
+    new: 5 januari 2027
+    date: 2026-12-15
+    by: human
+    quote: 5 januari – 2 februari 2027. Ansökan öppnar klockan 10.00 den 5 januari och stänger klockan 14.00 den 2 februari
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/bojana-nathorst-boos-stiftelse-for-barnmedicinsk-fortbildning
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+  - field: dates.next_opening
+    old: null
+    new: 2027-01-05
+    date: 2026-12-15
+    by: human
+    quote: 5 januari – 2 februari 2027. Ansökan öppnar klockan 10.00 den 5 januari och stänger klockan 14.00 den 2 februari
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/bojana-nathorst-boos-stiftelse-for-barnmedicinsk-fortbildning
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+  - field: dates.closes_text
+    old: 3 februari
+    new: 2 februari 2027 kl. 14
+    date: 2026-12-15
+    by: human
+    quote: 5 januari – 2 februari 2027. Ansökan öppnar klockan 10.00 den 5 januari och stänger klockan 14.00 den 2 februari
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/bojana-nathorst-boos-stiftelse-for-barnmedicinsk-fortbildning
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+  - field: dates.basis
+    old: Datum gäller 2026; nästa omgång måste bekräftas
+    new: Publicerad omgång 2027
+    date: 2026-12-15
+    by: human
+    quote: 5 januari – 2 februari 2027. Ansökan öppnar klockan 10.00 den 5 januari och stänger klockan 14.00 den 2 februari
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/bojana-nathorst-boos-stiftelse-for-barnmedicinsk-fortbildning
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+  - field: dates.status
+    old: Återkommande period – ej bekräftad för nästa omgång
+    new: Bekräftad kommande deadline
+    date: 2026-12-15
+    by: human
+    quote: 5 januari – 2 februari 2027. Ansökan öppnar klockan 10.00 den 5 januari och stänger klockan 14.00 den 2 februari
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/bojana-nathorst-boos-stiftelse-for-barnmedicinsk-fortbildning
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+  - field: dates.next_deadline
+    old: null
+    new: 2027-02-02
+    date: 2026-12-15
+    by: human
+    quote: 5 januari – 2 februari 2027. Ansökan öppnar klockan 10.00 den 5 januari och stänger klockan 14.00 den 2 februari
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/bojana-nathorst-boos-stiftelse-for-barnmedicinsk-fortbildning
+    note: Godkänt av Fotis 2026-12-15. Nästa omgång enligt finansiärens sida.
+status_history:
+  - date: 2026-12-15
+    note: "Omgång 2026: 6 januari–3 februari. Nästa omgång införd."

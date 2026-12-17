@@ -1,0 +1,48 @@
+id: F205
+slug: human-frontier-science-program-hfsp-postdoctoral-fellowships
+fields:
+  - medicin-halsa
+funder: human-frontier-science-program-hfsp
+name: Postdoctoral Fellowships
+subject: Grundläggande livsvetenskap; byte av forskningsinriktning
+eligibility: Tidig postdok med projekt och mobilitet enligt programmets regler.
+career_level: Postdok
+geography: Internationell mobilitet
+amount: Landsspecifik ersättning och tillägg
+amount_type: Landsspecifikt
+duration: 3 år
+notes: Inbjuden fullständig ansökan har separat deadline.
+dates:
+  opens_text: 12 mars 2026
+  closes_text: 5 maj 2026 (registrering/LOI enligt 2027-cykel)
+  basis: Ansökningscykel 2027
+  status: Senaste omgång passerad – nästa ej bekräftad
+  opens_months:
+    - 3
+  opens_precision: month
+  closes_months:
+    - 5
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Postdok
+  topics:
+    - Grundforskning och livsvetenskap
+  support_type: Lön / karriär / stipendium
+  funder_type: Internationell / mobilitet
+  geo_level: Internationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K217
+  - K218
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-02-01
+evidence: []
+status_history: []

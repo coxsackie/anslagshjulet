@@ -1,0 +1,48 @@
+id: F192
+slug: european-research-council-erc-starting-grant
+fields:
+  - medicin-halsa
+funder: european-research-council-erc
+name: Starting Grant
+subject: Alla ämnen, inklusive medicin och hälsa
+eligibility: "2027: doktorsexamen högst 10 år före 1 januari 2027; dokumenterade förlängningar kan medges."
+career_level: Tidig självständig forskare
+geography: Värdinstitution i EU/associerat land
+amount: Högst 1,5 MEUR totalt; särskilt tillägg möjligt
+amount_type: Tak
+duration: 5 år
+notes: 2027 års karriärfönster ersätter äldre 2–7-årsregel. Finansierar PI och forskargrupp.
+dates:
+  opens_text: 22 juli 2026
+  closes_text: 14 oktober 2026
+  basis: ERC-2027-STG
+  status: Senaste omgång passerad – nästa ej bekräftad
+  opens_months:
+    - 7
+  opens_precision: month
+  closes_months:
+    - 10
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Tidig forskare
+  topics:
+    - Öppet ämne inom medicin och hälsa
+  support_type: Lön / karriär / stipendium
+  funder_type: EU / europeiskt partnerskap
+  geo_level: Europa
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K194
+  - K195
+source_status: Centrala villkor kontrollerade
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-03-18
+evidence: []
+status_history: []

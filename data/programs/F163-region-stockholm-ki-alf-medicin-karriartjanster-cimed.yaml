@@ -1,0 +1,84 @@
+id: F163
+slug: region-stockholm-ki-alf-medicin-karriartjanster-cimed
+fields:
+  - medicin-halsa
+funder: region-stockholm-ki
+name: ALF Medicin; karriärtjänster; CIMED
+subject: Klinisk forskning; vård; hälsa
+eligibility: Anställning/anknytning enligt varje stödforms regler.
+career_level: Doktorand; disputerad enligt stödform
+geography: Stockholm; KI; universitetssjukvård
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Varierar mellan utlysningar
+notes: Historiska datum; använd inte som 2027-deadlines.
+dates:
+  opens_text: ALF januari; karriär januari; CIMED januari
+  closes_text: "2025: ALF 13 februari; karriär 13 mars"
+  basis: Verifierad kalender 2025 för finansiering 2026
+  status: Återkommande period – ej bekräftad för nästa omgång
+  opens_months: &a1 []
+  opens_precision: null
+  closes_months: &a2 []
+  closes_precision: null
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Doktorand
+    - Alla disputerade
+  topics:
+    - Öppet ämne inom medicin och hälsa
+    - Klinisk forskning och behandlingsstudier
+  support_type: Lön / karriär / stipendium
+  funder_type: Region / ALF
+  geo_level: Regional
+  profession_requirement: null
+  institutions:
+    - karolinska-institutet
+  regions:
+    - stockholm
+status: Aktiv
+sources:
+  - K162
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2026-12-10
+evidence:
+  - field: dates.opens_months
+    old:
+      - 1
+    new: *a1
+    date: 2026-12-15
+    by: human
+    quote: Här finns ansökningsperioder för utlysningar inför 2026.
+    url: https://www.regionstockholm.se/forskning-innovation/forskning/ansok-om-forskningsmedel/ansokningstider/
+    note: Godkänt av Fotis 2026-12-15. Datumen är från 2025 och ska inte användas framåt.
+  - field: dates.opens_precision
+    old: month
+    new: null
+    date: 2026-12-15
+    by: human
+    quote: Här finns ansökningsperioder för utlysningar inför 2026.
+    url: https://www.regionstockholm.se/forskning-innovation/forskning/ansok-om-forskningsmedel/ansokningstider/
+    note: Godkänt av Fotis 2026-12-15. Datumen är från 2025 och ska inte användas framåt.
+  - field: dates.closes_months
+    old:
+      - 2
+      - 3
+    new: *a2
+    date: 2026-12-15
+    by: human
+    quote: Här finns ansökningsperioder för utlysningar inför 2026.
+    url: https://www.regionstockholm.se/forskning-innovation/forskning/ansok-om-forskningsmedel/ansokningstider/
+    note: Godkänt av Fotis 2026-12-15. Datumen är från 2025 och ska inte användas framåt.
+  - field: dates.closes_precision
+    old: month
+    new: null
+    date: 2026-12-15
+    by: human
+    quote: Här finns ansökningsperioder för utlysningar inför 2026.
+    url: https://www.regionstockholm.se/forskning-innovation/forskning/ansok-om-forskningsmedel/ansokningstider/
+    note: Godkänt av Fotis 2026-12-15. Datumen är från 2025 och ska inte användas framåt.
+status_history: []

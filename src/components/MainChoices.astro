@@ -1,0 +1,37 @@
+---
+import { feedChoices } from '../lib/feeds.ts';
+import { topicGroups } from '../lib/listing.ts';
+import type { Vocabulary } from '../lib/vocabulary.ts';
+import Choices from './Choices.astro';
+
+/**
+ * De fyra valen på startsidan och i årshjulet. Student saknas här men finns i filtret på listan.
+ * single = ett val per fråga, som på prenumerationssidan där varje kombination har ett eget flöde.
+ */
+interface Props { vocabulary: Vocabulary; single?: boolean }
+const { vocabulary, single = false } = Astro.props;
+const { steg, yrke, niva } = feedChoices(vocabulary);
+const all = { value: '', label: 'Visa alla' };
+const many = single ? 'radio' : 'checkbox';
+const maybeAll = single ? [all] : [];
+---
+<Choices legend="Jag är …" name="steg" options={[...maybeAll, ...steg]} type={many} pill />
+<Choices legend="… och arbetar kliniskt som" name="yrke" options={[all, ...yrke]} type="radio" pill />
+<Choices legend="Visa anslag som är …" name="niva" options={[...maybeAll, ...niva]} type={many} pill />
+<div class="row">
+  <div class="field">
+    <label for="amne">Jag forskar om …</label>
+    <select id="amne" name="amne">
+      <option value="">Alla områden</option>
+      {topicGroups(vocabulary).map((g) => <optgroup label={g.label}>{g.options.map((o) => <option value={o.value}>{o.label}</option>)}</optgroup>)}
+    </select>
+  </div>
+  <slot />
+</div>
+
+<style>
+  .row { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px; }
+  .field { display: flex; flex-direction: column; gap: 8px; flex: 1 1 260px; min-width: 0; max-width: 420px; }
+  label { font-weight: 600; font-size: 0.9375rem; }
+  select { width: 100%; min-height: 48px; padding: 0 12px; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); color: var(--text); font: inherit; }
+</style>

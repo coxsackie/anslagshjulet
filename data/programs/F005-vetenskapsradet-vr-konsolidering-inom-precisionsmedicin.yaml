@@ -1,0 +1,47 @@
+id: F005
+slug: vetenskapsradet-vr-konsolidering-inom-precisionsmedicin
+fields:
+  - medicin-halsa
+funder: vetenskapsradet-vr
+name: Konsolidering inom precisionsmedicin
+subject: Precisionsmedicin
+eligibility: Mer än 7 och högst 12 år efter disputation enligt utlysningen.
+career_level: Disputerad 7–12 år
+geography: Sverige
+amount: 2 000 000 SEK/år
+amount_type: Schablon
+duration: 5 år
+notes: Särskild temautlysning; inte en generell årlig konsolideringsutlysning.
+dates:
+  opens_text: 11 februari
+  closes_text: 17 mars
+  basis: Datum gäller 2026; nästa omgång måste bekräftas
+  status: Återkommande period – ej bekräftad för nästa omgång
+  opens_months:
+    - 2
+  opens_precision: month
+  closes_months:
+    - 3
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Etablerad
+  topics:
+    - Precisionsmedicin, data och AI
+  support_type: Projekt / drift
+  funder_type: Statlig finansiär
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K004
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-01-04
+evidence: []
+status_history: []

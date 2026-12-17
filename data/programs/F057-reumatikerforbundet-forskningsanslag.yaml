@@ -1,0 +1,57 @@
+id: F057
+slug: reumatikerforbundet-forskningsanslag
+fields:
+  - medicin-halsa
+funder: reumatikerforbundet
+name: Forskningsanslag
+subject: Reumatiska sjukdomar
+eligibility: Vetenskaplig och patientrelevant reumatologisk forskning; se fullständiga kriterier.
+career_level: Disputerad; forskargrupp
+geography: Sverige
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Varierar mellan utlysningar
+notes: Belopp och karriärkrav behöver kontrolleras i Researchweb.
+dates:
+  opens_text: 26 juni
+  closes_text: 30 september
+  basis: Datum gäller 2026; nästa omgång måste bekräftas
+  status: Återkommande period – ej bekräftad för nästa omgång
+  opens_months:
+    - 6
+  opens_precision: month
+  closes_months:
+    - 9
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Etablerad
+    - Alla disputerade
+  topics:
+    - Rörelseorgan, reumatologi och hud
+  support_type: Projekt / drift
+  funder_type: Insamlings- / patientorganisation
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K056
+  - K057
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-02-16
+evidence:
+  - field: tags.support_type
+    old: Lön / karriär / stipendium
+    new: Projekt / drift
+    date: 2026-12-15
+    by: human
+    quote: Vi beviljar anslag till forskning som bidrar till att
+    url: https://reumatiker.se/forskning/for-forskare/sok-forskningsmedel
+    note: Godkänt av Fotis 2026-12-15. Stödformen rättad efter vad källan säger att pengarna går till.
+status_history: []

@@ -1,0 +1,46 @@
+id: F003
+slug: vetenskapsradet-vr-internationell-postdok-medicin-och-halsa
+fields:
+  - medicin-halsa
+funder: vetenskapsradet-vr
+name: Internationell postdok medicin och hälsa
+subject: Medicin och hälsa
+eligibility: Nydisputerad forskare med svensk medelsförvaltare; examensdatum och mobilitetsvillkor enligt aktuell omgång.
+career_level: Postdok
+geography: Svensk förvaltare; utlandsvistelse
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: 18–36 månader
+notes: Utlandsperiod och återvändande regleras i utlysningen.
+dates:
+  opens_text: Vår och höst
+  closes_text: Se respektive omgång
+  basis: Två separata utlysningar; datum varierar
+  status: Okänd / per utlysning
+  opens_months:
+    - 3
+  opens_precision: season
+  closes_months: []
+  closes_precision: null
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Postdok
+  topics:
+    - Öppet ämne inom medicin och hälsa
+  support_type: Lön / karriär / stipendium
+  funder_type: Statlig finansiär
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K003
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-02-01
+evidence: []
+status_history: []

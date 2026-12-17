@@ -1,0 +1,50 @@
+id: F001
+slug: vetenskapsradet-vr-projektbidrag-medicin-och-halsa
+fields:
+  - medicin-halsa
+funder: vetenskapsradet-vr
+name: Projektbidrag medicin och hälsa
+subject: Medicin; hälsa; odontologi; vårdvetenskap
+eligibility: Disputerad projektledare med godkänd svensk medelsförvaltare.
+career_level: Disputerad; etablerad
+geography: Sverige
+amount: 400 000–2 500 000 SEK/år
+amount_type: Sökintervall
+duration: 1–5 år
+notes: Tillåtet sökintervall, inte genomsnittligt beviljat bidrag.
+dates:
+  opens_text: 11 februari
+  closes_text: 17 mars
+  basis: Datum gäller 2026; nästa omgång måste bekräftas
+  status: Återkommande period – ej bekräftad för nästa omgång
+  opens_months:
+    - 2
+  opens_precision: month
+  closes_months:
+    - 3
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Etablerad
+    - Alla disputerade
+  topics:
+    - Öppet ämne inom medicin och hälsa
+    - Omvårdnad och vårdvetenskap
+    - Odontologi
+  support_type: Projekt / drift
+  funder_type: Statlig finansiär
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K001
+source_status: Centrala villkor kontrollerade
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-01-04
+evidence: []
+status_history: []

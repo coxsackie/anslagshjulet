@@ -1,0 +1,48 @@
+id: F213
+slug: wenner-gren-stiftelserna-sabbats-och-gastforskarstipendier
+fields:
+  - medicin-halsa
+funder: wenner-gren-stiftelserna
+name: Sabbats- och gästforskarstipendier
+subject: Alla vetenskapsområden
+eligibility: Senior forskare eller svensk värd för inkommande forskare enligt kategori.
+career_level: Etablerad; senior
+geography: Utbyte Sverige–utland
+amount: Varierar mellan utlysningar
+amount_type: Ej standardiserat
+duration: Kortare vistelse
+notes: Sabbat och gästforskning har olika sökande.
+dates:
+  opens_text: Två omgångar
+  closes_text: 10 mars / 1 oktober
+  basis: Årlig period enligt finansiären; kontrollera årets datum
+  status: Återkommande period – ej bekräftad för nästa omgång
+  opens_months: []
+  opens_precision: null
+  closes_months:
+    - 3
+    - 10
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Etablerad
+    - Senior
+  topics:
+    - Öppet ämne inom medicin och hälsa
+  support_type: Resa / vistelse
+  funder_type: Privat stiftelse
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K227
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2026-12-10
+evidence: []
+status_history: []

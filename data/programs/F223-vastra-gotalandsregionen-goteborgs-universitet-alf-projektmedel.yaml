@@ -1,0 +1,60 @@
+id: F223
+slug: vastra-gotalandsregionen-goteborgs-universitet-alf-projektmedel
+fields:
+  - medicin-halsa
+funder: vastra-gotalandsregionen-goteborgs-universitet
+name: ALF-projektmedel
+subject: Klinisk forskning
+eligibility: Huvudutlysning vart tredje år; 2026 kompletterande omgång för vissa nytillkomna/tidigare avslagna sökande.
+career_level: Docent; professor; senior
+geography: VGR / Sahlgrenska; vissa Hallandsanknytningar
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: 2027 i kompletterande omgång
+notes: Krav på minst 50 % anställning och kliniskt anknuten medsökande kan gälla.
+dates:
+  opens_text: 1 april
+  closes_text: 1 juni 2026
+  basis: Datum gäller 2026; nästa omgång måste bekräftas
+  status: Senaste omgång passerad – nästa ej bekräftad
+  opens_months:
+    - 4
+  opens_precision: month
+  closes_months:
+    - 6
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Senior
+  topics: &a1
+    - Klinisk forskning och behandlingsstudier
+    - Öppet ämne inom medicin och hälsa
+  support_type: Projekt / drift
+  funder_type: Region / ALF
+  geo_level: Regional
+  profession_requirement: null
+  institutions:
+    - goteborgs-universitet
+  regions:
+    - vastra-gotaland
+status: Aktiv
+sources:
+  - K239
+  - K238
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2026-12-17
+evidence:
+  - field: tags.topics
+    old:
+      - Klinisk forskning och behandlingsstudier
+    new: *a1
+    date: 2026-12-15
+    by: human
+    quote: ALF-projektmedel utlyses vart tredje år med mindre uppföljande utlysningar för nytillkomna sökande årligen.
+    url: https://www.vgregion.se/halsa-och-vard/vardgivarwebben/utveckling-och-forskning/fouui/nyhetshallare/kommande-utlysningar-av-alf-medel-varen-2026/
+    note: "Godkänt av Fotis 2026-12-15. Ämnestagg tillagd: källan begränsar inte ämnet inom medicin."
+status_history: []

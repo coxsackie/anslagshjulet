@@ -1,0 +1,56 @@
+id: F118
+slug: ki-s-stiftelsemedel-for-reumatologiforskning-forsknings-resebidrag-via-ki
+fields:
+  - medicin-halsa
+funder: kis-stiftelsemedel-for-reumatologiforskning
+name: Forsknings-/resebidrag via KI
+subject: Reumatologi
+eligibility: KI-anknuten; högst 7 år efter disputation, vissa avdrag högst 2 år.
+career_level: Disputerad högst 7 år
+geography: Karolinska Institutet
+amount: 130 000–200 000 SEK
+amount_type: Publicerat normalintervall
+duration: Enligt beslut
+notes: Gemensam utlysning omfattar bland annat Gösta och Karin Wahman samt Alfhild Aquilins och Karl Bensens minne.
+dates:
+  opens_text: 29 september
+  closes_text: 13 oktober
+  basis: Datum gäller 2026; nästa omgång måste bekräftas
+  status: Återkommande period – ej bekräftad för nästa omgång
+  opens_months:
+    - 9
+  opens_precision: month
+  closes_months:
+    - 10
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Tidig forskare
+  topics:
+    - Rörelseorgan, reumatologi och hud
+  support_type: Projekt / drift
+  funder_type: Lärosäte (lokala medel)
+  geo_level: Lokal / regional
+  profession_requirement: null
+  institutions:
+    - karolinska-institutet
+  regions: []
+status: Aktiv
+sources:
+  - K124
+source_status: Centrala villkor kontrollerade
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-05-19
+evidence:
+  - field: tags.support_type
+    old: Resa / vistelse
+    new: Projekt / drift
+    date: 2026-12-15
+    by: human
+    quote: Stiftelserna har som ändamål att stödja forskningen kring reumatologi vid Karolinska Institutet.
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/karolinska-institutets-stiftelsemedel-for-reumatologiforskning
+    note: Godkänt av Fotis 2026-12-15. Stödformen rättad efter vad källan säger att pengarna går till.
+status_history: []

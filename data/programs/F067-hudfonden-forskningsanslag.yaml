@@ -1,0 +1,54 @@
+id: F067
+slug: hudfonden-forskningsanslag
+fields:
+  - medicin-halsa
+funder: hudfonden
+name: Forskningsanslag
+subject: Dermatologi; venereologi
+eligibility: Disputerad och anställd/anknuten vid dermatovenereologisk universitetsenhet.
+career_level: Disputerad
+geography: Svensk universitetssjukvård
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: 1–3 år
+notes: Resor och metodutveckling kan ha särskilda former.
+dates:
+  opens_text: Se utlysningen
+  closes_text: Se utlysningen
+  basis: Ej verifierad period
+  status: Okänd / per utlysning
+  opens_months: []
+  opens_precision: null
+  closes_months: []
+  closes_precision: null
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Alla disputerade
+  topics:
+    - Rörelseorgan, reumatologi och hud
+  support_type: Projekt / drift
+  funder_type: Insamlings- / patientorganisation
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K069
+  - K070
+source_status: Primärkälla; vissa fält återstår
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-04-23
+evidence:
+  - field: tags.support_type
+    old: Resa / vistelse
+    new: Projekt / drift
+    date: 2026-12-15
+    by: human
+    quote: Du kan ansöka om stöd till forskningsprojekt för en, två eller tre år i taget.
+    url: https://hudfonden.se/forskning/for-forskare/
+    note: Godkänt av Fotis 2026-12-15. Stödformen rättad efter vad källan säger att pengarna går till.
+status_history: []

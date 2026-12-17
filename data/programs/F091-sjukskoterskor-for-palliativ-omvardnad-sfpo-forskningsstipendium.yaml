@@ -1,0 +1,47 @@
+id: F091
+slug: sjukskoterskor-for-palliativ-omvardnad-sfpo-forskningsstipendium
+fields:
+  - medicin-halsa
+funder: sjukskoterskor-for-palliativ-omvardnad-sfpo
+name: Forskningsstipendium
+subject: Palliativ omvårdnad
+eligibility: Medlemskap i SFPO i minst ett år och forskning inom palliativ vård.
+career_level: Doktorand; forskare
+geography: Sverige
+amount: 20 000 SEK
+amount_type: Fast belopp
+duration: Engångsstipendium
+notes: Resultatredovisning och presentation för föreningen krävs.
+dates:
+  opens_text: Se föreningens besked
+  closes_text: Se föreningens besked
+  basis: Publicerade anvisningar; datum ej verifierat
+  status: Okänd / per utlysning
+  opens_months: []
+  opens_precision: null
+  closes_months: []
+  closes_precision: null
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Doktorand
+    - Vårdprofession
+    - Alla disputerade
+  topics:
+    - Omvårdnad och vårdvetenskap
+  support_type: Lön / karriär / stipendium
+  funder_type: Akademi / yrkesförening
+  geo_level: Nationell
+  profession_requirement: unclear
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K097
+source_status: Centrala villkor kontrollerade
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-04-23
+evidence: []
+status_history: []

@@ -1,0 +1,47 @@
+id: F212
+slug: wenner-gren-stiftelserna-utlandsk-postdoktor-i-sverige
+fields:
+  - medicin-halsa
+funder: wenner-gren-stiftelserna
+name: Utländsk postdoktor i Sverige
+subject: Alla vetenskapsområden
+eligibility: Svensk värdforskare söker för utländsk postdoktor enligt programreglerna.
+career_level: Postdok; svensk värd söker
+geography: Sverige; inkommande forskare
+amount: Schablon enligt aktuella anvisningar
+amount_type: Ej standardiserat
+duration: 3–12 månader; förlängning kan vara möjlig
+notes: Skilj inkommande postdoktor från Wenner-Gren Fellows utomlands.
+dates:
+  opens_text: Se årets öppning
+  closes_text: 1 oktober
+  basis: Årlig deadline enligt stiftelsen
+  status: Återkommande period – ej bekräftad för nästa omgång
+  opens_months: []
+  opens_precision: null
+  closes_months:
+    - 10
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Postdok
+  topics:
+    - Öppet ämne inom medicin och hälsa
+  support_type: Lön / karriär / stipendium
+  funder_type: Privat stiftelse
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K228
+  - K227
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-03-18
+evidence: []
+status_history: []

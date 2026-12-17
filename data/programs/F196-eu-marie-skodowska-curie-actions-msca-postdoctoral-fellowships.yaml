@@ -1,0 +1,48 @@
+id: F196
+slug: eu-marie-skodowska-curie-actions-msca-postdoctoral-fellowships
+fields:
+  - medicin-halsa
+funder: eu-marie-sklodowska-curie-actions-msca
+name: Postdoctoral Fellowships
+subject: Alla forskningsämnen
+eligibility: Doktorsexamen och normalt högst 8 års forskningserfarenhet efter examen; mobilitetsregler gäller.
+career_level: Postdok
+geography: Europeisk eller global mobilitet
+amount: EU-enhetskostnader för lön, mobilitet, ev. familj och projekt; landsjustering
+amount_type: Enhetskostnader
+duration: 12–24 månader; globalt 24–36 månader
+notes: Ansökan görs med värdinstitution. EU-schablonen är inte nettolön.
+dates:
+  opens_text: 9 april 2026; nästa 7 april 2027
+  closes_text: 9 september 2026; 2027 deadline kontrolleras
+  basis: 2026 omgång + annonserad öppning 2027
+  status: Senaste omgång passerad – nästa ej bekräftad
+  opens_months:
+    - 4
+  opens_precision: month
+  closes_months:
+    - 9
+  closes_precision: month
+  next_opening: 2027-04-07
+  next_deadline: null
+tags:
+  career:
+    - Postdok
+  topics:
+    - Öppet ämne inom medicin och hälsa
+  support_type: Lön / karriär / stipendium
+  funder_type: EU / europeiskt partnerskap
+  geo_level: Europa
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K199
+  - K200
+source_status: Primärkälla; vissa fält återstår
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2026-12-17
+evidence: []
+status_history: []

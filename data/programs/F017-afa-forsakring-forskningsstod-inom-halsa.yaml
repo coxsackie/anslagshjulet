@@ -1,0 +1,50 @@
+id: F017
+slug: afa-forsakring-forskningsstod-inom-halsa
+fields:
+  - medicin-halsa
+funder: afa-forsakring
+name: Forskningsstöd inom hälsa
+subject: Arbetsmiljö; hälsa; rehabilitering; försäkringsrelevans
+eligibility: Disputation är inte ett generellt krav; ansökan måste ligga inom forskningsstrategin.
+career_level: Doktorand; disputerad; etablerad
+geography: Sverige
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: 1–5 år; ofta 3 år
+notes: Projektbudget bedöms individuellt.
+dates:
+  opens_text: 23 mars
+  closes_text: 19 maj
+  basis: Datum gäller 2026; nästa omgång måste bekräftas
+  status: Återkommande period – ej bekräftad för nästa omgång
+  opens_months:
+    - 3
+  opens_precision: month
+  closes_months:
+    - 5
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Doktorand
+    - Etablerad
+    - Alla disputerade
+  topics:
+    - Funktionsnedsättning och rehabilitering
+    - Folkhälsa, arbetsliv och välfärd
+  support_type: Projekt / drift
+  funder_type: Försäkringsbolag (kollektivavtal)
+  geo_level: Nationell
+  profession_requirement: null
+  institutions: []
+  regions: []
+status: Aktiv
+sources:
+  - K016
+source_status: Primärkälla; vissa fält återstår
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-02-01
+evidence: []
+status_history: []

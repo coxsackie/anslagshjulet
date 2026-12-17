@@ -1,0 +1,49 @@
+id: F189
+slug: region-blekinge-fou-medel
+fields:
+  - medicin-halsa
+funder: region-blekinge
+name: FoU-medel
+subject: Klinisk forskning; vård; hälsa
+eligibility: Anställd i regionen eller inom Hälsoval enligt anvisningarna.
+career_level: Doktorand; disputerad enligt stödform
+geography: Blekinge
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Varierar mellan utlysningar
+notes: 2,5 MSEK är regional totalbudget 2026, inte belopp per projekt.
+dates:
+  opens_text: Årsutlysning i september
+  closes_text: Se årets datum
+  basis: Årlig höstomgång; mindre stöd löpande
+  status: Okänd / per utlysning
+  opens_months:
+    - 9
+  opens_precision: month
+  closes_months: []
+  closes_precision: null
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Doktorand
+    - Alla disputerade
+  topics:
+    - Öppet ämne inom medicin och hälsa
+    - Klinisk forskning och behandlingsstudier
+  support_type: Projekt / drift
+  funder_type: Region / ALF
+  geo_level: Regional
+  profession_requirement: null
+  institutions: []
+  regions:
+    - blekinge
+status: Aktiv
+sources:
+  - K191
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-05-19
+evidence: []
+status_history: []

@@ -1,0 +1,57 @@
+id: F158
+slug: rodakorshemmets-stiftelsefond-for-studier-och-studieresor-studie-och-resestipend
+fields:
+  - medicin-halsa
+funder: rodakorshemmets-stiftelsefond-for-studier-och-studieresor
+name: Studie- och resestipendium
+subject: Omvårdnad; vidareutbildning
+eligibility: Sjuksköterska med angiven utbildningsanknytning.
+career_level: Sjuksköterska; möjlig forskaranknytning
+geography: Utbildad vid Röda Korsets sjuksköterskeskola/högskola
+amount: Ej verifierat i offentlig källa
+amount_type: Ej standardiserat
+duration: Studier/resa
+notes: Kontrollera uttryckligen att planerad forskningsvistelse omfattas; inte ett generellt projektanslag.
+dates:
+  opens_text: 1 oktober
+  closes_text: 31 oktober
+  basis: Datum gäller 2026; nästa omgång måste bekräftas
+  status: Återkommande period – ej bekräftad för nästa omgång
+  opens_months:
+    - 10
+  opens_precision: month
+  closes_months:
+    - 10
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Vårdprofession
+    - Alla disputerade
+  topics:
+    - Omvårdnad och vårdvetenskap
+  support_type: Resa / vistelse
+  funder_type: Privat stiftelse
+  geo_level: Nationell
+  profession_requirement: exclusive
+  institutions:
+    - roda-korsets-hogskola
+  regions: []
+status: Aktiv
+sources:
+  - K156
+source_status: Delvis kontrollerad
+last_checked: 2026-10-23
+checked_by: import
+next_check: 2027-06-18
+evidence:
+  - field: tags.profession_requirement
+    old: unclear
+    new: exclusive
+    date: 2026-12-15
+    by: human
+    quote: Bidrag för studier och studieresor för sjuksköterskor utbildade vid Röda Korsets sjuksköterskeskola
+    url: https://www.rkh.se/aktuellt/ansok-om-stipendier-som-student-och-utexaminerad-sjukskoterska-fran-roda-korsets-hogskola/
+    note: Godkänt av Fotis 2026-12-15. Yrkeskravet kontrollerat mot källan.
+status_history: []

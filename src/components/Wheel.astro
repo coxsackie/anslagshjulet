@@ -50,9 +50,9 @@ const now = dayPosition(today);
     {drawn.map((ring) => (
       <g class={ring.id} stroke-width={stroke.toFixed(2)}>
         {ring.paths.map((p) => (
-          <g data-id={p.row.program.id}>
-            <title>{`${p.row.funder}: ${p.row.program.name} (${scheduleText(p.row.schedule)})`}</title>
+          <g data-id={p.row.program.id} data-funder={p.row.funder} data-name={p.row.program.name} data-when={scheduleText(p.row.schedule)}>
             {p.arcs.map((a) => <path class={a.confirmed ? 'confirmed' : 'usual'} d={arc(p.radius, a)} />)}
+            {p.arcs.map((a) => <path class="hit" d={arc(p.radius, a)} />)}
           </g>
         ))}
       </g>
@@ -65,7 +65,49 @@ const now = dayPosition(today);
     <strong data-soon>{soon}</strong>
     <span>program stänger inom {soonDays} dagar</span>
   </div>
+  <div class="tip" hidden aria-hidden="true"><span class="funder"></span><strong class="name"></strong><span class="when"></span></div>
 </div>
+
+<script>
+  for (const wheel of document.querySelectorAll<HTMLElement>('.wheel')) {
+    const svg = wheel.querySelector('svg')!;
+    const tip = wheel.querySelector<HTMLElement>('.tip')!;
+    let hot: SVGGElement | null = null;
+
+    const place = (e: PointerEvent) => {
+      const box = wheel.getBoundingClientRect();
+      const x = e.clientX - box.left;
+      const y = e.clientY - box.top;
+      tip.style.left = `${x}px`;
+      tip.style.top = `${y}px`;
+      tip.classList.toggle('left', x > box.width / 2);
+    };
+    const clear = () => {
+      hot?.classList.remove('hot');
+      hot = null;
+      svg.classList.remove('hovering');
+      tip.hidden = true;
+    };
+
+    svg.addEventListener('pointerover', (e) => {
+      const g = (e.target as Element).closest<SVGGElement>('[data-id]');
+      if (!g) return clear();
+      if (g !== hot) {
+        hot?.classList.remove('hot');
+        hot = g;
+        g.classList.add('hot');
+        svg.classList.add('hovering');
+        tip.querySelector('.funder')!.textContent = g.dataset.funder ?? '';
+        tip.querySelector('.name')!.textContent = g.dataset.name ?? '';
+        tip.querySelector('.when')!.textContent = g.dataset.when ?? '';
+        tip.hidden = false;
+      }
+      place(e);
+    });
+    svg.addEventListener('pointermove', (e) => { if (hot) place(e); });
+    svg.addEventListener('pointerleave', clear);
+  }
+</script>
 
 <style>
   .wheel { position: relative; width: 100%; max-width: 560px; }
@@ -82,6 +124,13 @@ const now = dayPosition(today);
   .dot { fill: var(--text); }
   [data-id] { transition: opacity 0.2s; }
   [data-id].off { opacity: 0.13; }
+  .hit { stroke: transparent; stroke-width: 14px; pointer-events: stroke; cursor: default; }
+  .hovering [data-id]:not(.hot) { opacity: 0.2; }
+  .tip { position: absolute; z-index: 2; display: flex; flex-direction: column; gap: 2px; max-width: 260px; padding: 8px 12px; transform: translate(12px, calc(-100% - 12px)); border: 1px solid var(--border); border-radius: 10px; background: var(--surface); pointer-events: none; font-size: 0.875rem; line-height: 1.3; }
+  .tip.left { transform: translate(calc(-100% - 12px), calc(-100% - 12px)); }
+  .tip[hidden] { display: none; }
+  .tip .funder, .tip .when { font-family: var(--font-mono); font-size: 0.75rem; color: var(--text-muted); }
+  .tip .funder { text-transform: uppercase; }
   .middle { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; pointer-events: none; font-size: 0.8125rem; line-height: 1.3; color: var(--text-secondary); }
   .middle span { max-width: 118px; }
   .middle .date { font-family: var(--font-mono); font-size: 0.75rem; text-transform: uppercase; color: var(--text-muted); }

@@ -66,7 +66,7 @@ const items = JSON.stringify(rows).replace(/</g, '\\u003c');
         <div><dt>Google Kalender</dt><dd>Kopiera adressen. I Google Kalender på datorn: plustecknet vid <em>Andra kalendrar</em>, sedan <em>Från webbadress</em>. Google hämtar inte påminnelserna, så lägg till egna i kalenderns inställningar.</dd></div>
         <div><dt>Outlook</dt><dd>Kopiera adressen. I Outlook på webben: <em>Lägg till kalender</em>, sedan <em>Prenumerera från webben</em>.</dd></div>
       </dl>
-      <p>Hämtar du kalendern som fil uppdateras den inte. Menyernas namn kan ändras av tillverkarna.</p>
+      <p>Hämtar du kalendern som fil uppdateras den inte. Lägg den då i en ny, tom kalender, så blandas händelserna inte med dina egna och du kan ta bort alla på en gång. Menyernas namn kan ändras av tillverkarna.</p>
     </div>
   </section>
 
@@ -165,7 +165,7 @@ const items = JSON.stringify(rows).replace(/</g, '\\u003c');
   #chosen { font-weight: 600; }
   .number { font-size: 1.125rem; }
   .number strong { font-family: var(--font-heading); font-size: 2.75rem; line-height: 1; }
-  .many { margin-top: 8px; padding: 10px 12px; border-left: 4px solid var(--urgent); background: var(--section); font-size: 0.9375rem; }
+  .many { margin-top: 8px; padding: 10px 12px; background: var(--section); font-size: 0.9375rem; }
   #anyway { min-height: 44px; padding: 0 16px; border: 1px solid var(--text); border-radius: 10px; background: none; color: var(--text); font: inherit; cursor: pointer; }
   .help { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 40px 56px; padding-block: 56px 64px; }
   .help p { max-width: 560px; margin-top: 16px; font-size: 0.9375rem; color: var(--text-secondary); }

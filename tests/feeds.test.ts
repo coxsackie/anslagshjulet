@@ -5,7 +5,7 @@ import { eventsOf, monthsBefore } from '../src/lib/events.ts';
 import { allFeeds, feedChoices } from '../src/lib/feeds.ts';
 import { feedName, feedQuery } from '../src/lib/form.ts';
 import { icsCalendar, icsEvent } from '../src/lib/ics.ts';
-import { changesOf, rssItem } from '../src/lib/rss.ts';
+import { changesOf, rssFeed, rssItem } from '../src/lib/rss.ts';
 import type { Program } from '../src/lib/schema.ts';
 import { loadVocabulary } from '../src/lib/vocabulary.ts';
 
@@ -151,5 +151,9 @@ describe('RSS', () => {
     expect(first.title).toMatch(/^Nytt program: /);
     expect(first.lines).toEqual(['Belopp: A & B <c>']);
     expect(rssItem(first, 'https://x.se')).toContain('A &amp;amp; B &amp;lt;c&amp;gt;');
+  });
+  it('flödet pekar på stilmallen direkt efter XML-raden', () => {
+    const feed = rssFeed({ name: 'A', home: 'https://x.se/', self: 'https://x.se/rss/a.xml', style: '/rss/stil.css', items: [] });
+    expect(feed.split('\n').slice(0, 2)).toEqual(['<?xml version="1.0" encoding="UTF-8"?>', '<?xml-stylesheet type="text/css" href="/rss/stil.css"?>']);
   });
 });

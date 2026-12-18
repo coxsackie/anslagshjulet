@@ -75,7 +75,10 @@ const menu = [{ href: `${base}/program`, label: 'Alla program' }, { href: `${bas
           <a href={`${base}/tyck-till`}>Tyck till</a>
           <a href={`${base}/integritet`}>Integritet</a>
         </nav>
-        <p>Ett projekt av Fotios Papadopoulos<br />Data <a href="https://creativecommons.org/licenses/by/4.0/deed.sv" rel="license noopener">CC BY 4.0</a></p>
+        <div class="about">
+          <p>Ett projekt av Fotios Papadopoulos<br />Data <a href="https://creativecommons.org/licenses/by/4.0/deed.sv" rel="license noopener">CC BY 4.0</a></p>
+          <p>Nyfiken på hur stor chansen är att få bidrag från de stora finansiärerna? Se <a href="https://coxsackie.github.io/grant-rates-sweden-site/">beviljandegraden hos VR, Forte, Formas och Vinnova</a>.</p>
+        </div>
       </div>
     </footer>
     {/* Räknar sidvisningen i GoatCounter. Skickar sidans adress utan besökarens filterval och läser eller sparar inget i webbläsaren. */}
@@ -114,4 +117,5 @@ const menu = [{ href: `${base}/program`, label: 'Alla program' }, { href: `${bas
   footer nav a { padding-block: 5px; }
   footer a:hover { color: var(--surface); }
   .disclaimer { flex: 1 1 420px; max-width: 640px; }
+  .about { display: flex; flex-direction: column; gap: 16px; max-width: 300px; }
 </style>

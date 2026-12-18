@@ -41,9 +41,10 @@ const items = JSON.stringify(rows).replace(/</g, '\\u003c');
         <button type="button" id="anyway" hidden>Visa adressen för alla program ändå</button>
         <div id="links"><CalendarLinks path={`${base}/kalender/alla-program.ics`} /></div>
       </section>
-      <section>
+      <section id="rss">
         <h2>RSS</h2>
-        <p>Nya och ändrade program med samma val, för dig som använder en RSS-läsare. <a id="rss" href={`${base}/rss/alla-program.xml`}>Öppna RSS-flödet</a></p>
+        <p>Nya och ändrade program med samma val, för dig som använder en RSS-läsare som Feedly, Inoreader eller NetNewsWire. Kopiera adressen och klistra in den i läsaren.</p>
+        <CalendarLinks path={`${base}/rss/alla-program.xml`} rss />
       </section>
     </div>
   </div>
@@ -77,11 +78,13 @@ const items = JSON.stringify(rows).replace(/</g, '\\u003c');
   import { feedName, readForm, writeForm } from '../lib/form.ts';
 
   const form = document.querySelector<HTMLFormElement>('#choices')!;
-  const box = document.querySelector<HTMLElement>('[data-calendar]')!;
+  const box = document.querySelector<HTMLElement>('[data-calendar="kalender"]')!;
   const input = box.querySelector('input')!;
   const file = box.querySelector<HTMLAnchorElement>('[data-file]')!;
   const webcal = box.querySelector<HTMLAnchorElement>('[data-webcal]')!;
-  const rss = document.querySelector<HTMLAnchorElement>('#rss')!;
+  const rss = document.querySelector<HTMLElement>('[data-calendar="rss"]')!;
+  const rssInput = rss.querySelector('input')!;
+  const rssLink = rss.querySelector<HTMLAnchorElement>('[data-file]')!;
   const items: (ListItem & { events: string[] })[] = JSON.parse(document.querySelector('#items')!.textContent!);
   const swap = (address: string, name: string) => address.replace(/[^/]+(\.\w+)$/, `${name}$1`);
 
@@ -105,7 +108,9 @@ const items = JSON.stringify(rows).replace(/</g, '\\u003c');
     input.value = swap(input.value, name);
     webcal.href = swap(webcal.href, name);
     file.href = swap(file.href, name);
-    rss.href = swap(rss.href, name);
+    rssInput.value = swap(rssInput.value, name);
+    rssLink.href = swap(rssLink.href, name);
+    rss.querySelector('.status')!.textContent = '';
     box.querySelector('.status')!.textContent = '';
 
     const shown = items.filter((item) => item.events.length > 0 && matches(item, params));

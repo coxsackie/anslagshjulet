@@ -1,0 +1,23 @@
+/*
+  Visar RSS-flödena läsbart när någon öppnar dem i webbläsaren.
+  RSS-läsare bryr sig inte om den här filen. Färgerna är desamma som i src/styles/global.css.
+  En vanlig stilmall (CSS) används i stället för XSLT, eftersom Chrome har slutat stödja XSLT.
+*/
+rss { display: block; min-height: 100vh; margin: 0; padding: 40px clamp(16px, 4vw, 48px) 64px; background: #f7f3ec; color: #2b2420; font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 1rem; line-height: 1.55; }
+channel { display: flex; flex-direction: column; gap: 16px; max-width: 760px; margin: 0 auto; }
+channel > * { display: none; }
+
+channel > title { display: block; order: -2; font-family: 'Familjen Grotesk', system-ui, sans-serif; font-size: clamp(1.75rem, 5vw, 2.5rem); font-weight: 700; letter-spacing: -0.02em; line-height: 1.1; }
+channel > title::before { content: 'RSS-flöde'; display: block; margin-bottom: 10px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 0.8125rem; font-weight: 400; letter-spacing: 0.04em; text-transform: uppercase; color: #6a5b4e; }
+channel > description { display: block; order: -1; color: #4a3f37; }
+
+channel::before {
+  content: 'Det här är ett RSS-flöde, gjort för en RSS-läsare som Feedly, Inoreader, NetNewsWire eller Outlook. Kopiera adressen i webbläsarens adressfält och klistra in den i din läsare. Den hämtar sedan nya och ändrade program av sig själv. Programmen finns på anslagshjulet.se.';
+  padding: 14px 16px; border-left: 4px solid #2f6b57; background: #fffdf9;
+}
+channel::after { content: 'Senaste ändringarna'; order: 0; margin-top: 16px; font-family: 'Familjen Grotesk', system-ui, sans-serif; font-size: 1.375rem; font-weight: 700; }
+
+item { display: block; order: 1; padding-block: 12px; border-top: 1px solid #e3dacd; }
+item > * { display: none; }
+item > title { display: block; font-weight: 600; }
+item > link { display: block; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 0.8125rem; color: #6a5b4e; overflow-wrap: anywhere; }

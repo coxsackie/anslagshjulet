@@ -13,6 +13,7 @@ export const GET: APIRoute = ({ props: { feed, source }, url, site }) => {
     name: feed.title,
     home: new URL(import.meta.env.BASE_URL, site).href,
     self: new URL(url.pathname, site).href,
+    style: `${import.meta.env.BASE_URL.replace(/\/$/, '')}/rss/stil.css`,
     latest: changes[0]?.date,
     items: changes.map((c: { text: string }) => c.text),
   });

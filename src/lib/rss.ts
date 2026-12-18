@@ -62,9 +62,10 @@ export function rssItem({ guid, date, title, lines }: Change, url: string): stri
   return `<item><title>${escape(title)}</title><link>${escape(url)}</link><guid isPermaLink="false">${guid}</guid><pubDate>${utc(date)}</pubDate><description>${escape(html)}</description></item>`;
 }
 
-export const rssFeed = (o: { name: string; home: string; self: string; latest?: string; items: string[] }) =>
+/** style är adressen till stilmallen som gör flödet läsbart i en webbläsare. */
+export const rssFeed = (o: { name: string; home: string; self: string; style?: string; latest?: string; items: string[] }) =>
   `<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
+${o.style ? `<?xml-stylesheet type="text/css" href="${escape(o.style)}"?>\n` : ''}<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <title>${escape(o.name)}</title><link>${escape(o.home)}</link><atom:link href="${escape(o.self)}" rel="self" type="application/rss+xml" />
 <description>Nya och ändrade anslag inom medicin och hälsa. Kontrollera alltid aktuell utlysning hos finansiären.</description><language>sv</language>
 ${o.latest ? `<lastBuildDate>${utc(o.latest)}</lastBuildDate>\n` : ''}${o.items.join('\n')}

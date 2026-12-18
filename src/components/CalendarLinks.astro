@@ -1,15 +1,18 @@
 ---
-/** Tre sätt att få in en kalender: prenumerera direkt, kopiera adressen eller hämta filen en gång. */
-interface Props { path: string }
-const { path } = Astro.props;
+/**
+ * Tre sätt att få in en kalender: prenumerera direkt, kopiera adressen eller hämta filen en gång.
+ * Med rss visas i stället adressen till ett RSS-flöde, som klistras in i en RSS-läsare.
+ */
+interface Props { path: string; rss?: boolean }
+const { path, rss } = Astro.props;
 const url = new URL(path, Astro.site).href;
 ---
-<div class="links" data-calendar>
-  <a class="button" data-webcal href={url.replace(/^https?:/, 'webcal:')}>Prenumerera</a>
-  <label>Adress till kalendern <input type="text" readonly value={url} /></label>
+<div class="links" data-calendar={rss ? 'rss' : 'kalender'}>
+  {!rss && <a class="button" data-webcal href={url.replace(/^https?:/, 'webcal:')}>Prenumerera</a>}
+  <label>{rss ? 'Adress till RSS-flödet' : 'Adress till kalendern'} <input type="text" readonly value={url} /></label>
   <div class="row">
     <button type="button" data-copy>Kopiera adressen</button>
-    <a data-file href={path} download>Hämta som fil</a>
+    {rss ? <a data-file href={path}>Visa flödet</a> : <a data-file href={path} download>Hämta som fil</a>}
   </div>
   <p class="status" role="status"></p>
 </div>

@@ -1,10 +1,8 @@
 ---
-import '@fontsource/familjen-grotesk/700.css';
 import '@fontsource/ibm-plex-sans/400.css';
 import '@fontsource/ibm-plex-sans/500.css';
 import '@fontsource/ibm-plex-sans/600.css';
-import '@fontsource/ibm-plex-mono/400.css';
-import '@fontsource/ibm-plex-mono/500.css';
+import '@fontsource/ibm-plex-sans/700.css';
 import '../styles/global.css';
 import { loadSite } from '../lib/site.ts';
 import { loadVocabulary } from '../lib/vocabulary.ts';
@@ -98,20 +96,20 @@ const menu = [{ href: `${base}/program`, label: 'Alla program' }, { href: `${bas
 <style>
   .beta { background: var(--ochre); font-size: 0.9375rem; }
   .beta .wrap { padding-block: 10px; }
-  .beta strong { margin-right: 6px; padding: 2px 8px; background: var(--text); color: var(--surface); font-family: var(--font-mono); font-size: 0.8125rem; font-weight: 500; letter-spacing: 0.04em; }
+  .beta strong { margin-right: 6px; padding: 2px 8px; background: var(--text); color: var(--surface); font-family: var(--font-mono); font-size: 0.875rem; font-weight: 500; }
   .beta a:hover { color: var(--text); text-decoration-thickness: 2px; }
   header { border-bottom: 1px solid var(--line); }
   .skip { position: absolute; left: 16px; top: -60px; padding: 10px 16px; background: var(--text); color: var(--surface); z-index: 1; }
   .skip:focus { top: 8px; }
   header .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 28px; padding-block: 12px; }
-  header nav { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 28px; font-size: 0.9375rem; }
-  header nav a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; }
-  header nav a[aria-current] { text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; }
-  header nav .subscribe { padding-inline: 16px; border: 1px solid var(--text); border-radius: 10px; font-weight: 500; }
+  header nav { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 28px; font-size: 1rem; }
+  header nav a { display: inline-flex; align-items: center; min-height: 44px; }
+  header nav a[aria-current] { font-weight: 600; text-decoration-thickness: 3px; }
+  header nav .subscribe { text-decoration: none; padding-inline: 16px; border: 1px solid var(--text); border-radius: 10px; font-weight: 500; }
   .logo { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 12px; text-decoration: none; }
   .logo strong { font-family: var(--font-heading); font-weight: 700; font-size: 1.25rem; }
   .logo span { font-size: 0.875rem; color: var(--text-secondary); }
-  footer { background: var(--text); color: var(--footer-text); font-size: 0.875rem; line-height: 1.6; }
+  footer { background: var(--text); color: var(--footer-text); font-size: 1rem; line-height: 1.6; }
   footer .wrap { display: flex; flex-wrap: wrap; gap: 32px; justify-content: space-between; padding-block: 40px 48px; }
   footer nav { display: flex; flex-direction: column; }
   footer nav a { padding-block: 5px; }

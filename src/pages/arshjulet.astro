@@ -124,7 +124,7 @@ const items = JSON.stringify(all.map(({ item }) => ({ ...item, text: '', drawn: 
   #count { font-size: 1.0625rem; }
   .bar button { min-height: 44px; padding: 0 16px; border: 1px solid var(--text); border-radius: 10px; background: none; color: var(--text); font: inherit; font-size: 0.9375rem; cursor: pointer; }
   .bar button:hover { color: var(--accent); border-color: var(--accent); }
-  .legend { display: flex; flex-wrap: wrap; gap: 6px 20px; margin: 0 0 0 auto; padding: 0; list-style: none; font-size: 0.8125rem; color: var(--text-secondary); }
+  .legend { display: flex; flex-wrap: wrap; gap: 6px 20px; margin: 0 0 0 auto; padding: 0; list-style: none; font-size: 0.875rem; color: var(--text-secondary); }
   .legend li { display: inline-flex; align-items: center; gap: 8px; }
   .legend i { width: 22px; height: 12px; border: 1px dashed var(--text); }
   .legend .confirmed { border-style: solid; background: var(--text); }
@@ -132,17 +132,16 @@ const items = JSON.stringify(all.map(({ item }) => ({ ...item, text: '', drawn: 
 
   .months, #list > li { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: 4px 32px; }
   .months { position: sticky; top: 0; z-index: 1; padding-block: 10px 6px; background: var(--bg); border-bottom: 1px solid var(--text); }
-  .months div { grid-column: 2; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); font-family: var(--font-mono); font-size: 0.75rem; line-height: 1.3; text-transform: uppercase; color: var(--text-muted); }
+  .months div { grid-column: 2; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); font-family: var(--font-mono); font-size: 0.875rem; line-height: 1.3; color: var(--text-muted); }
   .months span { white-space: nowrap; }
   .months b { display: block; font-weight: 500; color: var(--text); }
   #list { margin: 0; padding: 0; list-style: none; }
   #list > li { align-items: start; padding-block: 12px; border-bottom: 1px solid var(--line); }
   #list > li[hidden] { display: none; }
   h2 { font-family: var(--font-body); font-weight: 600; font-size: 1rem; letter-spacing: 0; line-height: 1.35; overflow-wrap: anywhere; }
-  h2 a { text-decoration: none; }
   h2 a:hover { text-decoration: underline; }
   .what p { font-size: 0.875rem; color: var(--text-secondary); }
-  .when p { margin-top: 4px; font-family: var(--font-mono); font-size: 0.75rem; color: var(--text-muted); }
+  .when p { margin-top: 4px; font-family: var(--font-mono); font-size: 0.875rem; color: var(--text-muted); }
   .track { position: relative; height: 24px; display: block; }
   .track::before { content: ''; position: absolute; inset: 11px 0 auto; border-top: 1px solid var(--line); }
   .track i { position: absolute; top: 4px; bottom: 4px; }

@@ -24,10 +24,17 @@ Svensk almanacka eller tidtabell: lugn, saklig. Tunna linjer i stället för kor
 
 All text ska ha kontrast minst 4,5:1 (kontrollerat för kombinationerna ovan).
 
-## Typografi (Google Fonts)
-- Rubriker: **Familjen Grotesk** 700, tät spärr (−0,02 em). H1 64 px på dator.
-- Brödtext: **IBM Plex Sans** 400/500/600, 15–19 px.
-- Datum, siffror, etiketter i versaler: **IBM Plex Mono** 400/500.
+## Typografi (Klarspråk)
+- En familj: **IBM Plex Sans** 400/500/600/700, självhostad. Inga webbfonter från andra.
+- Brödtext 18 px, radavstånd 1,6, löptext högst cirka 70 tecken per rad.
+- Rubriker 700, spärr −0,01 em. H1 cirka 56 px på dator.
+- Etiketter med liten bokstav i början, 14 px, 600, sekundär textfärg. Inga versaler eller spärrad text.
+- Ingen text under 14 px, utom tättpackade månadsetiketter på smala skärmar.
+- Siffror i tabellsiffror (`tabular-nums`). Sista ansökningsdag är störst och fetast i datumkolumnen.
+
+## Länkar och fokus
+- Alla länkar i text och listor är understrukna (1 px, 3 px avstånd, 2 px vid hovring). Knappar och valknappar är inte understrukna.
+- Fokus: 3 px kontur i textfärg.
 
 ## Former
 - Val av karriärsteg och profession: helt rundade knappar (pill), minst 44 px höga. Valt läge: mörk fyllning (`#111111`) och ljus text.

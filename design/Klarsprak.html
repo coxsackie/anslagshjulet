@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skiss: Klarspråk med tidtabellsdatum – Anslagshjulet</title>
+<!--
+  Skiss, inte färdig kod. Riktning: Klarspråk (en typsnittsfamilj, 18 px brödtext,
+  understrukna länkar, etiketter i gemener) med datumkolumnen från Tidtabell.
+  Typsnitten hämtas inte; de visas om IBM Plex Sans är installerat.
+-->
+<style>
+  :root {
+    --bg: #ffffff;
+    --section: #f2f2f2;
+    --text: #111111;
+    --text-secondary: #333333;
+    --text-muted: #595959;
+    --line: #e0e0e0;
+    --border: #bdbdbd;
+    --accent: #b3001b;
+    --urgent: #8f0015;
+    --green: #1a6633;
+    --font: 'IBM Plex Sans', system-ui, sans-serif;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--font); font-size: 1.125rem; line-height: 1.6; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding-inline: clamp(16px, 3vw, 32px); }
+  h1, h2, h3 { margin: 0; font-weight: 700; line-height: 1.2; }
+  h1 { font-size: clamp(2rem, 5vw, 2.75rem); letter-spacing: -0.01em; }
+  h2 { font-size: 1.5rem; }
+  p { margin: 0; }
+  .prose { max-width: 68ch; }
+
+  a { color: var(--text); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  a:hover { color: var(--accent); text-decoration-thickness: 2px; }
+  :focus-visible { outline: 3px solid var(--text); outline-offset: 3px; border-radius: 2px; }
+
+  .skip { position: absolute; left: 16px; top: -48px; padding: 8px 14px; background: var(--text); color: var(--bg); }
+  .skip:focus { top: 8px; }
+  .skip:hover { color: var(--bg); }
+
+  .label { font-size: 0.875rem; font-weight: 600; color: var(--text-secondary); }
+  .num { font-variant-numeric: tabular-nums; }
+
+  /* Sidhuvud */
+  header { border-bottom: 1px solid var(--line); }
+  header .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 32px; padding-block: 18px; }
+  .brand { font-weight: 700; font-size: 1.25rem; text-decoration: none; }
+  nav ul { display: flex; flex-wrap: wrap; gap: 4px 24px; margin: 0; padding: 0; list-style: none; font-size: 1rem; }
+
+  /* Skissetiketter mellan avsnitten */
+  .sketch { margin-block: 56px 24px; padding-block: 8px; border-block: 1px dashed var(--border); font-size: 0.875rem; color: var(--text-muted); }
+
+  /* Startsida */
+  .intro { display: grid; gap: 16px; padding-block: 40px 24px; }
+  .intro .count { color: var(--text-muted); font-size: 1rem; }
+  .search { display: grid; gap: 6px; max-width: 640px; margin-top: 8px; }
+  .search input { min-height: 52px; padding: 0 16px; border: 2px solid var(--text); border-radius: 8px; font: inherit; }
+
+  .closing { padding-block: 32px 8px; }
+  .closing header { border: 0; display: flex; align-items: baseline; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 12px; }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { padding: 14px 16px 14px 0; text-align: left; vertical-align: baseline; border-bottom: 1px solid var(--line); }
+  thead th { font-size: 0.875rem; font-weight: 600; color: var(--text-secondary); border-bottom: 2px solid var(--text); }
+  td.date { white-space: nowrap; font-size: 1.25rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+  td.date small { display: block; font-size: 0.875rem; font-weight: 400; color: var(--text-muted); }
+  td.date.soon { color: var(--urgent); }
+  td.date.soon small { color: var(--urgent); }
+  tbody th { font-weight: 400; }
+  td.who { font-size: 1rem; color: var(--text-secondary); }
+  .note { margin-top: 12px; font-size: 1rem; color: var(--text-muted); }
+
+  /* Programsida */
+  .program { padding-block: 8px 64px; }
+  .crumbs { font-size: 1rem; margin-bottom: 16px; }
+  .program .funder { font-size: 1.125rem; color: var(--text-secondary); margin-top: 8px; }
+  .keydates { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-block: 28px; }
+  .keydates div { padding: 16px 18px; background: var(--section); border-radius: 8px; }
+  .keydates strong { display: block; font-size: 1.5rem; font-variant-numeric: tabular-nums; }
+  .keydates .deadline strong { color: var(--urgent); }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 40px; }
+  .button { display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 8px; font-weight: 600; text-decoration: none; }
+  .button.primary { background: var(--accent); color: #fff; }
+  .button.primary:hover { background: var(--urgent); color: #fff; }
+  .button.secondary { border: 2px solid var(--text); }
+
+  .facts { display: grid; grid-template-columns: minmax(160px, 220px) 1fr; margin: 0; border-top: 2px solid var(--text); max-width: 860px; }
+  .facts dt, .facts dd { margin: 0; padding: 14px 0; border-bottom: 1px solid var(--line); }
+  .facts dt { font-weight: 600; font-size: 1rem; color: var(--text-secondary); padding-right: 24px; }
+  .program h2 { margin: 40px 0 12px; }
+  .status { display: flex; align-items: center; gap: 10px; }
+  .status::before { content: ''; width: 10px; height: 10px; border-radius: 50%; background: var(--green); flex: none; }
+
+  footer { margin-top: 48px; padding-block: 32px; background: var(--text); color: #e6e6e6; font-size: 1rem; }
+  footer a, footer a:hover { color: #fff; }
+
+  @media (max-width: 720px) {
+    thead { display: none; }
+    tr { display: grid; grid-template-columns: auto 1fr; column-gap: 16px; padding-block: 12px; border-bottom: 1px solid var(--line); }
+    th, td { padding: 0; border: 0; }
+    td.date { grid-row: span 3; }
+    .facts { grid-template-columns: 1fr; }
+    .facts dt { padding-bottom: 0; border: 0; }
+    .facts dd { padding-top: 2px; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Hoppa till innehållet</a>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#">Anslagshjulet</a>
+    <nav aria-label="Huvudmeny">
+      <ul>
+        <li><a href="#">Alla program</a></li>
+        <li><a href="#">Årshjulet</a></li>
+        <li><a href="#">Källor och metod</a></li>
+        <li><a href="#">Om sajten</a></li>
+        <li><a href="#">Prenumerera</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <p class="sketch">Startsidan, översta delen</p>
+
+    <section class="intro">
+      <h1>Vilka anslag kan du söka, och när?</h1>
+      <p class="prose">Anslag för forskning inom medicin och hälsa i Sverige. Välj ditt karriärsteg och ditt område, så ser du när programmen brukar öppna och vilka datum som är bekräftade.</p>
+      <p class="count num">250 program från 198 finansiärer</p>
+      <form class="search" role="search" onsubmit="return false">
+        <label class="label" for="q">Sök på finansiär, program eller ämne</label>
+        <input id="q" type="search" placeholder="Till exempel Cancerfonden eller postdok">
+      </form>
+    </section>
+
+    <section class="closing" aria-labelledby="closing-h">
+      <header>
+        <h2 id="closing-h">Stänger snart</h2>
+        <a href="#">Alla 27 som stänger inom 60 dagar</a>
+      </header>
+      <table>
+        <thead>
+          <tr><th scope="col">Sista dag</th><th scope="col">Program</th><th scope="col">Finansiär</th><th scope="col">Vem kan söka</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="date soon">22 dec<small>om 4 dagar</small></td><th scope="row"><a href="#">Forskningsanslag</a></th><td>Insamlingsfonden Bissen Brainwalk</td><td class="who">Enligt utlysning</td></tr>
+          <tr><td class="date soon">30 dec<small>om 12 dagar</small></td><th scope="row"><a href="#">Forskningsanslag</a></th><td>Kacke Götricks stiftelse</td><td class="who">Enligt utlysning</td></tr>
+          <tr><td class="date">11 jan<small>om 24 dagar</small></td><th scope="row"><a href="#">Fulbright grant for research in US</a></th><td>Fulbright Sverige</td><td class="who">Disputerad, etablerad</td></tr>
+          <tr><td class="date">12 jan<small>om 25 dagar</small></td><th scope="row"><a href="#">Consolidator Grant</a></th><td>European Research Council (ERC)</td><td class="who">Självständig forskare</td></tr>
+          <tr><td class="date">15 jan<small>om 28 dagar</small></td><th scope="row"><a href="#">Resor, metodikstudier och kurser</a></th><td>Barncancerfonden</td><td class="who">Doktorand, disputerad</td></tr>
+          <tr><td class="date">22 jan<small>om 35 dagar</small></td><th scope="row"><a href="#">Postdoctoral Fellowships</a></th><td>EMBO</td><td class="who">Postdok</td></tr>
+          <tr><td class="date">1 feb<small>om 45 dagar</small></td><th scope="row"><a href="#">Projektanslag</a></th><td>Svenska Läkaresällskapet (SLS)</td><td class="who">Disputerad högst 10 år</td></tr>
+        </tbody>
+      </table>
+      <p class="note">Bara bekräftade datum. Räknat från 18 december 2026.</p>
+    </section>
+
+    <p class="sketch">Programsida</p>
+
+    <article class="program" aria-labelledby="prog-h">
+      <p class="crumbs"><a href="#">Alla program</a> › Svenska Läkaresällskapet</p>
+      <h1 id="prog-h">Projektanslag</h1>
+      <p class="funder">Svenska Läkaresällskapet (SLS)</p>
+
+      <div class="keydates">
+        <div><span class="label">Öppnar</span><strong>1 dec 2026</strong></div>
+        <div class="deadline"><span class="label">Sista dag</span><strong>1 feb 2027</strong><span class="num">om 45 dagar</span></div>
+        <div><span class="label">Belopp</span><strong>350 000 kr</strong><span>per år, eller 650 000 kr för två år</span></div>
+      </div>
+
+      <div class="actions">
+        <a class="button primary" href="#">Lägg i min kalender</a>
+        <a class="button secondary" href="#">Till SLS utlysning</a>
+      </div>
+
+      <dl class="facts">
+        <dt>Vem kan söka</dt><dd>Läkare som är medlemmar i SLS eller en medlemsförening, högst 10 år efter disputationen, med vissa avdrag.</dd>
+        <dt>Karriärsteg</dt><dd>Disputerad högst 10 år</dd>
+        <dt>Ämne</dt><dd>Medicinsk forskning</dd>
+        <dt>Bidragsperiod</dt><dd>1–2 år</dd>
+        <dt>Stödform</dt><dd>Projekt / drift</dd>
+        <dt>Geografi</dt><dd>Sverige</dd>
+      </dl>
+
+      <h2>Källa</h2>
+      <p class="status">Centrala villkor kontrollerade 23 oktober 2026.</p>
+      <p><a href="#">sls.se: SLS projektanslag</a></p>
+    </article>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap prose">
+    <p>Kontrollera alltid datum, belopp och behörighet hos finansiären innan du söker. <a href="#">Om sajten</a> · <a href="#">Tyck till</a></p>
+  </div>
+</footer>
+</body>
+</html>

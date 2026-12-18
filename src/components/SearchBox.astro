@@ -127,11 +127,11 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
   .hits { position: absolute; z-index: 2; inset: calc(100% + 6px) 0 auto; max-height: min(60vh, 520px); overflow-y: auto; padding: 8px 0; border: 1px solid var(--text); border-radius: 10px; background: var(--surface); }
   .hits[hidden] { display: none; }
   .hits :global(ul) { margin: 0; padding: 0; list-style: none; }
-  .hits :global(.kind) { padding: 10px 14px 4px; font-family: var(--font-mono); font-size: 0.75rem; text-transform: uppercase; color: var(--text-muted); }
+  .hits :global(.kind) { padding: 10px 14px 4px; font-family: var(--font-mono); font-size: 0.875rem; color: var(--text-muted); }
   .hits :global(a) { display: flex; flex-direction: column; justify-content: center; min-height: 44px; padding: 6px 14px; text-decoration: none; line-height: 1.35; overflow-wrap: anywhere; }
   .hits :global(a:hover), .hits :global(a:focus-visible) { background: var(--section); color: var(--text); outline-offset: -3px; }
   .hits :global(.name) { font-weight: 600; font-size: 0.9375rem; }
-  .hits :global(.detail) { font-size: 0.8125rem; color: var(--text-secondary); }
+  .hits :global(.detail) { font-size: 0.875rem; color: var(--text-secondary); }
   .hits :global(.all) { margin-top: 8px; border-top: 1px solid var(--line); font-weight: 600; font-size: 0.9375rem; text-decoration: underline; }
   .hits :global(.none) { padding: 12px 14px; font-size: 0.9375rem; color: var(--text-secondary); }
 </style>

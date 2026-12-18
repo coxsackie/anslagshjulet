@@ -62,7 +62,6 @@ const quotes = [...new Map(p.evidence.filter((e) => e.quote && e.url).map((e) =>
 const changedBy = { agent: 'Uppdaterad automatiskt' } as Record<string, string>;
 
 const facts = [
-  ['Belopp', p.amount, amountType(p)],
   ['Bidragsperiod', p.duration],
   ['Karriärsteg', p.career_level],
   ['Geografi', p.geography],
@@ -99,8 +98,8 @@ const structured = {
     <div class="columns">
       <article>
         <header>
-          <p class="eyebrow"><a href={`${base}/finansiar/${p.funder}`}>{funder}</a> · {p.id}</p>
           <h1>{p.name}</h1>
+          <p class="funder"><a href={`${base}/finansiar/${p.funder}`}>{funder}</a> <span>· {p.id}</span></p>
           <ul class="tags" role="list">
             {career.map((t) => <li class="dark">{careerLabel(t, vocabulary)}</li>)}
             {badges.map((t) => <li class="check">{t}</li>)}
@@ -116,6 +115,17 @@ const structured = {
         {!ended && attention && <p class="notice"><strong>{attention.label}</strong> {attention.text}</p>}
         {!ended && isOutdated(p.last_checked, today) && (
           <p class="notice"><strong>Uppgifterna kan vara inaktuella.</strong> De kontrollerades senast {shortDate(p.last_checked)}, för mer än tolv månader sedan.</p>
+        )}
+
+        {!ended && (
+          <div class="keydates">
+            <div><span class="label">Öppnar</span><strong>{opens ? capital(opens.text.replace(/^öppnar /, '')) : 'Ej känt'}</strong></div>
+            <div class:list={{ urgent: closes.kind === 'confirmed' && closes.daysLeft! <= URGENT_DAYS }}>
+              <span class="label">Sista dag</span><strong>{capital(closes.text)}</strong>
+              {closes.kind === 'confirmed' && <span>{daysText(closes.daysLeft!)}</span>}
+            </div>
+            <div><span class="label">Belopp</span><strong class="amount">{p.amount}</strong>{amountType(p) && <span>{amountType(p)}</span>}</div>
+          </div>
         )}
 
         <dl class="facts">
@@ -237,10 +247,19 @@ const structured = {
   .tags .check { border-color: var(--urgent); color: var(--urgent); }
   .notice { padding: 16px 20px; border: 1px solid var(--urgent); background: var(--surface); }
 
-  .facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 32px; border-top: 1px solid var(--text); }
-  .facts div { padding-block: 16px; border-bottom: 1px solid var(--line); }
-  .facts dt { margin-bottom: 4px; font-size: 0.875rem; font-weight: 600; color: var(--text-secondary); }
-  .facts dd { font-size: 1.0625rem; font-weight: 600; }
+  .funder { margin-top: -6px; margin-bottom: 18px; font-size: 1.125rem; color: var(--text-secondary); }
+  .funder span { color: var(--text-muted); }
+  .keydates { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 16px; }
+  .keydates div { display: flex; flex-direction: column; gap: 2px; padding: 16px 18px; border-radius: 8px; background: var(--section); }
+  .keydates .label { font-size: 0.875rem; font-weight: 600; color: var(--text-secondary); }
+  .keydates strong { font-size: 1.375rem; line-height: 1.3; }
+  .keydates .amount { font-size: 1.125rem; }
+  .keydates span:not(.label) { font-size: 0.875rem; color: var(--text-secondary); }
+  .keydates .urgent strong, .keydates .urgent span:not(.label) { color: var(--urgent); }
+  .facts { border-top: 2px solid var(--text); }
+  .facts div { display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 2px 20px; padding-block: 12px; border-bottom: 1px solid var(--line); }
+  .facts dt { font-size: 1rem; font-weight: 600; color: var(--text-secondary); }
+  .facts dd { font-size: 1.125rem; }
   .prose { max-width: 68ch; font-size: 1.125rem; line-height: 1.6; }
 
   .heading { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 20px; }
@@ -287,6 +306,6 @@ const structured = {
     article { gap: 32px; }
   }
   @media (max-width: 560px) {
-    .facts, .rows div { grid-template-columns: minmax(0, 1fr); }
+    .facts div, .rows div { grid-template-columns: minmax(0, 1fr); }
   }
 </style>

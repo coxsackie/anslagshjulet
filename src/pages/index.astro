@@ -30,16 +30,16 @@ const withoutYear = (date: string) => date.replace(/ \d{4}$/, '');
 <Base title="Anslagshjulet – vilka anslag kan du söka, och när?" description="Forskningsfinansiering inom medicin och hälsa: vilka anslag du kan söka, och när.">
   <section class="wrap hero">
     <div class="intro">
-      <p class="eyebrow">{rows.length} program från {funders} finansiärer</p>
-      <h1>Vilka anslag kan du söka – och när?</h1>
-      <p class="lead">Här hittar du anslag för forskning inom medicin och hälsa. Se vilka finansiärer som passar ditt karriärsteg och ditt område, när de brukar öppna och vad som redan är bekräftat. För forskare, läkare, sjuksköterskor och andra vårdprofessioner.</p>
+      <h1>Vilka anslag kan du söka, och när?</h1>
+      <p class="lead">Anslag för forskning inom medicin och hälsa i Sverige. Välj ditt karriärsteg och ditt område, så ser du när programmen brukar öppna och vilka datum som är bekräftade.</p>
+      <p class="count">{rows.length} program från {funders} finansiärer</p>
+      <form class="search" action={`${base}/program`} method="get" role="search" autocomplete="off">
+        <SearchBox id="q" choices="#choices" />
+      </form>
       <form id="choices" action={`${base}/program`} method="get">
         <MainChoices vocabulary={vocabulary}>
           <button class="button" type="submit" id="show">Visa alla {rows.length} program</button>
         </MainChoices>
-      </form>
-      <form class="search" action={`${base}/program`} method="get" role="search" autocomplete="off">
-        <SearchBox id="q" choices="#choices" />
       </form>
     </div>
     <figure>
@@ -60,22 +60,21 @@ const withoutYear = (date: string) => date.replace(/ \d{4}$/, '');
       {/* Rollerna skrivs ut eftersom raderna ritas om på mobil och annars tappar tabellens struktur i skärmläsare. */}
       {soon.length === 0 ? <p>Inget program har en bekräftad sista dag inom {SOON_DAYS} dagar.</p> : (
         <table role="table" id="soon">
-          <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Sista dag</th><th role="columnheader" scope="col">Finansiär</th><th role="columnheader" scope="col">Program</th><th role="columnheader" scope="col">Karriärsteg</th><th role="columnheader" scope="col">Kvar</th></tr></thead>
+          <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Sista dag</th><th role="columnheader" scope="col">Program</th><th role="columnheader" scope="col">Finansiär</th><th role="columnheader" scope="col">Vem kan söka</th></tr></thead>
           <tbody role="rowgroup">
             {soon.map(({ program: p, funder, schedule: { closes } }, i) => (
               <tr role="row" data-id={p.id} hidden={i >= SOON_SHOWN} class:list={{ urgent: closes.daysLeft! <= URGENT_DAYS }}>
-                <td role="cell" class="day">{withoutYear(closes.text)}</td>
-                <th role="rowheader" scope="row">{funder}</th>
-                <td role="cell" class="name"><a href={`${base}/program/${p.slug}`}>{p.name}</a></td>
+                <td role="cell" class="day">{withoutYear(closes.text)}<small>{daysText(closes.daysLeft!)}</small></td>
+                <th role="rowheader" scope="row" class="name"><a href={`${base}/program/${p.slug}`}>{p.name}</a></th>
+                <td role="cell" class="funder">{funder}</td>
                 <td role="cell" class="level">{p.career_level}</td>
-                <td role="cell" class="left">{daysText(closes.daysLeft!)}</td>
               </tr>
             ))}
           </tbody>
         </table>
       )}
       <p id="soon-none" hidden>Inget program som passar dina val har en bekräftad sista dag inom {SOON_DAYS} dagar.</p>
-      <p class="note">Här visas bara bekräftade datum. Dagarna är räknade från {shortDate(today)}.</p>
+      <p class="note">Bara bekräftade datum. Räknat från {shortDate(today)}.</p>
     </div>
   </section>
 
@@ -204,13 +203,15 @@ const withoutYear = (date: string) => date.replace(/ \d{4}$/, '');
   table { width: 100%; border-collapse: collapse; font-size: 1rem; }
   th, td { padding: 14px 24px 14px 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
   thead th { border-color: var(--text); font-size: 0.875rem; font-weight: 600; color: var(--text-secondary); }
-  tbody th { width: 30%; font-weight: 600; }
+  tbody th { width: 34%; font-weight: 600; }
+  .count { font-size: 1rem; color: var(--text-muted); }
   .day { font-weight: 700; white-space: nowrap; }
-  td.day { width: 12%; font-size: 1.25rem; line-height: 1.2; }
+  td.day { width: 13%; font-size: 1.25rem; line-height: 1.2; }
+  td.day small { display: block; margin-top: 4px; font-size: 0.875rem; font-weight: 400; color: var(--text-muted); }
+  .funder { width: 28%; }
   .level { color: var(--text-secondary); }
-  th:last-child, td:last-child { padding-right: 0; text-align: right; }
-  .left { font-family: var(--font-mono); font-size: 0.875rem; white-space: nowrap; }
-  .urgent .day, .urgent .left { color: var(--urgent); }
+  th:last-child, td:last-child { padding-right: 0; }
+  .urgent .day, .urgent .day small { color: var(--urgent); }
   .note { font-size: 0.875rem; color: var(--text-muted); }
 
   .prepare { background: var(--section); border-block: 1px solid var(--line); }
@@ -232,10 +233,10 @@ const withoutYear = (date: string) => date.replace(/ \d{4}$/, '');
     thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
     table, tbody { display: block; }
     tbody { border-top: 1px solid var(--text); }
-    tr { display: grid; grid-template-columns: 1fr auto; gap: 2px 16px; padding-block: 14px; border-bottom: 1px solid var(--line); }
-    tbody th, td, td.day { width: auto; padding: 0; border: 0; }
-    .left { grid-area: 1 / 2; }
-    tbody th, .name, .level { grid-column: 1 / -1; }
+    tr { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 2px 16px; padding-block: 14px; border-bottom: 1px solid var(--line); }
+    tbody th, td, td.day, .funder { width: auto; padding: 0; border: 0; }
+    td.day { grid-row: span 3; }
+    .name, .funder, .level { grid-column: 2; }
     .button { width: 100%; }
   }
 </style>

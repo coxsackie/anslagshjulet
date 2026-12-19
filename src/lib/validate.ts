@@ -54,6 +54,7 @@ export function validateDataset(data: Dataset, vocabulary: Vocabulary, baseline:
   };
 
   for (const x of data.institutions) checkSources(`Lärosäte ${x.name}`, x.sources ?? []);
+  for (const x of data.institutions) for (const id of x.regions ?? []) if (!regions.has(id)) errors.push(`Lärosäte ${x.name}: okänd region ${id}`);
   for (const x of data.regions) checkSources(`Region ${x.name}`, x.sources ?? []);
   for (const x of data.toVerify) {
     if (x.source) checkSources(`Att verifiera: ${x.name}`, [x.source]);

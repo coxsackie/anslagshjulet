@@ -95,8 +95,9 @@ funder_types:
 geo_levels: [Nationell, Lokal / regional, Regional, Norden, Europa, Internationell]
 
 # Knapparna "Visa anslag som är …". Varje nivå ovan ska finnas i exakt en grupp.
+# places: true = när gruppen är vald kan man välja ort ("Var arbetar du?"). Bara en grupp får ha det.
 geo_groups:
-  - { id: lokala, label: Lokala och regionala, levels: [Lokal / regional, Regional] }
+  - { id: lokala, label: Lokala och regionala, levels: [Lokal / regional, Regional], places: true }
   - { id: nationella, label: Nationella, levels: [Nationell] }
   - { id: internationella, label: Internationella, levels: [Norden, Europa, Internationell] }
 

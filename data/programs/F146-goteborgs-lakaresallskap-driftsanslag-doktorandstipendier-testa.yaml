@@ -35,7 +35,8 @@ tags:
   geo_level: Lokal / regional
   profession_requirement: unclear
   institutions: []
-  regions: []
+  regions:
+    - vastra-gotaland
 status: Aktiv
 sources:
   - K141
@@ -56,4 +57,13 @@ evidence:
     date: 2026-12-15
     by: human
     note: Godkänt av Fotis 2026-12-15. Geografisk nivå rättad efter källans geografi.
+  - field: tags.regions
+    old: []
+    new:
+      - vastra-gotaland
+    date: 2026-12-19
+    by: human
+    quote: Ansökan om anslag och stipendier gör du på vår sida hos Forskning och utvecklingsenheten i Göteborgsregionen.
+    url: https://goteborgslakaresallskap.se/anslagstipendier/forskning/
+    note: Godkänt av Fotis 2026-12-19 (Var arbetar du?).
 status_history: []

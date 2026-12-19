@@ -35,7 +35,11 @@ tags:
   geo_level: Lokal / regional
   profession_requirement: null
   institutions: []
-  regions: []
+  regions:
+    - vasterbotten
+    - norrbotten
+    - vasternorrland
+    - jamtland-harjedalen
 status: Aktiv
 sources:
   - K158
@@ -50,4 +54,16 @@ evidence:
     date: 2026-12-15
     by: human
     note: Godkänt av Fotis 2026-12-15. Geografisk nivå rättad efter källans geografi.
+  - field: tags.regions
+    old: []
+    new:
+      - vasterbotten
+      - norrbotten
+      - vasternorrland
+      - jamtland-harjedalen
+    date: 2026-12-19
+    by: human
+    quote: I norra Sverige med universitetssjukhuset och universitetet i Umeå i frontlinjen bedrivs klinisk, experimentell och epidemiologisk forskning i världsklass.
+    url: https://cancerforskningsfonden.se/
+    note: Godkänt av Fotis 2026-12-19 (Var arbetar du?).
 status_history: []

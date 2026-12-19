@@ -1,5 +1,6 @@
 ---
 import Choices from '../../components/Choices.astro';
+import OrtChoice from '../../components/OrtChoice.astro';
 import SearchBox from '../../components/SearchBox.astro';
 import Base from '../../layouts/Base.astro';
 import { loadDataset } from '../../lib/data.ts';
@@ -29,6 +30,7 @@ const items = JSON.stringify(rows.map((r) => r.item)).replace(/</g, '\\u003c');
     <Choices legend="Jag är …" name="steg" options={options.steg} pill />
     <Choices legend="… och arbetar kliniskt som" name="yrke" options={[{ value: '', label: 'Visa alla' }, ...options.yrke]} type="radio" pill />
     <Choices legend="Visa anslag som är …" name="niva" options={options.niva} pill />
+    <OrtChoice vocabulary={vocabulary} />
 
     <div class="search"><SearchBox id="q" list="#list" /></div>
 
@@ -50,14 +52,7 @@ const items = JSON.stringify(rows.map((r) => r.item)).replace(/</g, '\\u003c');
             {options.larosate.map((o) => <option value={o.value}>{o.label}</option>)}
           </select>
         </div>
-        <div class="field">
-          <label for="region">Min region</label>
-          <select id="region" name="region" aria-describedby="plats">
-            <option value="">Ingen vald</option>
-            {options.region.map((o) => <option value={o.value}>{o.label}</option>)}
-          </select>
-        </div>
-        <p class="hint wide" id="plats">Döljer program som är knutna till andra lärosäten eller regioner. Nationella program visas alltid.</p>
+        <p class="hint wide" id="plats">Döljer program som är knutna till andra lärosäten. Nationella program visas alltid. Välj ort under "Var arbetar du?" när du har valt lokala anslag.</p>
         <Choices legend="Stödform" name="stod" options={options.stod} />
         <Choices legend="Finansiärstyp" name="typ" options={options.typ} />
         <Choices legend="Vad vi vet om datumen" name="datum" options={options.datum} />
@@ -162,7 +157,13 @@ const items = JSON.stringify(rows.map((r) => r.item)).replace(/</g, '\\u003c');
     form.querySelector<HTMLInputElement>('[name=steg]')!.focus();
   });
 
-  writeForm(form, new URLSearchParams(location.search));
+  // Äldre länkar använde region=…; regionerna är samma som orterna.
+  const wanted = new URLSearchParams(location.search);
+  if (wanted.has('region')) {
+    if (!wanted.has('ort')) wanted.set('ort', wanted.get('region')!);
+    wanted.delete('region');
+  }
+  writeForm(form, wanted);
   update();
 </script>
 

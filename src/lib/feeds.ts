@@ -5,7 +5,7 @@ import { eventsOf } from './events.ts';
 import { matches } from './filter.ts';
 import { feedName } from './form.ts';
 import { icsEvent } from './ics.ts';
-import { buildAllRows, careerLabel, type Option, type Row } from './listing.ts';
+import { buildAllRows, careerLabel, ortLabel, type Option, type Row } from './listing.ts';
 import { changesOf, rssItem } from './rss.ts';
 import { todayInSweden } from './schedule.ts';
 import { slugify } from './slug.ts';
@@ -36,6 +36,15 @@ export function allFeeds(v: Vocabulary): Feed[] {
   });
 }
 
+/**
+ * Ett flöde per ort med alla lokala och regionala program där, t.ex. /kalender/ort/skane.ics.
+ * Filnamnet är regionens id och får aldrig ändras. Nationella program finns i de vanliga flödena.
+ */
+export function ortFeeds(data: Pick<ReturnType<typeof loadDataset>, 'regions'>, v: Vocabulary) {
+  const group = v.geo_groups.find((g) => g.places)!;
+  return data.regions.map((r) => ({ id: r.id, title: ['Anslagshjulet', group.label, ortLabel(r)].join(' · ') }));
+}
+
 export const programUrl = (slug: string) => new URL(`${import.meta.env.BASE_URL.replace(/\/$/, '')}/program/${slug}`, import.meta.env.SITE).href;
 
 /** Läser datan en gång och skriver varje händelse och ändring en gång. Flödena är sedan bara urval. */
@@ -61,15 +70,21 @@ export function feedSource() {
     .filter((c) => c.program.status !== 'Avslutad')
     .map((c) => ({ id: c.program.id, date: c.date, text: rssItem(c, programUrl(c.program.slug)) }));
 
-  const select = (params: URLSearchParams): Row[] => rows.filter((r) => matches(r.item, params));
+  type Picker = (row: Row) => boolean;
+  const eventsWhere = (pick: Picker) =>
+    rows.filter(pick).flatMap((r) => events.get(r.program.id)!).sort((a, b) => a.date.localeCompare(b.date)).map((e) => e.text);
+  const changesWhere = (pick: Picker) => {
+    const ids = new Set(rows.filter(pick).map((r) => r.program.id));
+    return changes.filter((c) => ids.has(c.id));
+  };
+  const byParams = (params: URLSearchParams): Picker => (r) => matches(r.item, params);
+  const byOrt = (ort: string): Picker => (r) => r.item.places.ort.includes(ort);
   return {
-    all, vocabulary: v, events,
-    eventsFor: (params: URLSearchParams) =>
-      select(params).flatMap((r) => events.get(r.program.id)!).sort((a, b) => a.date.localeCompare(b.date)).map((e) => e.text),
-    changesFor: (params: URLSearchParams) => {
-      const ids = new Set(select(params).map((r) => r.program.id));
-      return changes.filter((c) => ids.has(c.id));
-    },
+    all, data, vocabulary: v, events,
+    eventsFor: (params: URLSearchParams) => eventsWhere(byParams(params)),
+    changesFor: (params: URLSearchParams) => changesWhere(byParams(params)),
+    eventsForOrt: (ort: string) => eventsWhere(byOrt(ort)),
+    changesForOrt: (ort: string) => changesWhere(byOrt(ort)),
   };
 }
 

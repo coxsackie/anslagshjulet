@@ -1,0 +1,52 @@
+---
+import { loadDataset } from '../lib/data.ts';
+import { ortOptions } from '../lib/listing.ts';
+import type { Vocabulary } from '../lib/vocabulary.ts';
+
+/**
+ * Valet "Var arbetar du?". Syns bara när lokala anslag är valda, eftersom det bara påverkar dem.
+ * Nationella och internationella program visas alltid, vilken ort man än väljer.
+ */
+interface Props { vocabulary: Vocabulary }
+const { vocabulary } = Astro.props;
+const group = vocabulary.geo_groups.find((g) => g.places)!;
+const options = ortOptions(loadDataset());
+---
+<div class="ort" data-ort={group.id} hidden>
+  <label for="ort">Var arbetar du?</label>
+  <select id="ort" name="ort" aria-describedby="ort-hint">
+    <option value="">Hela Sverige</option>
+    {options.map((o) => <option value={o.value}>{o.label}</option>)}
+  </select>
+  <p class="hint" id="ort-hint">Visar lokala och regionala anslag för den orten. Nationella och internationella anslag visas som vanligt.</p>
+</div>
+
+<script>
+  /**
+   * Valet syns när lokala anslag är valda, eller när adressen redan har en ort.
+   * Väljer man bort lokala anslag töms valet, så att det inte filtrerar i smyg.
+   */
+  for (const box of document.querySelectorAll<HTMLElement>('[data-ort]')) {
+    const form = box.closest('form')!;
+    const select = box.querySelector('select')!;
+    const sync = (event?: Event) => {
+      const wanted = [...form.querySelectorAll<HTMLInputElement>('[name="niva"]')].some((el) => el.checked && el.value === box.dataset.ort);
+      if (!wanted && (event?.target as HTMLInputElement | null)?.name === 'niva') select.value = '';
+      box.hidden = !wanted && !select.value;
+    };
+    // Fångas före sidans egen uppdatering, så att den ser det tömda valet.
+    form.addEventListener('input', sync, { capture: true });
+    form.addEventListener('reset', () => setTimeout(sync));
+    addEventListener('pageshow', () => sync());
+    // Efter att sidan har fyllt i formuläret från adressen.
+    setTimeout(sync);
+  }
+</script>
+
+<style>
+  .ort { display: flex; flex-direction: column; gap: 8px; max-width: 420px; }
+  label { font-weight: 600; font-size: 0.9375rem; }
+  select { width: 100%; min-height: 48px; padding: 0 12px; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); color: var(--text); font: inherit; }
+  .hint { font-size: 0.875rem; color: var(--text-muted); }
+  [hidden] { display: none !important; }
+</style>

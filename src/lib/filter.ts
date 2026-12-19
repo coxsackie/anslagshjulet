@@ -3,7 +3,8 @@
  * Vilka val ett program hör till räknas ut vid bygget (listing.ts); här jämförs bara värden.
  */
 export const FACETS = ['steg', 'yrke', 'amne', 'stod', 'typ', 'niva', 'datum', 'kalla', 'inom'] as const;
-export const PLACES = ['larosate', 'region'] as const;
+/** ort = valet "Var arbetar du?". larosate och region finns kvar för gamla länkar och lärosätenas sidor. */
+export const PLACES = ['larosate', 'region', 'ort'] as const;
 export const SORTS = ['stanger', 'oppnar', 'finansiar'] as const;
 
 export type Facet = (typeof FACETS)[number];
@@ -16,7 +17,7 @@ export interface ListItem {
   text: string;
   /** Val som programmet ska visas för. */
   facets: Record<Facet, string[]>;
-  /** Lärosäten och regioner som programmet är begränsat till. Tom lista = ingen känd begränsning. */
+  /** Lärosäten, regioner och orter som programmet är begränsat till. Tom lista = ingen känd begränsning. */
   places: Record<Place, string[]>;
   order: Record<Sort, number>;
 }

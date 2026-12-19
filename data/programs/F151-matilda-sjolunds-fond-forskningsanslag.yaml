@@ -35,7 +35,11 @@ tags:
   profession_requirement: open
   institutions: &a1
     - umea-universitet
-  regions: []
+  regions:
+    - vasterbotten
+    - norrbotten
+    - vasternorrland
+    - jamtland-harjedalen
 status: Aktiv
 sources:
   - K148
@@ -60,4 +64,16 @@ evidence:
     quote: samtliga disputerade med tillsvidareanställning som lärare vid Medicinska fakulteten
     url: https://www.umu.se/medicinsk-fakultet/utlysningar/stiftelsen-matilda-sjolunds-diabetesfond/
     note: Godkänt av Fotis 2026-12-15. Lärare vid medicinska fakulteten i Umeå är behöriga.
+  - field: tags.regions
+    old: []
+    new:
+      - vasterbotten
+      - norrbotten
+      - vasternorrland
+      - jamtland-harjedalen
+    date: 2026-12-19
+    by: human
+    quote: Behörig att söka är även den med yrkeslegitimation och med tillsvidareanställning inom en region i Norra sjukvårdsregionen.
+    url: https://www.umu.se/medicinsk-fakultet/utlysningar/stiftelsen-matilda-sjolunds-diabetesfond/
+    note: Godkänt av Fotis 2026-12-19 (Var arbetar du?).
 status_history: []

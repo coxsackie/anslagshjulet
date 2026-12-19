@@ -37,7 +37,9 @@ tags:
   profession_requirement: unclear
   institutions:
     - uppsala-universitet
-  regions: []
+  regions:
+    - stockholm
+    - uppsala
 status: Aktiv
 sources:
   - K296
@@ -45,5 +47,15 @@ source_status: Primärkälla; vissa fält återstår
 last_checked: 2026-12-10
 checked_by: import
 next_check: 2027-05-19
-evidence: []
+evidence:
+  - field: tags.regions
+    old: []
+    new:
+      - stockholm
+      - uppsala
+    date: 2026-12-19
+    by: human
+    quote: erbjuder forskarutbildning för kliniskt verksamma sjuksköterskor och specialistsjuksköterskor i hela Stockholm-Uppsala området
+    url: https://www.uu.se/institution/folkhalso-och-vardvetenskap/utbildning/forskarutbildning/stockholm-uppsala-kliniska-forskarskola-for-sjukskoterskor
+    note: Godkänt av Fotis 2026-12-19 (Var arbetar du?).
 status_history: []

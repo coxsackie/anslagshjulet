@@ -18,9 +18,9 @@ export function writeForm(form: HTMLFormElement, params: URLSearchParams) {
 }
 
 const FEED_KEYS = ['steg', 'yrke', 'amne', 'niva'];
-/** De val som följer med till prenumerationssidan. Övriga filter har inga egna flöden. */
+/** De val som följer med till prenumerationssidan. Ort har egna flöden; övriga filter har inga. */
 export function feedQuery(params: URLSearchParams): string {
-  const query = new URLSearchParams([...params].filter(([key]) => FEED_KEYS.includes(key)));
+  const query = new URLSearchParams([...params].filter(([key]) => [...FEED_KEYS, 'ort'].includes(key)));
   return query.size ? `?${query}` : '';
 }
 

@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { loadDataset } from '../src/lib/data.ts';
 import { eventsOf, monthsBefore } from '../src/lib/events.ts';
-import { allFeeds, feedChoices } from '../src/lib/feeds.ts';
+import { allFeeds, feedChoices, ortFeeds } from '../src/lib/feeds.ts';
 import { feedName, feedQuery } from '../src/lib/form.ts';
 import { icsCalendar, icsEvent } from '../src/lib/ics.ts';
 import { changesOf, rssFeed, rssItem } from '../src/lib/rss.ts';
@@ -155,5 +155,18 @@ describe('RSS', () => {
   it('flödet pekar på stilmallen direkt efter XML-raden', () => {
     const feed = rssFeed({ name: 'A', home: 'https://x.se/', self: 'https://x.se/rss/a.xml', style: '/rss/stil.css', items: [] });
     expect(feed.split('\n').slice(0, 2)).toEqual(['<?xml version="1.0" encoding="UTF-8"?>', '<?xml-stylesheet type="text/css" href="/rss/stil.css"?>']);
+  });
+});
+
+describe('flöden per ort', () => {
+  it('ett flöde per region, med regionens id som fast filnamn', () => {
+    const feeds = ortFeeds(data, v);
+    expect(feeds.map((f) => f.id)).toEqual(data.regions.map((r) => r.id));
+    expect(feeds.find((f) => f.id === 'skane')!.title).toBe('Anslagshjulet · Lokala och regionala · Skåne (Lund, Malmö)');
+  });
+  it('ort följer med till prenumerationssidan men ändrar inte de vanliga filnamnen', () => {
+    const params = new URLSearchParams('niva=lokala&ort=skane&stod=resa-vistelse');
+    expect(feedQuery(params)).toBe('?niva=lokala&ort=skane');
+    expect(feedName(params)).toBe('lokala');
   });
 });

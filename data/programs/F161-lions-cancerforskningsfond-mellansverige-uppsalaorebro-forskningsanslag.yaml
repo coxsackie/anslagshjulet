@@ -36,7 +36,9 @@ tags:
   geo_level: Lokal / regional
   profession_requirement: null
   institutions: []
-  regions: []
+  regions:
+    - uppsala
+    - orebro-lan
 status: Aktiv
 sources:
   - K159
@@ -63,9 +65,9 @@ evidence:
       - Alla disputerade
     date: 2026-12-16
     by: human
-    quote: "Forskningsanslag beviljas i första hand till ej disputerade, yngre forskare"
+    quote: Forskningsanslag beviljas i första hand till ej disputerade, yngre forskare
     url: https://lcfm.se/ansokan/
-    note: "Godkänt av Fotis 2026-12-16. Karriärsteg tillagt."
+    note: Godkänt av Fotis 2026-12-16. Karriärsteg tillagt.
   - field: sources
     old:
       - K159
@@ -75,4 +77,14 @@ evidence:
     date: 2026-12-16
     by: human
     note: "Godkänt av Fotis 2026-12-16. K301 tillagd: fondens sida om ansökan, med sista ansökningsdag."
+  - field: tags.regions
+    old: []
+    new:
+      - uppsala
+      - orebro-lan
+    date: 2026-12-19
+    by: human
+    quote: Vi stödjer cancerforskningen vid Akademiska Sjukhuset i Uppsala och Universitetssjukhuset i Örebro
+    url: https://lcfm.se/
+    note: Godkänt av Fotis 2026-12-19 (Var arbetar du?).
 status_history: []

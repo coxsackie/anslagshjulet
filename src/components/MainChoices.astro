@@ -3,10 +3,12 @@ import { feedChoices } from '../lib/feeds.ts';
 import { topicGroups } from '../lib/listing.ts';
 import type { Vocabulary } from '../lib/vocabulary.ts';
 import Choices from './Choices.astro';
+import OrtChoice from './OrtChoice.astro';
 
 /**
  * De fyra valen på startsidan och i årshjulet. Student saknas här men finns i filtret på listan.
  * single = ett val per fråga, som på prenumerationssidan där varje kombination har ett eget flöde.
+ * Där finns inte heller "Var arbetar du?"; orterna har egna kalendrar längre ned på sidan.
  */
 interface Props { vocabulary: Vocabulary; single?: boolean }
 const { vocabulary, single = false } = Astro.props;
@@ -18,6 +20,7 @@ const maybeAll = single ? [all] : [];
 <Choices legend="Jag är …" name="steg" options={[...maybeAll, ...steg]} type={many} pill />
 <Choices legend="… och arbetar kliniskt som" name="yrke" options={[all, ...yrke]} type="radio" pill />
 <Choices legend="Visa anslag som är …" name="niva" options={[...maybeAll, ...niva]} type={many} pill />
+{!single && <OrtChoice vocabulary={vocabulary} />}
 <div class="row">
   <div class="field">
     <label for="amne">Jag forskar om …</label>

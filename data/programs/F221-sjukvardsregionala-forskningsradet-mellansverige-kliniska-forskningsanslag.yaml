@@ -36,7 +36,14 @@ tags:
   geo_level: Regional
   profession_requirement: null
   institutions: []
-  regions: []
+  regions:
+    - uppsala
+    - dalarna
+    - gavleborg
+    - sormland
+    - varmland
+    - vastmanland
+    - orebro-lan
 status: Aktiv
 sources:
   - K237
@@ -44,5 +51,20 @@ source_status: Delvis kontrollerad
 last_checked: 2026-10-23
 checked_by: import
 next_check: 2027-04-18
-evidence: []
+evidence:
+  - field: tags.regions
+    old: []
+    new:
+      - uppsala
+      - dalarna
+      - gavleborg
+      - sormland
+      - varmland
+      - vastmanland
+      - orebro-lan
+    date: 2026-12-19
+    by: human
+    quote: utlyser årligen forskningsanslag till klinisk forskning för medarbetare vid Regioner i Dalarna, Gävleborg, Sörmland, Uppsala, Värmland, Västmanland och Örebro.
+    url: https://www.researchweb.org/is/isl/rfr/project
+    note: Godkänt av Fotis 2026-12-19 (Var arbetar du?).
 status_history: []

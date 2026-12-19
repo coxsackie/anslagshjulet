@@ -36,7 +36,10 @@ tags:
   geo_level: Regional
   profession_requirement: null
   institutions: []
-  regions: []
+  regions:
+    - ostergotland
+    - jonkopings-lan
+    - kalmar-lan
 status: Aktiv
 sources:
   - K236
@@ -44,5 +47,16 @@ source_status: Delvis kontrollerad
 last_checked: 2026-10-23
 checked_by: import
 next_check: 2027-05-19
-evidence: []
+evidence:
+  - field: tags.regions
+    old: []
+    new:
+      - ostergotland
+      - jonkopings-lan
+      - kalmar-lan
+    date: 2026-12-19
+    by: human
+    quote: Huvudsökanden ska vara anställd och aktivt verksam vid någon av regionerna Region Kalmar län, Region Jönköpings län eller Region Östergötland eller vid Linköpings universitet, Linnéuniversitetet eller Jönköping University.
+    url: https://www.researchweb.org/is/forss/anslag
+    note: Godkänt av Fotis 2026-12-19 (Var arbetar du?).
 status_history: []

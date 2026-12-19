@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { loadDataset } from '../src/lib/data.ts';
 import { FACETS, matches, sortOf } from '../src/lib/filter.ts';
-import { buildRows, filterOptions, professionsFor, stepsFor, topicsFor } from '../src/lib/listing.ts';
+import { buildRows, filterOptions, ortOptions, ortsFor, professionsFor, stepsFor, topicsFor } from '../src/lib/listing.ts';
 import { loadVocabulary } from '../src/lib/vocabulary.ts';
 
 const v = loadVocabulary();
@@ -45,6 +45,43 @@ describe('lokala, nationella och internationella', () => {
     expect(groups.every((g) => g.length > 0)).toBe(true);
     expect(groups.flat().sort()).toEqual(rows.map((r) => r.program.id).sort());
     expect(ids('niva=lokala&niva=nationella')).toHaveLength(groups[0].length + groups[1].length);
+  });
+});
+
+describe('Var arbetar du?', () => {
+  const local = v.geo_groups.find((g) => g.places)!;
+  const row = (id: string) => rows.find((r) => r.program.id === id)!;
+  it('bara en grupp har ortval, och det är de lokala', () => {
+    expect(v.geo_groups.filter((g) => g.places).map((g) => g.id)).toEqual(['lokala']);
+  });
+  it('nationella och internationella program hör aldrig till en ort och visas för varje ort', () => {
+    const others = rows.filter((r) => !local.levels.includes(r.program.tags.geo_level));
+    expect(others.every((r) => r.item.places.ort.length === 0)).toBe(true);
+    for (const ort of ortOptions(data)) expect(ids(`ort=${ort.value}`)).toEqual(expect.arrayContaining(others.map((r) => r.program.id)));
+  });
+  it('lärosätet ger orten när programmet saknar egna regioner', () => {
+    expect(row('F100').item.places.ort).toEqual(['stockholm']);
+    expect(row('F143').item.places.ort).toEqual(['vastra-gotaland']);
+  });
+  it('programmets egna regioner går före lärosätena', () => {
+    // Crafoord har SLU, vars huvudort är Uppsala, men gäller Alnarp i Skåne.
+    expect(row('F147').item.places.ort).not.toContain('uppsala');
+    expect(row('F147').item.places.ort).toContain('skane');
+  });
+  it('ett lokalt program för en annan ort döljs, ett utan känd ort visas', () => {
+    expect(ids('ort=skane')).not.toContain('F100');
+    expect(ids('ort=stockholm')).toContain('F100');
+    expect(row('F113').item.places.ort).toEqual([]);
+    expect(ids('ort=skane')).toContain('F113');
+  });
+  it('nästan alla lokala program har en ort, och varje ort har minst ett program', () => {
+    const locals = rows.filter((r) => local.levels.includes(r.program.tags.geo_level));
+    expect(locals.filter((r) => r.item.places.ort.length === 0).map((r) => r.program.id)).toEqual(['F113', 'F119']);
+    for (const ort of ortOptions(data)) expect(locals.some((r) => r.item.places.ort.includes(ort.value))).toBe(true);
+  });
+  it('orten följer bara med när programmet är lokalt', () => {
+    const national = { ...row('F100').program, tags: { ...row('F100').program.tags, geo_level: 'Nationell' } };
+    expect(ortsFor(national, data, v)).toEqual([]);
   });
 });
 

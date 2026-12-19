@@ -103,10 +103,14 @@ export function buildSchemas(v: Vocabulary) {
       result: text,
       sources: z.array(sourceId).min(1),
       last_checked: isoDate,
+      /** Orterna (regionerna) som lärosätet ligger i. Används av valet "Var arbetar du?". */
+      regions: z.array(slug).min(1).optional(),
     }),
     region: z.strictObject({
       id: slug,
       name: text,
+      /** Största orterna, som visas inom parentes efter regionens namn. */
+      cities: text.optional(),
       environment: text,
       funding_paths: text,
       result: text,

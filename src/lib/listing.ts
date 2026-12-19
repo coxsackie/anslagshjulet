@@ -57,6 +57,25 @@ export function badgesFor(program: Program, v: Vocabulary): string[] {
   return [...new Set(badges)];
 }
 
+/**
+ * Orterna ett lokalt program hör till. Har programmet egna regioner gäller bara de; annars lärosätenas orter.
+ * Nationella och internationella program hör inte till någon ort och visas därför för alla orter.
+ */
+export function ortsFor(program: Program, data: Pick<Dataset, 'institutions'>, v: Vocabulary): string[] {
+  const local = v.geo_groups.find((g) => g.places)?.levels.includes(program.tags.geo_level);
+  if (!local) return [];
+  if (program.tags.regions.length > 0) return program.tags.regions;
+  const byInstitution = new Map(data.institutions.map((x) => [x.id, x.regions ?? []]));
+  return [...new Set(program.tags.institutions.flatMap((id) => byInstitution.get(id) ?? []))];
+}
+
+/** Ortens namn på sajten, t.ex. "Skåne (Lund, Malmö)". */
+export const ortLabel = (region: { name: string; cities?: string }) => (region.cities ? `${region.name} (${region.cities})` : region.name);
+
+/** Valen i "Var arbetar du?": alla regioner, i bokstavsordning. */
+export const ortOptions = (data: Pick<Dataset, 'regions'>): Option[] =>
+  data.regions.map((r) => ({ value: r.id, label: ortLabel(r) })).sort((a, b) => a.label.localeCompare(b.label, 'sv'));
+
 /** Typ av beloppsuppgift, eller null när beloppet inte är verifierat och typen inte säger något. */
 export const amountType = (p: Program) => (p.amount.startsWith('Ej verifierat') ? null : p.amount_type.toLowerCase());
 
@@ -97,7 +116,7 @@ export function buildAllRows(data: Dataset, v: Vocabulary, today: string): Row[]
           kalla: [slugify(program.source_status)],
           inom: (schedule.closes.daysLeft ?? Infinity) <= SOON_DAYS ? [String(SOON_DAYS)] : [],
         },
-        places: { larosate: t.institutions, region: t.regions },
+        places: { larosate: t.institutions, region: t.regions, ort: ortsFor(program, data, v) },
         order: { stanger: 0, oppnar: 0, finansiar: 0 },
       },
     };
@@ -129,5 +148,6 @@ export function filterOptions(data: Dataset, v: Vocabulary) {
     inom: [{ value: String(SOON_DAYS), label: `Stänger inom ${SOON_DAYS} dagar` }],
     larosate: placeOptions(data.institutions, used('institutions')),
     region: placeOptions(data.regions, used('regions')),
+    ort: ortOptions(data),
   };
 }

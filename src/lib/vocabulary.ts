@@ -21,7 +21,8 @@ export interface Vocabulary {
   support_types: string[];
   funder_types: string[];
   geo_levels: string[];
-  geo_groups: { id: string; label: string; levels: string[] }[];
+  /** places = gruppen där man kan välja ort ("Var arbetar du?"). */
+  geo_groups: { id: string; label: string; levels: string[]; places?: boolean }[];
   date_statuses: string[];
   date_precision: string[];
   date_recurrence: string[];

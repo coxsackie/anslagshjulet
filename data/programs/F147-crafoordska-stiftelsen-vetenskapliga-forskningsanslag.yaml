@@ -43,7 +43,12 @@ tags:
     - hogskolan-i-halmstad
     - blekinge-tekniska-hogskola
     - sveriges-lantbruksuniversitet
-  regions: []
+  regions:
+    - skane
+    - kronoberg
+    - kalmar-lan
+    - halland
+    - blekinge
 status: Aktiv
 sources:
   - K142
@@ -61,4 +66,17 @@ evidence:
     quote: Bidrag till forskning beviljas sökande vid Lund universitet, Malmö universitet och Linnéuniversitetet
     url: https://www.crafoord.se/ansok/villkor/vetenskaplig-forskning/
     note: Godkänt av Fotis 2026-12-15. Geografisk nivå rättad efter källans geografi.
+  - field: tags.regions
+    old: []
+    new:
+      - skane
+      - kronoberg
+      - kalmar-lan
+      - halland
+      - blekinge
+    date: 2026-12-19
+    by: human
+    quote: Bidrag till forskning beviljas sökande vid Lund universitet, Malmö universitet och Linnéuniversitetet samt Högskolorna i Kristianstad, Halmstad och Blekinge samt Sveriges Lantbruksuniversitet i Alnarp.
+    url: https://www.crafoord.se/ansok/villkor/vetenskaplig-forskning/
+    note: Godkänt av Fotis 2026-12-19 (Var arbetar du?).
 status_history: []

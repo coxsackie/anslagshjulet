@@ -4,13 +4,15 @@ import MainChoices from '../components/MainChoices.astro';
 import Base from '../layouts/Base.astro';
 import { loadDataset } from '../lib/data.ts';
 import { eventsOf } from '../lib/events.ts';
-import { buildRows } from '../lib/listing.ts';
+import { buildRows, ortOptions } from '../lib/listing.ts';
 import { todayInSweden } from '../lib/schedule.ts';
 import { loadVocabulary } from '../lib/vocabulary.ts';
 
 const vocabulary = loadVocabulary();
+const data = loadDataset();
+const orts = ortOptions(data);
 const today = todayInSweden();
-const rows = buildRows(loadDataset(), vocabulary, today).map(({ program, item }) => ({ ...item, text: '', events: eventsOf(program, today).map((e) => e.date.slice(0, 7)) }));
+const rows = buildRows(data, vocabulary, today).map(({ program, item }) => ({ ...item, text: '', events: eventsOf(program, today).map((e) => e.date.slice(0, 7)) }));
 const withEvents = rows.filter((r) => r.events.length > 0);
 const total = rows.reduce((sum, r) => sum + r.events.length, 0);
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
@@ -46,6 +48,21 @@ const items = JSON.stringify(rows).replace(/</g, '\\u003c');
         <p>Nya och ändrade program med samma val, för dig som använder en RSS-läsare som Feedly, Inoreader eller NetNewsWire. Kopiera adressen och klistra in den i läsaren.</p>
         <CalendarLinks path={`${base}/rss/alla-program.xml`} rss />
       </section>
+      <section id="ort">
+        <h2>Lokala anslag där du arbetar</h2>
+        <p>Lokala och regionala anslag har en egen kalender och ett eget RSS-flöde per ort. Prenumerera på dem som ett tillägg. Välj gärna bara nationella och internationella anslag ovan, så att inget kommer två gånger.</p>
+        <label class="field" for="ort-val">Var arbetar du?
+          <select id="ort-val">
+            <option value="">Välj ort</option>
+            {orts.map((o) => <option value={o.value}>{o.label}</option>)}
+          </select>
+        </label>
+        <div id="ort-links" hidden>
+          <p id="ort-count"></p>
+          <CalendarLinks path={`${base}/kalender/ort/${orts[0].value}.ics`} />
+          <CalendarLinks path={`${base}/rss/ort/${orts[0].value}.xml`} rss />
+        </div>
+      </section>
     </div>
   </div>
 
@@ -78,6 +95,8 @@ const items = JSON.stringify(rows).replace(/</g, '\\u003c');
   import { feedName, readForm, writeForm } from '../lib/form.ts';
 
   const form = document.querySelector<HTMLFormElement>('#choices')!;
+  // Läses innan sidan skriver om adressen.
+  const ortFromAddress = new URLSearchParams(location.search).get('ort');
   const box = document.querySelector<HTMLElement>('[data-calendar="kalender"]')!;
   const input = box.querySelector('input')!;
   const file = box.querySelector<HTMLAnchorElement>('[data-file]')!;
@@ -147,6 +166,27 @@ const items = JSON.stringify(rows).replace(/</g, '\\u003c');
     webcal.focus();
   });
   form.addEventListener('submit', (event) => event.preventDefault());
+
+  // Ortens kalender och RSS-flöde. Bara lokala och regionala program som hör till orten.
+  const ortSelect = document.querySelector<HTMLSelectElement>('#ort-val')!;
+  const ortLinks = document.querySelector<HTMLElement>('#ort-links')!;
+  function updateOrt() {
+    const ort = ortSelect.value;
+    ortLinks.hidden = !ort;
+    if (!ort) return;
+    for (const box of ortLinks.querySelectorAll<HTMLElement>('[data-calendar]')) {
+      for (const el of box.querySelectorAll<HTMLAnchorElement>('a')) el.href = swap(el.href, ort);
+      const field = box.querySelector('input')!;
+      field.value = swap(field.value, ort);
+      box.querySelector('.status')!.textContent = '';
+    }
+    const shown = items.filter((item) => item.places.ort.includes(ort));
+    const events = shown.reduce((sum, item) => sum + item.events.length, 0);
+    document.querySelector('#ort-count')!.textContent = `${shown.length} program med ${events} ${events === 1 ? 'händelse' : 'händelser'} det närmaste året.`;
+  }
+  if (ortFromAddress && [...ortSelect.options].some((o) => o.value === ortFromAddress)) ortSelect.value = ortFromAddress;
+  ortSelect.addEventListener('change', updateOrt);
+  updateOrt();
 </script>
 
 <style>
@@ -165,6 +205,9 @@ const items = JSON.stringify(rows).replace(/</g, '\\u003c');
   #chosen { font-weight: 600; }
   .number { font-size: 1.125rem; }
   .number strong { font-family: var(--font-heading); font-size: 2.75rem; line-height: 1; }
+  .field { display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 0.9375rem; }
+  .field select { min-height: 48px; padding: 0 12px; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); color: var(--text); font: inherit; font-weight: 400; }
+  #ort-links { display: flex; flex-direction: column; gap: 14px; }
   .many { margin-top: 8px; padding: 10px 12px; border-left: 4px solid var(--urgent); background: var(--section); font-size: 0.9375rem; }
   #anyway { min-height: 44px; padding: 0 16px; border: 1px solid var(--text); border-radius: 10px; background: none; color: var(--text); font: inherit; cursor: pointer; }
   .help { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 40px 56px; padding-block: 56px 64px; }

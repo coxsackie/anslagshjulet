@@ -15,6 +15,7 @@
     - K238
     - K164
   last_checked: 2026-10-23
+  cities: Göteborg, Borås
 - id: skane
   name: Skåne
   environment: Skånes universitetssjukhus; Lunds universitet
@@ -23,6 +24,7 @@
   sources:
     - K146
   last_checked: 2026-10-23
+  cities: Lund, Malmö
 - id: uppsala
   name: Uppsala
   environment: Akademiska sjukhuset; Uppsala universitet
@@ -39,6 +41,7 @@
   sources:
     - K169
   last_checked: 2026-10-23
+  cities: Umeå
 - id: ostergotland
   name: Östergötland
   environment: Universitetssjukhuset i Linköping; LiU
@@ -47,6 +50,7 @@
   sources:
     - K171
   last_checked: 2026-10-23
+  cities: Linköping
 - id: orebro-lan
   name: Örebro län
   environment: Universitetssjukhuset Örebro; Örebro universitet
@@ -64,6 +68,7 @@
     - K174
     - K175
   last_checked: 2026-10-23
+  cities: Östersund
 - id: vasternorrland
   name: Västernorrland
   environment: Regional FoU; sjukhusen i länet
@@ -73,6 +78,7 @@
     - K176
     - K177
   last_checked: 2026-10-23
+  cities: Sundsvall
 - id: norrbotten
   name: Norrbotten
   environment: Regional FoU; Sunderby sjukhus
@@ -81,6 +87,7 @@
   sources:
     - K178
   last_checked: 2026-10-23
+  cities: Luleå
 - id: dalarna
   name: Dalarna
   environment: Centrum för klinisk forskning
@@ -89,6 +96,7 @@
   sources:
     - K180
   last_checked: 2026-10-23
+  cities: Falun
 - id: gavleborg
   name: Gävleborg
   environment: Regional forskningsverksamhet
@@ -97,6 +105,7 @@
   sources:
     - K181
   last_checked: 2026-10-23
+  cities: Gävle
 - id: varmland
   name: Värmland
   environment: Centrum för klinisk forskning
@@ -105,6 +114,7 @@
   sources:
     - K182
   last_checked: 2026-10-23
+  cities: Karlstad
 - id: vastmanland
   name: Västmanland
   environment: Regional forskningsverksamhet
@@ -114,6 +124,7 @@
     - K184
     - K183
   last_checked: 2026-10-23
+  cities: Västerås
 - id: sormland
   name: Sörmland
   environment: FoU-centrum
@@ -122,6 +133,7 @@
   sources:
     - K185
   last_checked: 2026-10-23
+  cities: Eskilstuna
 - id: halland
   name: Halland
   environment: FoU och klinisk forskning
@@ -130,6 +142,7 @@
   sources:
     - K186
   last_checked: 2026-10-23
+  cities: Halmstad
 - id: jonkopings-lan
   name: Jönköpings län
   environment: Futurum
@@ -154,6 +167,7 @@
   sources:
     - K191
   last_checked: 2026-10-23
+  cities: Karlskrona
 - id: kronoberg
   name: Kronoberg
   environment: FoU Kronoberg
@@ -162,6 +176,7 @@
   sources:
     - K192
   last_checked: 2026-10-23
+  cities: Växjö
 - id: gotland
   name: Gotland
   environment: Visby lasarett; Forskningsfonden
@@ -170,3 +185,4 @@
   sources:
     - K193
   last_checked: 2026-10-23
+  cities: Visby

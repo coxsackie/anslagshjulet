@@ -24,7 +24,8 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
     ? 'Här är programmen som är knutna hit. Det kan finnas fler som bara annonseras internt.'
     : 'Vi har inte hittat något öppet program som är knutet hit. Det betyder inte att det saknas, eftersom lokala medel ibland bara annonseras internt.'}
 >
-  <p class="more"><a href={`${base}/program?${kind.path}=${id}`}>Visa även nationella och internationella program</a></p>
+  <p class="more"><a href={`${base}/program?${kind.path === 'region' ? 'ort' : 'larosate'}=${id}`}>Visa även nationella och internationella program</a></p>
+  {kind.path === 'region' && <p><a href={`${base}/prenumerera?ort=${id}#ort`}>Få lokala anslag i {name} i din kalender</a></p>}
   <section>
     <h2>Lokal information</h2>
     <dl>

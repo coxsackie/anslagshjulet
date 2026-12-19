@@ -13,14 +13,16 @@ amount_type: Ej standardiserat
 duration: Ej verifierat i offentlig källa
 notes: Cancerföreningen i Stockholm och Stiftelsen Konung Gustaf V:s Jubileumsfond är de två ingående fonderna; kontrollera aktuell stödform.
 dates:
-  opens_text: Ej verifierat
-  closes_text: Ej verifierat
-  basis: Finansiären identifierad; ansökningssida otillgänglig vid kontroll
-  status: Okänd / per utlysning
-  opens_months: []
-  opens_precision: null
-  closes_months: []
-  closes_precision: null
+  opens_text: Slutet av juni
+  closes_text: 1 september
+  basis: Återkommande period enligt fondens sida
+  status: Återkommande period – ej bekräftad för nästa omgång
+  opens_months:
+    - 6
+  opens_precision: month
+  closes_months:
+    - 9
+  closes_precision: month
   next_opening: null
   next_deadline: null
 tags:
@@ -36,10 +38,88 @@ tags:
   regions: []
 status: Aktiv
 sources:
+  - K304
   - K161
 source_status: Identifierad; detaljvillkor behöver kontrolleras
-last_checked: 2026-10-23
-checked_by: import
-next_check: 2027-04-23
-evidence: []
+last_checked: 2026-12-19
+checked_by: human
+next_check: 2027-06-01
+evidence:
+  - field: sources
+    old:
+      - K161
+    new:
+      - K304
+      - K161
+    date: 2026-12-19
+    by: human
+    quote: Radiumhemmets Forskningsfonder finansierar klinisk patientnära cancerforskning
+    url: https://rahfo.se/for-forskare/forskningsanslag/
+    note: Godkänt av Fotis 2026-12-19 efter genomgång i Chrome.
+  - field: dates.opens_text
+    old: Ej verifierat
+    new: Slutet av juni
+    date: 2026-12-19
+    by: human
+    quote: Ansökningssystemet öppnar i slutet av juni och sista ansökningsdag är den 1 september.
+    url: https://rahfo.se/for-forskare/forskningsanslag/
+    note: Godkänt av Fotis 2026-12-19 efter genomgång i Chrome.
+  - field: dates.closes_text
+    old: Ej verifierat
+    new: 1 september
+    date: 2026-12-19
+    by: human
+    quote: Ansökningssystemet öppnar i slutet av juni och sista ansökningsdag är den 1 september.
+    url: https://rahfo.se/for-forskare/forskningsanslag/
+    note: Godkänt av Fotis 2026-12-19 efter genomgång i Chrome.
+  - field: dates.basis
+    old: Finansiären identifierad; ansökningssida otillgänglig vid kontroll
+    new: Återkommande period enligt fondens sida
+    date: 2026-12-19
+    by: human
+    quote: Ansökningssystemet öppnar i slutet av juni och sista ansökningsdag är den 1 september.
+    url: https://rahfo.se/for-forskare/forskningsanslag/
+    note: Godkänt av Fotis 2026-12-19 efter genomgång i Chrome.
+  - field: dates.status
+    old: Okänd / per utlysning
+    new: Återkommande period – ej bekräftad för nästa omgång
+    date: 2026-12-19
+    by: human
+    quote: Ansökningssystemet öppnar i slutet av juni och sista ansökningsdag är den 1 september.
+    url: https://rahfo.se/for-forskare/forskningsanslag/
+    note: Godkänt av Fotis 2026-12-19 efter genomgång i Chrome.
+  - field: dates.opens_months
+    old: []
+    new:
+      - 6
+    date: 2026-12-19
+    by: human
+    quote: Ansökningssystemet öppnar i slutet av juni och sista ansökningsdag är den 1 september.
+    url: https://rahfo.se/for-forskare/forskningsanslag/
+    note: Godkänt av Fotis 2026-12-19 efter genomgång i Chrome.
+  - field: dates.opens_precision
+    old: null
+    new: month
+    date: 2026-12-19
+    by: human
+    quote: Ansökningssystemet öppnar i slutet av juni och sista ansökningsdag är den 1 september.
+    url: https://rahfo.se/for-forskare/forskningsanslag/
+    note: Godkänt av Fotis 2026-12-19 efter genomgång i Chrome.
+  - field: dates.closes_months
+    old: []
+    new:
+      - 9
+    date: 2026-12-19
+    by: human
+    quote: Ansökningssystemet öppnar i slutet av juni och sista ansökningsdag är den 1 september.
+    url: https://rahfo.se/for-forskare/forskningsanslag/
+    note: Godkänt av Fotis 2026-12-19 efter genomgång i Chrome.
+  - field: dates.closes_precision
+    old: null
+    new: month
+    date: 2026-12-19
+    by: human
+    quote: Ansökningssystemet öppnar i slutet av juni och sista ansökningsdag är den 1 september.
+    url: https://rahfo.se/for-forskare/forskningsanslag/
+    note: Godkänt av Fotis 2026-12-19 efter genomgång i Chrome.
 status_history: []

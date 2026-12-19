@@ -8,23 +8,23 @@ subject: Allergi
 eligibility: Allergiforskare i Sverige. Äldre utlysning anger att yngre forskare och doktorander prioriteras.
 career_level: Doktorand; disputerad
 geography: Sverige
-amount: Ej verifierat i offentlig källa
-amount_type: Ej standardiserat
+amount: Högst 500 000 kronor per forskningsanslag; doktorander kan söka stipendium
+amount_type: Tak
 duration: Ej verifierat i offentlig källa
 notes: Ansökan via konsulbergh.se. Prioriteringsuppgiften kommer från 2018 och ska återkontrolleras. Tidigare i Fler att verifiera.
 dates:
-  opens_text: Hösten 2026
+  opens_text: 16 oktober 2026
   closes_text: 16 december 2026
-  basis: Deadline 2026 enligt UU:s utlysningslista
-  status: Bekräftad kommande deadline
+  basis: Omgång 2026 enligt stiftelsens sida; besked i mars 2027
+  status: Senaste omgång passerad – nästa ej bekräftad
   opens_months:
-    - 9
-  opens_precision: season
+    - 10
+  opens_precision: month
   closes_months:
     - 12
   closes_precision: month
   next_opening: null
-  next_deadline: 2026-12-16
+  next_deadline: null
 tags:
   career:
     - Doktorand
@@ -39,11 +39,91 @@ tags:
   regions: []
 status: Aktiv
 sources:
+  - K306
   - K298
-  - K299
 source_status: Delvis kontrollerad
-last_checked: 2026-12-10
-checked_by: import
-next_check: 2027-05-19
-evidence: []
-status_history: []
+last_checked: 2026-12-19
+checked_by: human
+next_check: 2027-09-15
+evidence:
+  - field: sources
+    old:
+      - K298
+      - K299
+    new:
+      - K306
+      - K298
+    date: 2026-12-19
+    by: human
+    quote: Konsul Berghs stiftelse skall främja vetenskaplig forskning inom allergiområdet i Sverige.
+    url: https://www.konsulbergh.se/ansokan
+    note: Godkänt av Fotis 2026-12-19 efter genomgång i Chrome.
+  - field: amount
+    old: Ej verifierat i offentlig källa
+    new: Högst 500 000 kronor per forskningsanslag; doktorander kan söka stipendium
+    date: 2026-12-19
+    by: human
+    quote: forskningsanslag upp till ett maximalt belopp om 500 000 kronor. Doktorander kan ansökan om stipendier.
+    url: https://www.konsulbergh.se/ansokan
+    note: Godkänt av Fotis 2026-12-19 efter genomgång i Chrome.
+  - field: amount_type
+    old: Ej standardiserat
+    new: Tak
+    date: 2026-12-19
+    by: human
+    quote: forskningsanslag upp till ett maximalt belopp om 500 000 kronor. Doktorander kan ansökan om stipendier.
+    url: https://www.konsulbergh.se/ansokan
+    note: Godkänt av Fotis 2026-12-19 efter genomgång i Chrome.
+  - field: dates.opens_text
+    old: Hösten 2026
+    new: 16 oktober 2026
+    date: 2026-12-19
+    by: human
+    quote: Årets utlysning var öppen mellan den 16 oktober och den 16 december 2026. Besked lämnas i mars 2027.
+    url: https://www.konsulbergh.se/ansokan
+    note: Godkänt av Fotis 2026-12-19 efter genomgång i Chrome.
+  - field: dates.basis
+    old: Deadline 2026 enligt UU:s utlysningslista
+    new: Omgång 2026 enligt stiftelsens sida; besked i mars 2027
+    date: 2026-12-19
+    by: human
+    quote: Årets utlysning var öppen mellan den 16 oktober och den 16 december 2026. Besked lämnas i mars 2027.
+    url: https://www.konsulbergh.se/ansokan
+    note: Godkänt av Fotis 2026-12-19 efter genomgång i Chrome.
+  - field: dates.status
+    old: Bekräftad kommande deadline
+    new: Senaste omgång passerad – nästa ej bekräftad
+    date: 2026-12-19
+    by: human
+    quote: Årets utlysning var öppen mellan den 16 oktober och den 16 december 2026. Besked lämnas i mars 2027.
+    url: https://www.konsulbergh.se/ansokan
+    note: Godkänt av Fotis 2026-12-19 efter genomgång i Chrome.
+  - field: dates.next_deadline
+    old: 2026-12-16
+    new: null
+    date: 2026-12-19
+    by: human
+    quote: Årets utlysning var öppen mellan den 16 oktober och den 16 december 2026. Besked lämnas i mars 2027.
+    url: https://www.konsulbergh.se/ansokan
+    note: Godkänt av Fotis 2026-12-19 efter genomgång i Chrome.
+  - field: dates.opens_months
+    old:
+      - 9
+    new:
+      - 10
+    date: 2026-12-19
+    by: human
+    quote: Årets utlysning var öppen mellan den 16 oktober och den 16 december 2026. Besked lämnas i mars 2027.
+    url: https://www.konsulbergh.se/ansokan
+    note: Godkänt av Fotis 2026-12-19 efter genomgång i Chrome.
+  - field: dates.opens_precision
+    old: season
+    new: month
+    date: 2026-12-19
+    by: human
+    quote: Årets utlysning var öppen mellan den 16 oktober och den 16 december 2026. Besked lämnas i mars 2027.
+    url: https://www.konsulbergh.se/ansokan
+    note: Godkänt av Fotis 2026-12-19 efter genomgång i Chrome.
+status_history:
+  - date: 2026-12-19
+    note: "Omgång 2026: öppen 16 oktober–16 december. Besked i mars 2027."

@@ -8,19 +8,21 @@ subject: Rörelseorgan; demens
 eligibility: Forskare enligt stiftelsens ämnes- och anknytningskrav.
 career_level: Disputerad
 geography: Lunds universitet / Region Skåne
-amount: 50 000 / 100 000 / 150 000 SEK
-amount_type: Publicerade nivåer
+amount: Högst 200 tkr per sökande (2026)
+amount_type: Tak
 duration: Se beslut
-notes: Kontrollera om beloppsnivåerna fortfarande gäller vid nästa omgång.
+notes: Stiftelsen kallar sig Greta och Johan Kocks stiftelser. Beloppet gäller omgång 2026.
 dates:
-  opens_text: Se aktuell utlysning
-  closes_text: Se aktuell utlysning
-  basis: Period ej verifierad
-  status: Okänd / per utlysning
-  opens_months: []
-  opens_precision: null
-  closes_months: []
-  closes_precision: null
+  opens_text: 8 september 2026
+  closes_text: 18 oktober 2026 kl. 24.00
+  basis: Omgång 2026; söks en gång per år
+  status: Senaste omgång passerad – nästa ej bekräftad
+  opens_months:
+    - 9
+  opens_precision: month
+  closes_months:
+    - 10
+  closes_precision: month
   next_opening: null
   next_deadline: null
 tags:
@@ -39,10 +41,114 @@ tags:
     - skane
 status: Aktiv
 sources:
+  - K303
   - K146
 source_status: Delvis kontrollerad
-last_checked: 2026-10-23
-checked_by: import
-next_check: 2027-04-23
-evidence: []
-status_history: []
+last_checked: 2026-12-19
+checked_by: human
+next_check: 2027-08-15
+evidence:
+  - field: sources
+    old:
+      - K146
+    new:
+      - K303
+      - K146
+    date: 2026-12-19
+    by: human
+    quote: Fromma stiftelsens fond för medicinsk forskning
+    url: https://www.kockskastiftelsen.se/fromma-stiftelsen-medicin
+    note: Godkänt av Fotis 2026-12-19 efter genomgång i Chrome.
+  - field: amount
+    old: 50 000 / 100 000 / 150 000 SEK
+    new: Högst 200 tkr per sökande (2026)
+    date: 2026-12-19
+    by: human
+    quote: maximalt belopp är 200 tkr/sökande
+    url: https://www.kockskastiftelsen.se/fromma-stiftelsen-medicin
+    note: Godkänt av Fotis 2026-12-19 efter genomgång i Chrome.
+  - field: amount_type
+    old: Publicerade nivåer
+    new: Tak
+    date: 2026-12-19
+    by: human
+    quote: maximalt belopp är 200 tkr/sökande
+    url: https://www.kockskastiftelsen.se/fromma-stiftelsen-medicin
+    note: Godkänt av Fotis 2026-12-19 efter genomgång i Chrome.
+  - field: notes
+    old: Kontrollera om beloppsnivåerna fortfarande gäller vid nästa omgång.
+    new: Stiftelsen kallar sig Greta och Johan Kocks stiftelser. Beloppet gäller omgång 2026.
+    date: 2026-12-19
+    by: human
+    quote: Utlysning projektmedel för medicinsk forskning 2026- Greta och Johan Kocks Stiftelser
+    url: https://www.kockskastiftelsen.se/fromma-stiftelsen-medicin
+    note: Godkänt av Fotis 2026-12-19 efter genomgång i Chrome.
+  - field: dates.opens_text
+    old: Se aktuell utlysning
+    new: 8 september 2026
+    date: 2026-12-19
+    by: human
+    quote: "Ansökan öppnar: 2026-09-08 och stänger söndag 2026-10-18 kl 24.00."
+    url: https://www.kockskastiftelsen.se/fromma-stiftelsen-medicin
+    note: Godkänt av Fotis 2026-12-19 efter genomgång i Chrome.
+  - field: dates.closes_text
+    old: Se aktuell utlysning
+    new: 18 oktober 2026 kl. 24.00
+    date: 2026-12-19
+    by: human
+    quote: "Ansökan öppnar: 2026-09-08 och stänger söndag 2026-10-18 kl 24.00."
+    url: https://www.kockskastiftelsen.se/fromma-stiftelsen-medicin
+    note: Godkänt av Fotis 2026-12-19 efter genomgång i Chrome.
+  - field: dates.basis
+    old: Period ej verifierad
+    new: Omgång 2026; söks en gång per år
+    date: 2026-12-19
+    by: human
+    quote: söks en gång per år
+    url: https://www.kockskastiftelsen.se/fromma-stiftelsen-medicin
+    note: Godkänt av Fotis 2026-12-19 efter genomgång i Chrome.
+  - field: dates.status
+    old: Okänd / per utlysning
+    new: Senaste omgång passerad – nästa ej bekräftad
+    date: 2026-12-19
+    by: human
+    quote: "Ansökan öppnar: 2026-09-08 och stänger söndag 2026-10-18 kl 24.00."
+    url: https://www.kockskastiftelsen.se/fromma-stiftelsen-medicin
+    note: Godkänt av Fotis 2026-12-19 efter genomgång i Chrome.
+  - field: dates.opens_months
+    old: []
+    new:
+      - 9
+    date: 2026-12-19
+    by: human
+    quote: "Ansökan öppnar: 2026-09-08 och stänger söndag 2026-10-18 kl 24.00."
+    url: https://www.kockskastiftelsen.se/fromma-stiftelsen-medicin
+    note: Godkänt av Fotis 2026-12-19 efter genomgång i Chrome.
+  - field: dates.opens_precision
+    old: null
+    new: month
+    date: 2026-12-19
+    by: human
+    quote: "Ansökan öppnar: 2026-09-08 och stänger söndag 2026-10-18 kl 24.00."
+    url: https://www.kockskastiftelsen.se/fromma-stiftelsen-medicin
+    note: Godkänt av Fotis 2026-12-19 efter genomgång i Chrome.
+  - field: dates.closes_months
+    old: []
+    new:
+      - 10
+    date: 2026-12-19
+    by: human
+    quote: "Ansökan öppnar: 2026-09-08 och stänger söndag 2026-10-18 kl 24.00."
+    url: https://www.kockskastiftelsen.se/fromma-stiftelsen-medicin
+    note: Godkänt av Fotis 2026-12-19 efter genomgång i Chrome.
+  - field: dates.closes_precision
+    old: null
+    new: month
+    date: 2026-12-19
+    by: human
+    quote: "Ansökan öppnar: 2026-09-08 och stänger söndag 2026-10-18 kl 24.00."
+    url: https://www.kockskastiftelsen.se/fromma-stiftelsen-medicin
+    note: Godkänt av Fotis 2026-12-19 efter genomgång i Chrome.
+status_history:
+  - date: 2026-12-19
+    note: "Omgång 2026: öppen 8 september–18 oktober. Nästa omgång inte utlyst."

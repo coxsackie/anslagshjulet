@@ -4,18 +4,18 @@ fields:
   - medicin-halsa
 funder: alfred-osterlunds-stiftelse
 name: Forskningsanslag
-subject: Reumatiska och allergiska sjukdomar
+subject: Reumatologi, ortopedi, allergi, inflammation, medicinsk kemi, immunologi och mikrobiologi
 eligibility: Forskning som bekämpar reumatiska och allergiska sjukdomar; geografisk avgränsning ej verifierad.
 career_level: Disputerad
-geography: Sverige; kontrollera geografisk avgränsning
+geography: Sverige; historiskt företrädesvis Malmö–Lund-regionen
 amount: Projektberoende
 amount_type: Ej standardiserat
 duration: 1–3 år
-notes: Endast sekundärkälla; kontrollera stiftelsens egen information.
+notes: Ansökan lämnas på stiftelsens formulär i sex exemplar.
 dates:
   opens_text: Ej verifierat
   closes_text: 15 oktober (årligen)
-  basis: Årlig deadline enligt sekundärkälla
+  basis: Sista dag 2026 var 15 oktober enligt stiftelsens sida
   status: Återkommande period – ej bekräftad för nästa omgång
   opens_months: []
   opens_precision: null
@@ -38,10 +38,56 @@ tags:
   regions: []
 status: Aktiv
 sources:
+  - K307
+  - K308
   - K300
 source_status: Identifierad; detaljvillkor behöver kontrolleras
-last_checked: 2026-12-10
-checked_by: import
-next_check: 2027-03-18
-evidence: []
+last_checked: 2026-12-19
+checked_by: human
+next_check: 2027-08-15
+evidence:
+  - field: sources
+    old:
+      - K300
+    new:
+      - K307
+      - K308
+      - K300
+    date: 2026-12-19
+    by: human
+    quote: Sista ansökningsdag är 2026 är torsdagen den 15 oktober.
+    url: https://alfredosterlundsstiftelse.se/ans%C3%B6kan-4027437
+    note: Godkänt av Fotis 2026-12-19 efter genomgång i Chrome.
+  - field: subject
+    old: Reumatiska och allergiska sjukdomar
+    new: Reumatologi, ortopedi, allergi, inflammation, medicinsk kemi, immunologi och mikrobiologi
+    date: 2026-12-19
+    by: human
+    quote: understödja medicinsk forskning inom områdena reumatologi, ortopedi, allergi, inflammation, medicinsk kemi, immunologi och mikrobiologi
+    url: https://alfredosterlundsstiftelse.se/
+    note: Godkänt av Fotis 2026-12-19 efter genomgång i Chrome.
+  - field: geography
+    old: Sverige; kontrollera geografisk avgränsning
+    new: Sverige; historiskt företrädesvis Malmö–Lund-regionen
+    date: 2026-12-19
+    by: human
+    quote: Stiftelsen har historiskt stött vetenskapliga projekt företrädesvis i Malmö-Lundregionen.
+    url: https://alfredosterlundsstiftelse.se/
+    note: Godkänt av Fotis 2026-12-19 efter genomgång i Chrome.
+  - field: notes
+    old: Endast sekundärkälla; kontrollera stiftelsens egen information.
+    new: Ansökan lämnas på stiftelsens formulär i sex exemplar.
+    date: 2026-12-19
+    by: human
+    quote: Observera att ansökan ska lämnas i sex exemplar!
+    url: https://alfredosterlundsstiftelse.se/ans%C3%B6kan-4027437
+    note: Godkänt av Fotis 2026-12-19 efter genomgång i Chrome.
+  - field: dates.basis
+    old: Årlig deadline enligt sekundärkälla
+    new: Sista dag 2026 var 15 oktober enligt stiftelsens sida
+    date: 2026-12-19
+    by: human
+    quote: Sista ansökningsdag är 2026 är torsdagen den 15 oktober.
+    url: https://alfredosterlundsstiftelse.se/ans%C3%B6kan-4027437
+    note: Godkänt av Fotis 2026-12-19 efter genomgång i Chrome.
 status_history: []

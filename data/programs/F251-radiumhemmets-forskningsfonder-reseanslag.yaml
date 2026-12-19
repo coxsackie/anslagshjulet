@@ -1,0 +1,75 @@
+id: F251
+slug: radiumhemmets-forskningsfonder-reseanslag
+fields:
+  - medicin-halsa
+funder: radiumhemmets-forskningsfonder
+name: Reseanslag
+subject: Klinisk cancerforskning
+eligibility: Doktorander och forskare anställda vid Region Stockholm, vid organisation med uppdrag av Region Stockholm eller vid lärosäte i Stockholmsområdet. Gäller aktivt deltagande i kurser och kongresser inom klinisk cancerforskning; doktorander behöver handledarintyg.
+career_level: Doktorand; forskare
+geography: Stockholm
+amount: Hel eller delvis täckning av resa, hotell, registreringsavgift och transfer; traktamente ingår inte
+amount_type: Ej standardiserat
+duration: Per resa
+notes: Resan får börja tidigast sju dagar efter ansökningstidens utgång. Besked cirka två veckor efter varje omgång.
+dates:
+  opens_text: Ej verifierat
+  closes_text: 1 mars, 1 juni, 5 september och 1 december
+  basis: Fyra omgångar per år enligt fondens sida
+  status: Återkommande period – ej bekräftad för nästa omgång
+  opens_months: []
+  opens_precision: null
+  closes_months:
+    - 3
+    - 6
+    - 9
+    - 12
+  closes_precision: month
+  next_opening: null
+  next_deadline: null
+tags:
+  career:
+    - Doktorand
+    - Alla disputerade
+  topics:
+    - Cancer
+  support_type: Resa / vistelse
+  funder_type: Insamlings- / patientorganisation
+  geo_level: Lokal / regional
+  profession_requirement: null
+  institutions: []
+  regions:
+    - stockholm
+status: Aktiv
+sources:
+  - K305
+source_status: Primärkälla; vissa fält återstår
+last_checked: 2026-12-19
+checked_by: human
+next_check: 2027-02-15
+evidence:
+  - field: eligibility
+    old: null
+    new: Doktorander och forskare anställda vid Region Stockholm, vid organisation med uppdrag av Region Stockholm eller vid lärosäte i Stockholmsområdet. Gäller aktivt deltagande i kurser och kongresser inom klinisk cancerforskning; doktorander behöver handledarintyg.
+    date: 2026-12-19
+    by: human
+    quote: Sökande ska vara anställd vid Region Stockholm eller vid organisation som har uppdrag av Region Stockholm och/eller tillhör ett lärosäte i Stockholmsområdet.
+    url: https://rahfo.se/for-forskare/reseanslag/
+    note: Godkänt av Fotis 2026-12-19 efter genomgång i Chrome.
+  - field: amount
+    old: null
+    new: Hel eller delvis täckning av resa, hotell, registreringsavgift och transfer; traktamente ingår inte
+    date: 2026-12-19
+    by: human
+    quote: Reseanslag avser normalt att helt eller delvis täcka biljetter tur och retur med lägsta biljettkostnad (endast ekonomiklass eller motsvarande), hotellkostnader, registreringsavgift samt transfer till och från flygplats.
+    url: https://rahfo.se/for-forskare/reseanslag/
+    note: Godkänt av Fotis 2026-12-19 efter genomgång i Chrome.
+  - field: dates.closes_text
+    old: null
+    new: 1 mars, 1 juni, 5 september och 1 december
+    date: 2026-12-19
+    by: human
+    quote: Reseanslag beviljas vid fyra tillfällen per år.
+    url: https://rahfo.se/for-forskare/reseanslag/
+    note: Godkänt av Fotis 2026-12-19 efter genomgång i Chrome. Under "Sista dag att söka i respektive omgång är den:" listar sidan 1 mars, 1 juni, 5 september och 1 december.
+status_history: []

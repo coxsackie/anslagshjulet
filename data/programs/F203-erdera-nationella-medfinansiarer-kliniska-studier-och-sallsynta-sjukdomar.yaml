@@ -13,10 +13,10 @@ amount_type: Ej standardiserat
 duration: Varierar mellan utlysningar
 notes: Gemensam EU-utlysning innebär inte automatiskt att alla svenska kostnader är finansieringsbara.
 dates:
-  opens_text: Per utlysning
-  closes_text: Per utlysning
-  basis: Klinisk utlysning 2026 identifierad
-  status: Okänd / per utlysning
+  opens_text: 1 juli 2026 (intresseanmälan)
+  closes_text: 10 september 2026 (obligatorisk intresseanmälan)
+  basis: Klinisk utlysning 2026; kortansökan 15 september–29 oktober 2026
+  status: Senaste omgång passerad – nästa ej bekräftad
   opens_months: []
   opens_precision: null
   closes_months: []
@@ -40,8 +40,42 @@ status: Aktiv
 sources:
   - K213
 source_status: Delvis kontrollerad
-last_checked: 2026-10-23
-checked_by: import
+last_checked: 2026-12-19
+checked_by: human
 next_check: 2027-04-23
-evidence: []
-status_history: []
+evidence:
+  - field: dates.opens_text
+    old: Per utlysning
+    new: 1 juli 2026 (intresseanmälan)
+    date: 2026-12-19
+    by: human
+    quote: "Stage 0 – EOI (mandatory): 1 July – 10 September 2026."
+    url: https://erdera.org/call/ctc2026/
+    note: Godkänt av Fotis 2026-12-19 efter genomgång i Chrome.
+  - field: dates.closes_text
+    old: Per utlysning
+    new: 10 september 2026 (obligatorisk intresseanmälan)
+    date: 2026-12-19
+    by: human
+    quote: "Stage 0 – EOI (mandatory): 1 July – 10 September 2026."
+    url: https://erdera.org/call/ctc2026/
+    note: Godkänt av Fotis 2026-12-19 efter genomgång i Chrome.
+  - field: dates.basis
+    old: Klinisk utlysning 2026 identifierad
+    new: Klinisk utlysning 2026; kortansökan 15 september–29 oktober 2026
+    date: 2026-12-19
+    by: human
+    quote: "Stage 1 – Short Proposal: 15 September – 29 October 2026."
+    url: https://erdera.org/call/ctc2026/
+    note: Godkänt av Fotis 2026-12-19 efter genomgång i Chrome.
+  - field: dates.status
+    old: Okänd / per utlysning
+    new: Senaste omgång passerad – nästa ej bekräftad
+    date: 2026-12-19
+    by: human
+    quote: "Stage 0 – EOI (mandatory): 1 July – 10 September 2026."
+    url: https://erdera.org/call/ctc2026/
+    note: Godkänt av Fotis 2026-12-19 efter genomgång i Chrome.
+status_history:
+  - date: 2026-12-19
+    note: "Utlysning 2026: intresseanmälan 1 juli–10 september, kortansökan till 29 oktober. Nästa utlysning inte känd."

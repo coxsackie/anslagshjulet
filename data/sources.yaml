@@ -270,9 +270,10 @@
   link_checked: 2026-12-16
 - id: K046
   title: Barncancerfondens utlysningar | Barncancerfonden
-  url: https://www.barncancerfonden.se/for-forskare/forskningsanslag/sok-anslag/
-  last_checked: 2026-10-23
-  link_status: Ej kontrollerad
+  url: https://www.barncancerfonden.se/for-forskare-och-vardpersonal/forskningsanslag/sok-anslag/
+  last_checked: 2026-12-19
+  link_status: OK
+  link_checked: 2026-12-19
 - id: K047
   title: Hjärnfondens utlysningar
   url: https://www.hjarnfonden.se/forskning/for-forskare/
@@ -849,9 +850,10 @@
   link_checked: 2026-12-16
 - id: K146
   title: Anslag och ansökan av forskningsmedel - Region Skåne
-  url: https://www.skane.se/om-region-skane/forskning/for-dig-som-forskar/anslag-och-ansokan-av-forskningsmedel/
-  last_checked: 2026-10-23
-  link_status: Ej kontrollerad
+  url: https://www.skane.se/om-region-skane/vara-uppdrag/forskning/for-dig-som-forskar/anslag-och-ansokan-av-forskningsmedel
+  last_checked: 2026-12-19
+  link_status: OK
+  link_checked: 2026-12-19
 - id: K147
   title: Insamlingsstiftelsen för medicinsk forskning och övriga stiftelser
   url: https://www.umu.se/medicinsk-fakultet/forskning/insamlingsstiftelsen-for-medicinsk-forskning-och-ovriga-stiftelser/
@@ -954,9 +956,10 @@
   link_checked: 2026-12-16
 - id: K166
   title: "Karriärstöd: Från student till docent - Region Skåne"
-  url: https://www.skane.se/om-region-skane/forskning/for-dig-som-forskar/karriarstod-fran-student-till-docent/
-  last_checked: 2026-10-23
-  link_status: Ej kontrollerad
+  url: https://www.skane.se/om-region-skane/vara-uppdrag/forskning/for-dig-som-forskar/karriarstod-fran-student-till-docent
+  last_checked: 2026-12-19
+  link_status: OK
+  link_checked: 2026-12-19
 - id: K167
   title: Avtal om läkarutbildning och forskning (ALF)
   url: https://regionuppsala.se/utveckling/bidrag-och-stod/stod-till-forskning-innovation-utveckling/avtal-om-lakarutbildning-och-forskning-alf/
@@ -1761,3 +1764,39 @@
   last_checked: 2026-12-16
   link_status: OK
   link_checked: 2026-12-16
+- id: K303
+  title: Fromma stiftelsens fond för medicinsk forskning – Greta och Johan Kocks stiftelser
+  url: https://www.kockskastiftelsen.se/fromma-stiftelsen-medicin
+  last_checked: 2026-12-19
+  link_status: OK
+  link_checked: 2026-12-19
+- id: K304
+  title: Forskningsanslag – Radiumhemmets Forskningsfonder
+  url: https://rahfo.se/for-forskare/forskningsanslag/
+  last_checked: 2026-12-19
+  link_status: OK
+  link_checked: 2026-12-19
+- id: K305
+  title: Reseanslag – Radiumhemmets Forskningsfonder
+  url: https://rahfo.se/for-forskare/reseanslag/
+  last_checked: 2026-12-19
+  link_status: OK
+  link_checked: 2026-12-19
+- id: K306
+  title: Ansökan – Konsul Berghs stiftelse
+  url: https://www.konsulbergh.se/ansokan
+  last_checked: 2026-12-19
+  link_status: OK
+  link_checked: 2026-12-19
+- id: K307
+  title: Ansökan – Alfred Österlunds Stiftelse
+  url: https://alfredosterlundsstiftelse.se/ans%C3%B6kan-4027437
+  last_checked: 2026-12-19
+  link_status: OK
+  link_checked: 2026-12-19
+- id: K308
+  title: Alfred Österlunds Stiftelse – startsida
+  url: https://alfredosterlundsstiftelse.se/
+  last_checked: 2026-12-19
+  link_status: OK
+  link_checked: 2026-12-19

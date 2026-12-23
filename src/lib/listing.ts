@@ -1,3 +1,4 @@
+import { checkLevelOf } from './level.ts';
 import type { Dataset } from './data.ts';
 import { searchable, type ListItem } from './filter.ts';
 import { dateStatusOf, scheduleOf, SOON_DAYS, type Schedule } from './schedule.ts';
@@ -113,7 +114,7 @@ export function buildAllRows(data: Dataset, v: Vocabulary, today: string): Row[]
           typ: [slugify(t.funder_type)],
           niva: geoGroupsFor(t.geo_level, v),
           datum: [slugify(dateStatusOf(program, today))],
-          kalla: [slugify(program.source_status)],
+          kalla: [slugify(checkLevelOf(program, v, today).value)],
           inom: (schedule.closes.daysLeft ?? Infinity) <= SOON_DAYS ? [String(SOON_DAYS)] : [],
         },
         places: { larosate: t.institutions, region: t.regions, ort: ortsFor(program, data, v) },
@@ -144,7 +145,7 @@ export function filterOptions(data: Dataset, v: Vocabulary) {
     typ: v.funder_types.map(option),
     niva: v.geo_groups.map((g): Option => ({ value: g.id, label: g.label })),
     datum: v.date_statuses.map(option),
-    kalla: v.source_statuses.map(option),
+    kalla: v.check_levels.levels.map((l) => option(l.value)),
     inom: [{ value: String(SOON_DAYS), label: `Stänger inom ${SOON_DAYS} dagar` }],
     larosate: placeOptions(data.institutions, used('institutions')),
     region: placeOptions(data.regions, used('regions')),

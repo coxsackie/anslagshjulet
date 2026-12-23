@@ -25,7 +25,6 @@ describe('källsidan', () => {
   });
   it('alla statusar har en förklaring', () => {
     expect(Object.keys(v.link_status_help).sort()).toEqual([...v.link_statuses].sort());
-    expect(Object.keys(v.source_status_help).sort()).toEqual([...v.source_statuses].sort());
   });
   it('namn som har blivit program står inte under granskning', () => {
     expect(underReview(data).some((x) => x.moved_to)).toBe(false);

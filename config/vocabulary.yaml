@@ -127,12 +127,31 @@ source_statuses:
   - Delvis kontrollerad
   - Primärkälla; vissa fält återstår
   - Identifierad; detaljvillkor behöver kontrolleras
-# Förklaringarna som visas på metodsidan, i klarspråk. En för varje värde ovan.
-source_status_help:
-  Centrala villkor kontrollerade: Vem som kan söka, datum och belopp är kontrollerade mot källan. Inget av dem saknas.
-  Delvis kontrollerad: De flesta uppgifter är kontrollerade, men någon saknas eller är osäker. Oftast är det beloppet.
-  "Primärkälla; vissa fält återstår": Uppgifterna kommer från finansiärens egen sida, men några fält är inte genomgångna än. Oftast saknas beloppet eller bidragsperioden.
-  "Identifierad; detaljvillkor behöver kontrolleras": Vi vet att programmet finns, men villkoren är inte genomgångna. Belopp och bidragsperiod saknas nästan alltid.
+# Kontrollnivån som visas på sajten. Den räknas fram vid varje bygge ur tre uppgifter: vem som kan söka, datum och belopp.
+# Fältet source_status ovan finns kvar i programfilerna från importen, men visas inte längre (beslutat 2026-12-23).
+check_levels:
+  # Datumstatusar som räknas som kända datum.
+  known_dates: [Bekräftad kommande deadline, Återkommande period – ej bekräftad för nästa omgång, Löpande ansökan]
+  # Räknas som kända bara när månaden för öppning eller sista dag är känd.
+  known_dates_with_month: [Senaste omgång passerad – nästa ej bekräftad]
+  # Äldre kontroll än så här sänker en fullständig post en nivå.
+  max_age_days: 365
+  # Bäst först. missing = hur många av de tre uppgifterna som högst får saknas.
+  levels:
+    - value: Fullständig
+      missing: 0
+      help: Vem som kan söka, datum och belopp är kända och kontrollerade det senaste året.
+    - value: En uppgift saknas
+      missing: 1
+      help: En av de tre uppgifterna saknas, oftast beloppet eller datumet. Hit hör också fullständiga program som inte har kontrollerats på över ett år.
+    - value: Flera uppgifter saknas
+      missing: 3
+      help: Två eller alla tre uppgifterna saknas. Vi vet att programmet finns, men villkoren är inte kända.
+  # Namnen på de tre uppgifterna, som de skrivs på programsidan.
+  facts:
+    eligibility: Vem som kan söka
+    dates: Datum
+    amount: Belopp
 
 # Källsidans tekniska status på sidan /kallor. Trasig stoppar bygget, så att en ny källa måste läggas in först.
 link_statuses: [Ej kontrollerad, OK, Ändrad, Flyttad, Trasig]

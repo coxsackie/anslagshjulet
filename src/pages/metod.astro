@@ -2,6 +2,7 @@
 import Text from '../layouts/Text.astro';
 import { loadDataset } from '../lib/data.ts';
 import { todayInSweden } from '../lib/schedule.ts';
+import { checkLevelOf, knownFacts } from '../lib/level.ts';
 import { loadSite } from '../lib/site.ts';
 import { slugify } from '../lib/slug.ts';
 import { loadVocabulary } from '../lib/vocabulary.ts';
@@ -11,12 +12,13 @@ const data = loadDataset();
 const programs = data.programs.map((p) => p.data).filter((p) => p.status !== 'Avslutad');
 const { agent_active: agent } = loadSite();
 const vocabulary = loadVocabulary();
-const statuses = vocabulary.source_statuses.map((value) => ({ value, help: vocabulary.source_status_help[value], count: programs.filter((p) => p.source_status === value).length }));
+const levels = vocabulary.check_levels.levels.map((l) => ({ ...l, count: programs.filter((p) => checkLevelOf(p, vocabulary, today).value === l.value).length }));
 /** Program där beloppet fortfarande står som "Ej verifierat". Det är den vanligaste luckan. */
 const noAmount = programs.filter((p) => p.amount.startsWith('Ej verifierat')).length;
-/** En gråskala, mörkast för bäst kontrollerat. Ordningen följer source_statuses i config/vocabulary.yaml. */
-const SHADES = ['#111111', '#595959', '#9e9e9e', '#d0d0d0'];
-const checked = statuses.reduce((sum, s) => sum + s.count, 0);
+const noDates = programs.filter((p) => !knownFacts(p, vocabulary).dates).length;
+/** En gråskala, mörkast för bäst kontrollerat. Ordningen följer check_levels i config/vocabulary.yaml. */
+const SHADES = ['#111111', '#757575', '#d0d0d0'];
+const checked = levels.reduce((sum, l) => sum + l.count, 0);
 const overdue = programs.filter((p) => p.next_check < today).length;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
@@ -38,23 +40,24 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
   <h2>Belopp och behörighet</h2>
   <p>Belopp visas som text, tillsammans med vad de avser. De räknas aldrig om till en annan valuta eller till ett snittbelopp. När det är oklart vem som får söka står det på programmet, i stället för att vi döljer det för någon.</p>
 
-  <h2>Hur väl uppgifterna är kontrollerade</h2>
+  <h2 id="kontrollniva">Hur väl uppgifterna är kontrollerade</h2>
+  <p>Varje program får en kontrollnivå utifrån tre uppgifter: vem som kan söka, datum och belopp. Nivån räknas fram av sig själv, så ett program stiger när en saknad uppgift bekräftas.</p>
   <figure class="levels">
     <div class="bar" aria-hidden="true">
-      {statuses.map((s, i) => s.count > 0 && <a tabindex="-1" href={`${base}/program?kalla=${slugify(s.value)}`} title={`${s.value}: ${s.count} program`} style={`flex:${s.count};background:${SHADES[i]}`} />)}
+      {levels.map((l, i) => l.count > 0 && <a tabindex="-1" href={`${base}/program?kalla=${slugify(l.value)}`} title={`${l.value}: ${l.count} program`} style={`flex:${l.count};background:${SHADES[i]}`} />)}
     </div>
     <ul class="labels" role="list">
-      {statuses.map((s, i) => s.count > 0 && (
+      {levels.map((l, i) => (
         <li>
-          <a href={`${base}/program?kalla=${slugify(s.value)}`}><i style={`background:${SHADES[i]}`} aria-hidden="true" />{s.count} program</a>
-          <span class="level">{s.value}</span>
-          <span>{s.help}</span>
+          <a href={`${base}/program?kalla=${slugify(l.value)}`}><i style={`background:${SHADES[i]}`} aria-hidden="true" />{l.count} program</a>
+          <span class="level">{l.value}</span>
+          <span>{l.help}</span>
         </li>
       ))}
     </ul>
-    <figcaption class="visually-hidden">Fördelning av {checked} program efter hur väl uppgifterna är kontrollerade.</figcaption>
+    <figcaption class="visually-hidden">Fördelning av {checked} program efter kontrollnivå.</figcaption>
   </figure>
-  <p>Målet är att alla program ska nå den mörkaste nivån. Det som oftast saknas är beloppet: i dag står det ”Ej verifierat” för {noAmount} program. Varje vecka bekräftar agenterna nya uppgifter med citat från källan, och varje januari går vi igenom de program som fortfarande har luckor.</p>
+  <p>Målet är att alla program ska bli fullständiga. Det som oftast saknas är beloppet, för {noAmount} program, och datumet, för {noDates}. Varje vecka bekräftar agenterna nya uppgifter med citat från källan, och varje januari går vi igenom de program som fortfarande har luckor. Vet du något vi saknar? <a href={`${base}/tyck-till`}>Tipsa oss</a>.</p>
 
   <h2>Så uppdateras uppgifterna</h2>
   <p>Varje program har ett datum för nästa kontroll, som helst ligger före nästa öppning. {overdue > 0 && `Just nu har ${overdue} program passerat sin planerade kontroll. Det står på programmets sida.`}</p>
@@ -90,10 +93,10 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
   .levels .bar { display: flex; gap: 2px; height: 16px; }
   .levels .bar a { border-radius: 2px; }
   .levels .bar a:hover { outline: 2px solid var(--text); outline-offset: 1px; }
-  .labels { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 28px; margin: 16px 0 0; padding: 0; list-style: none; }
+  .labels { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px 28px; margin: 16px 0 0; padding: 0; list-style: none; }
   .labels li { display: flex; flex-direction: column; gap: 4px; min-width: 0; font-size: 0.875rem; line-height: 1.4; color: var(--text-secondary); }
   .labels .level { font-weight: 600; color: var(--text); }
   .labels a { display: inline-flex; align-items: center; gap: 6px; font-size: 1.125rem; font-weight: 700; color: var(--text); }
   .labels i { width: 10px; height: 10px; border-radius: 2px; flex: none; }
-  @media (max-width: 560px) { .labels { grid-template-columns: minmax(0, 1fr); } }
+  @media (max-width: 640px) { .labels { grid-template-columns: minmax(0, 1fr); } }
 </style>

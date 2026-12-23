@@ -9,6 +9,9 @@ interface CareerTag {
   label?: string;
 }
 
+/** De tre uppgifter som avgör kontrollnivån. */
+export type Fact = 'eligibility' | 'dates' | 'amount';
+
 export interface WheelView { id: string; groups: string[]; label: string }
 
 export interface Vocabulary {
@@ -31,7 +34,13 @@ export interface Vocabulary {
   source_statuses: string[];
   link_statuses: string[];
   link_status_help: Record<string, string>;
-  source_status_help: Record<string, string>;
+  check_levels: {
+    known_dates: string[];
+    known_dates_with_month: string[];
+    max_age_days: number;
+    levels: { value: string; missing: number; help: string }[];
+    facts: Record<Fact, string>;
+  };
   checked_by: string[];
   attention: { value: string; label: string; text: string }[];
   wheel: { views: WheelView[]; rings: { id: string; label: string; tags: string[] }[] };

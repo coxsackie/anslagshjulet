@@ -1,4 +1,5 @@
 import type { Dataset } from './data.ts';
+import { checkLevelOf } from './level.ts';
 import { dateStatusOf } from './schedule.ts';
 import type { Program } from './schema.ts';
 import type { Vocabulary } from './vocabulary.ts';
@@ -45,7 +46,7 @@ export function columnsFor({ data, vocabulary: v, today, urlOf }: Context): Colu
     column('Lärosäte eller region', 26, 'Ifyllt när programmet är knutet till en plats.', (p) => list([...p.tags.institutions, ...p.tags.regions].map((id) => places.get(id)!))),
     column('Bra att veta', 40, '', (p) => p.notes ?? ''),
     column('Programstatus', 13, 'Avslutade program finns kvar i filen.', (p) => p.status),
-    column('Källstatus', 28, 'Hur väl uppgifterna är kontrollerade.', (p) => p.source_status),
+    column('Kontrollnivå', 24, 'Räknas fram ur vem som kan söka, datum och belopp. Se Källor och metod.', (p) => checkLevelOf(p, v, today).value),
     column('Senast kontrollerad', 14, 'ÅÅÅÅ-MM-DD.', (p) => p.last_checked),
     column('Källor', 50, 'Webbadresser, skilda med mellanslag.', (p) => p.sources.map((id) => sources.get(id)!).join(' ')),
     column('Sida på Anslagshjulet', 44, '', (p) => urlOf(p.slug)),

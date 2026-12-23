@@ -4,6 +4,7 @@ import YearLine from '../../components/YearLine.astro';
 import Base from '../../layouts/Base.astro';
 import { eventsOf } from '../../lib/events.ts';
 import { loadDataset } from '../../lib/data.ts';
+import { checkLevelOf, missingText } from '../../lib/level.ts';
 import { amountType, buildAllRows, buildRows, careerLabel, type Row } from '../../lib/listing.ts';
 import { dateStatusOf, daysText, shortDate, todayInSweden, URGENT_DAYS } from '../../lib/schedule.ts';
 import type { Source } from '../../lib/schema.ts';
@@ -51,6 +52,8 @@ const career = p.tags.career.filter((t) => !badgeTags.includes(t));
 const ended = p.status === 'Avslutad';
 const paused = p.status === 'Pausad';
 const dateStatus = dateStatusOf(p, today);
+const level = checkLevelOf(p, vocabulary, today);
+const missing = missingText(level, vocabulary);
 const plan = yearPlan(p, today);
 const unconfirmed = plan?.open.some((s) => !s.confirmed);
 const events = eventsOf(p, today);
@@ -202,7 +205,8 @@ const structured = {
         <div class="box">
           <h2 class="eyebrow">Källa och status</h2>
           <ul role="list">{sources.map((s) => <li><a href={s.url} rel="noopener">{s.title}</a></li>)}</ul>
-          <p>{p.source_status}</p>
+          <p><a href={`${base}/metod#kontrollniva`}>Kontrollnivå</a>: <strong>{level.value}</strong>.{missing && ` ${missing}.`}{level.old && ' Inte kontrollerad på över ett år.'}</p>
+          {missing && <p><a href={`${base}/tyck-till`}>Vet du mer? Tipsa oss</a></p>}
           <p>Senast kontrollerad {shortDate(p.last_checked)}, {planned} {shortDate(p.next_check)}.</p>
           {quotes.length > 0 && (
             <details>

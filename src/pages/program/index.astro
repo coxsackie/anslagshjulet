@@ -157,8 +157,11 @@ const items = JSON.stringify(rows.map((r) => r.item)).replace(/</g, '\\u003c');
     form.querySelector<HTMLInputElement>('[name=steg]')!.focus();
   });
 
-  // Äldre länkar använde region=…; regionerna är samma som orterna.
   const wanted = new URLSearchParams(location.search);
+  // Äldre länkar använde de fyra kontrollnivåerna från importen. De finns inte längre, så valet släpps.
+  const levels = new Set([...form.querySelectorAll<HTMLInputElement>('[name="kalla"]')].map((el) => el.value));
+  for (const value of wanted.getAll('kalla')) if (!levels.has(value)) wanted.delete('kalla', value);
+  // Äldre länkar använde region=…; regionerna är samma som orterna.
   if (wanted.has('region')) {
     if (!wanted.has('ort')) wanted.set('ort', wanted.get('region')!);
     wanted.delete('region');

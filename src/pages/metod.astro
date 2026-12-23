@@ -11,6 +11,9 @@ const data = loadDataset();
 const programs = data.programs.map((p) => p.data).filter((p) => p.status !== 'Avslutad');
 const { agent_active: agent } = loadSite();
 const statuses = loadVocabulary().source_statuses.map((value) => ({ value, count: programs.filter((p) => p.source_status === value).length }));
+/** En gråskala, mörkast för bäst kontrollerat. Ordningen följer source_statuses i config/vocabulary.yaml. */
+const SHADES = ['#111111', '#595959', '#9e9e9e', '#d0d0d0'];
+const checked = statuses.reduce((sum, s) => sum + s.count, 0);
 const overdue = programs.filter((p) => p.next_check < today).length;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
@@ -33,9 +36,20 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
   <p>Belopp visas som text, tillsammans med vad de avser. De räknas aldrig om till en annan valuta eller till ett snittbelopp. När det är oklart vem som får söka står det på programmet, i stället för att vi döljer det för någon.</p>
 
   <h2>Hur väl uppgifterna är kontrollerade</h2>
-  <dl class="rows">
-    {statuses.map((s) => <div><dt><a href={`${base}/program?kalla=${slugify(s.value)}`}>{s.count} program</a></dt><dd>{s.value}</dd></div>)}
-  </dl>
+  <figure class="levels">
+    <div class="bar" aria-hidden="true">
+      {statuses.map((s, i) => s.count > 0 && <a tabindex="-1" href={`${base}/program?kalla=${slugify(s.value)}`} title={`${s.value}: ${s.count} program`} style={`flex:${s.count};background:${SHADES[i]}`} />)}
+    </div>
+    <ul class="labels" role="list">
+      {statuses.map((s, i) => s.count > 0 && (
+        <li>
+          <a href={`${base}/program?kalla=${slugify(s.value)}`}><i style={`background:${SHADES[i]}`} aria-hidden="true" />{s.count} program</a>
+          <span>{s.value}</span>
+        </li>
+      ))}
+    </ul>
+    <figcaption class="visually-hidden">Fördelning av {checked} program efter hur väl uppgifterna är kontrollerade.</figcaption>
+  </figure>
 
   <h2>Så uppdateras uppgifterna</h2>
   <p>Varje program har ett datum för nästa kontroll, som helst ligger före nästa öppning. {overdue > 0 && `Just nu har ${overdue} program passerat sin planerade kontroll. Det står på programmets sida.`}</p>
@@ -57,3 +71,16 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
   <h2>Följ ändringarna</h2>
   <p>Nya och ändrade program finns i ett <a href={`${base}/prenumerera#rss`}>RSS-flöde</a>, för den som använder en RSS-läsare. Du kan också <a href={`${base}/ladda-ner`}>ladda ner all data</a>.</p>
 </Text>
+
+<style>
+  .levels { max-width: 820px; margin: 0; }
+  .levels .bar { display: flex; gap: 2px; height: 16px; }
+  .levels .bar a { border-radius: 2px; }
+  .levels .bar a:hover { outline: 2px solid var(--text); outline-offset: 1px; }
+  .labels { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px 20px; margin: 12px 0 0; padding: 0; list-style: none; }
+  .labels li { display: flex; flex-direction: column; gap: 2px; min-width: 0; font-size: 0.875rem; line-height: 1.35; color: var(--text-secondary); }
+  .labels a { display: inline-flex; align-items: center; gap: 6px; font-size: 1.125rem; font-weight: 700; color: var(--text); }
+  .labels i { width: 10px; height: 10px; border-radius: 2px; flex: none; }
+  @media (max-width: 760px) { .labels { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 420px) { .labels { grid-template-columns: minmax(0, 1fr); } }
+</style>

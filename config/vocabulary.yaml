@@ -127,6 +127,12 @@ source_statuses:
   - Delvis kontrollerad
   - Primärkälla; vissa fält återstår
   - Identifierad; detaljvillkor behöver kontrolleras
+# Förklaringarna som visas på metodsidan, i klarspråk. En för varje värde ovan.
+source_status_help:
+  Centrala villkor kontrollerade: Vem som kan söka, datum och belopp är kontrollerade mot källan. Inget av dem saknas.
+  Delvis kontrollerad: De flesta uppgifter är kontrollerade, men någon saknas eller är osäker. Oftast är det beloppet.
+  "Primärkälla; vissa fält återstår": Uppgifterna kommer från finansiärens egen sida, men några fält är inte genomgångna än. Oftast saknas beloppet eller bidragsperioden.
+  "Identifierad; detaljvillkor behöver kontrolleras": Vi vet att programmet finns, men villkoren är inte genomgångna. Belopp och bidragsperiod saknas nästan alltid.
 
 # Källsidans tekniska status på sidan /kallor. Trasig stoppar bygget, så att en ny källa måste läggas in först.
 link_statuses: [Ej kontrollerad, OK, Ändrad, Flyttad, Trasig]

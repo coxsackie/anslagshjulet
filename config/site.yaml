@@ -6,7 +6,7 @@ beta: true
 # Adressen på sidan "Tyck till". Loopia vidarebefordrar mejlen till Fotis inkorg.
 contact_email: kontakt@anslagshjulet.se
 # Sätts till true när agenten uppdaterar sajten på riktigt (steg j). Styr texten på metodsidan.
-agent_active: false
+agent_active: true
 # Adressen till GoatCounter, t.ex. https://KOD.goatcounter.com/count. null = besök räknas inte.
 # Måste vara ifylld vid publiceringen (steg i), eftersom integritetssidan beskriver räkningen.
 statistics_url: https://fotis-anslagshjulet.goatcounter.com/count

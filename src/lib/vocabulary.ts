@@ -31,6 +31,7 @@ export interface Vocabulary {
   source_statuses: string[];
   link_statuses: string[];
   link_status_help: Record<string, string>;
+  source_status_help: Record<string, string>;
   checked_by: string[];
   attention: { value: string; label: string; text: string }[];
   wheel: { views: WheelView[]; rings: { id: string; label: string; tags: string[] }[] };

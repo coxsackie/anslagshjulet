@@ -53,7 +53,7 @@ const items = JSON.stringify(rows).replace(/</g, '\\u003c');
         <p>Lokala och regionala anslag har en egen kalender och ett eget RSS-flöde per ort. Prenumerera på dem som ett tillägg. Välj gärna bara nationella och internationella anslag ovan, så att inget kommer två gånger.</p>
         <fieldset class="orts">
           <legend>Var arbetar du? Välj en eller flera orter.</legend>
-          {orts.map((o) => <label><input type="checkbox" name="ort-val" value={o.value} /><span>{o.label}</span></label>)}
+          {orts.map((o) => <label><input type="checkbox" name="ort-val" value={o.value} autocomplete="off" /><span>{o.label}</span></label>)}
         </fieldset>
         {orts.map((o) => (
           <div class="ort-links" data-ort-links={o.value} hidden>
@@ -84,7 +84,7 @@ const items = JSON.stringify(rows).replace(/</g, '\\u003c');
         <div><dt>Google Kalender</dt><dd>Kopiera adressen. I Google Kalender på datorn: plustecknet vid <em>Andra kalendrar</em>, sedan <em>Från webbadress</em>. Google hämtar inte påminnelserna, så lägg till egna i kalenderns inställningar.</dd></div>
         <div><dt>Outlook</dt><dd>Kopiera adressen. I Outlook på webben: <em>Lägg till kalender</em>, sedan <em>Prenumerera från webben</em>.</dd></div>
       </dl>
-      <p>Hämtar du kalendern som fil uppdateras den inte. Menyernas namn kan ändras av tillverkarna.</p>
+      <p>Hämtar du kalendern som fil uppdateras den inte. Lägg den då i en ny, tom kalender, så blandas händelserna inte med dina egna och du kan ta bort alla på en gång. Menyernas namn kan ändras av tillverkarna.</p>
     </div>
   </section>
 
@@ -180,11 +180,14 @@ const items = JSON.stringify(rows).replace(/</g, '\\u003c');
       block.querySelector('[data-ort-count]')!.textContent = `${shown.length} program med ${events} ${events === 1 ? 'händelse' : 'händelser'} det närmaste året.`;
     }
   }
-  for (const el of ortBoxes) {
-    el.checked = ortsFromAddress.includes(el.value);
-    el.addEventListener('change', updateOrt);
-  }
-  updateOrt();
+  // Webbläsaren kan fylla i kryss från ett tidigare besök. Adressen gäller.
+  const fromAddress = () => {
+    for (const el of ortBoxes) el.checked = ortsFromAddress.includes(el.value);
+    updateOrt();
+  };
+  for (const el of ortBoxes) el.addEventListener('change', updateOrt);
+  fromAddress();
+  addEventListener('pageshow', (event) => { if (!event.persisted) fromAddress(); });
 </script>
 
 <style>
@@ -209,7 +212,7 @@ const items = JSON.stringify(rows).replace(/</g, '\\u003c');
   .orts input { accent-color: var(--text); flex: none; width: 16px; height: 16px; margin: 0; transform: translateY(2px); }
   .ort-links { display: flex; flex-direction: column; gap: 14px; padding-top: 14px; border-top: 1px solid var(--line); }
   .ort-links h3 { margin: 0; font-size: 1.125rem; }
-  .many { margin-top: 8px; padding: 10px 12px; border-left: 4px solid var(--urgent); background: var(--section); font-size: 0.9375rem; }
+  .many { margin-top: 8px; padding: 10px 12px; background: var(--section); font-size: 0.9375rem; }
   #anyway { min-height: 44px; padding: 0 16px; border: 1px solid var(--text); border-radius: 10px; background: none; color: var(--text); font: inherit; cursor: pointer; }
   .help { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 40px 56px; padding-block: 56px 64px; }
   .help p { max-width: 560px; margin-top: 16px; font-size: 0.9375rem; color: var(--text-secondary); }

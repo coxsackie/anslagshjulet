@@ -57,6 +57,7 @@ const withoutYear = (date: string) => date.replace(/ \d{4}$/, '');
         <h2>Stänger snart</h2>
         {soon.length > 0 && <a id="soon-link" href={`${base}/program?inom=${SOON_DAYS}`}>Alla {soon.length} som stänger inom {SOON_DAYS} dagar</a>}
       </div>
+      <p class="explain">Startsidan visar bara det som är aktuellt nu: program med en bekräftad sista dag inom {SOON_DAYS} dagar, och längre ned de som öppnar snart. Alla {rows.length} program, även de utan bekräftat datum, finns i <a data-to="program" href={`${base}/program`}>listan Alla program</a>, där du kan söka och filtrera mer, och månad för månad i <a data-to="arshjulet" href={`${base}/arshjulet`}>Årshjulet</a>.</p>
       {/* Rollerna skrivs ut eftersom raderna ritas om på mobil och annars tappar tabellens struktur i skärmläsare. */}
       {soon.length === 0 ? <p>Inget program har en bekräftad sista dag inom {SOON_DAYS} dagar.</p> : (
         <table role="table" id="soon">
@@ -76,6 +77,10 @@ const withoutYear = (date: string) => date.replace(/ \d{4}$/, '');
       )}
       <p id="soon-none" hidden>Inget program som passar dina val har en bekräftad sista dag inom {SOON_DAYS} dagar.</p>
       <p class="note">Här visas bara bekräftade datum. Dagarna är räknade från {shortDate(today)}.</p>
+      <p class="more">
+        <a class="button" data-to="program" data-count href={`${base}/program`}>Visa alla {rows.length} program</a>
+        <a data-to="arshjulet" href={`${base}/arshjulet`}>Se hela året i Årshjulet</a>
+      </p>
     </div>
   </section>
 
@@ -112,6 +117,7 @@ const withoutYear = (date: string) => date.replace(/ \d{4}$/, '');
   import { readForm } from '../lib/form.ts';
 
   const form = document.querySelector<HTMLFormElement>('#choices')!;
+  const base = form.action.replace(/\/program\/?$/, '');
   const button = document.querySelector<HTMLButtonElement>('#show')!;
   const dimmed = document.querySelector<HTMLElement>('#dimmed')!;
   const items: ListItem[] = JSON.parse(document.querySelector('#items')!.textContent!);
@@ -149,7 +155,17 @@ const withoutYear = (date: string) => date.replace(/ \d{4}$/, '');
     dimmed.hidden = !document.querySelector(`.wheel[data-view="${view.id}"] .off`);
   }
 
+  /** Länkarna till listan och årshjulet tar med valen, så att man ser samma program där. */
+  function updateLinks(params: URLSearchParams, shown: Set<string>) {
+    const query = params.size ? `?${params}` : '';
+    for (const link of document.querySelectorAll<HTMLAnchorElement>('[data-to]')) {
+      link.href = `${base}/${link.dataset.to}${query}`;
+      if (link.hasAttribute('data-count')) link.textContent = params.size ? `Visa mina ${shown.size} program` : `Visa alla ${items.length} program`;
+    }
+  }
+
   function updateLists(params: URLSearchParams, shown: Set<string>) {
+    updateLinks(params, shown);
     const soon = showFirst('#soon', shown, limits.soon);
     for (const el of document.querySelectorAll('[data-soon]')) el.textContent = String(soon);
     const table = document.querySelector<HTMLElement>('#soon');
@@ -212,6 +228,8 @@ const withoutYear = (date: string) => date.replace(/ \d{4}$/, '');
   .left { font-family: var(--font-mono); font-size: 0.875rem; white-space: nowrap; }
   .urgent .day, .urgent .left { color: var(--urgent); }
   .note { font-size: 0.875rem; color: var(--text-muted); }
+  .explain { max-width: 720px; color: var(--text-secondary); }
+  .more { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; }
 
   .prepare { background: var(--section); border-block: 1px solid var(--line); }
   .prepare p { max-width: 720px; color: var(--text-secondary); }

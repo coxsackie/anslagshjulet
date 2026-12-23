@@ -35,9 +35,10 @@ export function matches(item: ListItem, params: URLSearchParams): boolean {
     if (chosen.length > 0 && !chosen.some((value) => item.facets[facet].includes(value))) return false;
   }
 
-  // Ett program döljs bara om det är knutet till andra platser än den valda. Räcker att en av platserna stämmer.
-  const tied = PLACES.filter((place) => params.get(place) && item.places[place].length > 0);
-  if (tied.length > 0 && !tied.some((place) => item.places[place].includes(params.get(place)!))) return false;
+  // Ett program döljs bara om det är knutet till andra platser än de valda. Räcker att en av platserna stämmer.
+  const chosenAt = (place: Place) => params.getAll(place).filter(Boolean);
+  const tied = PLACES.filter((place) => chosenAt(place).length > 0 && item.places[place].length > 0);
+  if (tied.length > 0 && !tied.some((place) => chosenAt(place).some((value) => item.places[place].includes(value)))) return false;
 
   return searchable(params.get('q') ?? '').split(' ').every((word) => hasWord(item.text, word));
 }

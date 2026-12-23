@@ -1,0 +1,51 @@
+---
+import type { Option } from '../lib/listing.ts';
+import Choices from './Choices.astro';
+
+/**
+ * Ett val där man kan kryssa i flera alternativ, hopfällt så att det inte tar plats.
+ * Rubriken visar vad som är valt: "Alla områden", "Cancer, Barn och unga" eller "3 valda".
+ * groups = alternativ i grupper med egna rubriker; utan rubrik blir det en enda grupp.
+ */
+interface Props { label: string; name: string; groups: { label?: string; options: Option[] }[]; none: string; hint?: string; open?: boolean }
+const { label, name, groups, none, hint, open = false } = Astro.props;
+const id = `picker-${name}`;
+---
+<details class="picker" data-picker data-none={none} open={open}>
+  <summary><span class="label">{label}</span> <span class="chosen" aria-live="polite">{none}</span></summary>
+  <div class:list={['groups', { single: groups.length === 1 }]} aria-describedby={hint ? `${id}-hint` : undefined}>
+    {groups.map((g) => <Choices legend={g.label ?? label} name={name} options={g.options} hideLegend={!g.label} />)}
+  </div>
+  {hint && <p class="hint" id={`${id}-hint`}>{hint}</p>}
+</details>
+
+<script>
+  /** Rubriken visar valen. Upp till två namn skrivs ut, fler räknas. */
+  function sync(picker: HTMLElement) {
+    const chosen = [...picker.querySelectorAll<HTMLInputElement>('input:checked')].map((el) => el.nextElementSibling?.textContent ?? el.value);
+    picker.querySelector('.chosen')!.textContent = chosen.length === 0 ? picker.dataset.none! : chosen.length <= 2 ? chosen.join(', ') : `${chosen.length} valda`;
+  }
+  for (const picker of document.querySelectorAll<HTMLElement>('[data-picker]')) {
+    const form = picker.closest('form');
+    picker.addEventListener('input', () => sync(picker));
+    // Sidan fyller i valen från adressen, eller tömmer dem, utan att något input-händelse skickas.
+    form?.addEventListener('input', () => sync(picker));
+    form?.addEventListener('reset', () => setTimeout(() => sync(picker)));
+    addEventListener('pageshow', () => sync(picker));
+    setTimeout(() => sync(picker));
+  }
+</script>
+
+<style>
+  .picker { max-width: 720px; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); }
+  summary { min-height: 48px; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; padding: 8px 14px; cursor: pointer; font-size: 0.9375rem; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: '+'; margin-left: auto; font-family: var(--font-mono); }
+  .picker[open] > summary::after { content: '–'; }
+  .label { font-weight: 600; }
+  .chosen { color: var(--text-secondary); }
+  .groups { columns: 2 240px; column-gap: 28px; padding: 4px 14px 8px; border-top: 1px solid var(--line); }
+  .groups.single { columns: 2 180px; }
+  .groups :global(fieldset) { break-inside: avoid; padding-block: 8px; }
+  .hint { padding: 0 14px 12px; font-size: 0.875rem; color: var(--text-muted); }
+</style>

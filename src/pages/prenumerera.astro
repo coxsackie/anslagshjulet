@@ -51,17 +51,18 @@ const items = JSON.stringify(rows).replace(/</g, '\\u003c');
       <section id="ort">
         <h2>Lokala anslag där du arbetar</h2>
         <p>Lokala och regionala anslag har en egen kalender och ett eget RSS-flöde per ort. Prenumerera på dem som ett tillägg. Välj gärna bara nationella och internationella anslag ovan, så att inget kommer två gånger.</p>
-        <label class="field" for="ort-val">Var arbetar du?
-          <select id="ort-val">
-            <option value="">Välj ort</option>
-            {orts.map((o) => <option value={o.value}>{o.label}</option>)}
-          </select>
-        </label>
-        <div id="ort-links" hidden>
-          <p id="ort-count"></p>
-          <CalendarLinks path={`${base}/kalender/ort/${orts[0].value}.ics`} />
-          <CalendarLinks path={`${base}/rss/ort/${orts[0].value}.xml`} rss />
-        </div>
+        <fieldset class="orts">
+          <legend>Var arbetar du? Välj en eller flera orter.</legend>
+          {orts.map((o) => <label><input type="checkbox" name="ort-val" value={o.value} /><span>{o.label}</span></label>)}
+        </fieldset>
+        {orts.map((o) => (
+          <div class="ort-links" data-ort-links={o.value} hidden>
+            <h3>{o.label}</h3>
+            <p data-ort-count></p>
+            <CalendarLinks path={`${base}/kalender/ort/${o.value}.ics`} />
+            <CalendarLinks path={`${base}/rss/ort/${o.value}.xml`} rss />
+          </div>
+        ))}
       </section>
     </div>
   </div>
@@ -96,7 +97,7 @@ const items = JSON.stringify(rows).replace(/</g, '\\u003c');
 
   const form = document.querySelector<HTMLFormElement>('#choices')!;
   // Läses innan sidan skriver om adressen.
-  const ortFromAddress = new URLSearchParams(location.search).get('ort');
+  const ortsFromAddress = new URLSearchParams(location.search).getAll('ort');
   const box = document.querySelector<HTMLElement>('[data-calendar="kalender"]')!;
   const input = box.querySelector('input')!;
   const file = box.querySelector<HTMLAnchorElement>('[data-file]')!;
@@ -167,25 +168,22 @@ const items = JSON.stringify(rows).replace(/</g, '\\u003c');
   });
   form.addEventListener('submit', (event) => event.preventDefault());
 
-  // Ortens kalender och RSS-flöde. Bara lokala och regionala program som hör till orten.
-  const ortSelect = document.querySelector<HTMLSelectElement>('#ort-val')!;
-  const ortLinks = document.querySelector<HTMLElement>('#ort-links')!;
+  // Ortens kalender och RSS-flöde, ett par per vald ort. Bara lokala och regionala program som hör till orten.
+  const ortBoxes = [...document.querySelectorAll<HTMLInputElement>('[name="ort-val"]')];
   function updateOrt() {
-    const ort = ortSelect.value;
-    ortLinks.hidden = !ort;
-    if (!ort) return;
-    for (const box of ortLinks.querySelectorAll<HTMLElement>('[data-calendar]')) {
-      for (const el of box.querySelectorAll<HTMLAnchorElement>('a')) el.href = swap(el.href, ort);
-      const field = box.querySelector('input')!;
-      field.value = swap(field.value, ort);
-      box.querySelector('.status')!.textContent = '';
+    for (const el of ortBoxes) {
+      const block = document.querySelector<HTMLElement>(`[data-ort-links="${CSS.escape(el.value)}"]`)!;
+      block.hidden = !el.checked;
+      if (!el.checked) continue;
+      const shown = items.filter((item) => item.places.ort.includes(el.value));
+      const events = shown.reduce((sum, item) => sum + item.events.length, 0);
+      block.querySelector('[data-ort-count]')!.textContent = `${shown.length} program med ${events} ${events === 1 ? 'händelse' : 'händelser'} det närmaste året.`;
     }
-    const shown = items.filter((item) => item.places.ort.includes(ort));
-    const events = shown.reduce((sum, item) => sum + item.events.length, 0);
-    document.querySelector('#ort-count')!.textContent = `${shown.length} program med ${events} ${events === 1 ? 'händelse' : 'händelser'} det närmaste året.`;
   }
-  if (ortFromAddress && [...ortSelect.options].some((o) => o.value === ortFromAddress)) ortSelect.value = ortFromAddress;
-  ortSelect.addEventListener('change', updateOrt);
+  for (const el of ortBoxes) {
+    el.checked = ortsFromAddress.includes(el.value);
+    el.addEventListener('change', updateOrt);
+  }
   updateOrt();
 </script>
 
@@ -205,9 +203,12 @@ const items = JSON.stringify(rows).replace(/</g, '\\u003c');
   #chosen { font-weight: 600; }
   .number { font-size: 1.125rem; }
   .number strong { font-family: var(--font-heading); font-size: 2.75rem; line-height: 1; }
-  .field { display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 0.9375rem; }
-  .field select { min-height: 48px; padding: 0 12px; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); color: var(--text); font: inherit; font-weight: 400; }
-  #ort-links { display: flex; flex-direction: column; gap: 14px; }
+  .orts { display: flex; flex-direction: column; margin: 0; padding: 0; border: 0; min-width: 0; }
+  .orts legend { padding: 0; margin-bottom: 6px; font-weight: 600; font-size: 0.9375rem; }
+  .orts label { display: flex; align-items: baseline; gap: 10px; padding-block: 4px; font-size: 0.9375rem; cursor: pointer; }
+  .orts input { accent-color: var(--text); flex: none; width: 16px; height: 16px; margin: 0; transform: translateY(2px); }
+  .ort-links { display: flex; flex-direction: column; gap: 14px; padding-top: 14px; border-top: 1px solid var(--line); }
+  .ort-links h3 { margin: 0; font-size: 1.125rem; }
   .many { margin-top: 8px; padding: 10px 12px; border-left: 4px solid var(--urgent); background: var(--section); font-size: 0.9375rem; }
   #anyway { min-height: 44px; padding: 0 16px; border: 1px solid var(--text); border-radius: 10px; background: none; color: var(--text); font: inherit; cursor: pointer; }
   .help { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 40px 56px; padding-block: 56px 64px; }

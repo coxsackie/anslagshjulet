@@ -74,6 +74,21 @@ describe('Var arbetar du?', () => {
     expect(row('F113').item.places.ort).toEqual([]);
     expect(ids('ort=skane')).toContain('F113');
   });
+  it('flera orter visar de lokala programmen för var och en av dem', () => {
+    const both = ids('ort=skane&ort=stockholm');
+    expect(both).toContain('F100');
+    expect(both).toContain('F147');
+    expect(both).toEqual(expect.arrayContaining(ids('ort=skane')));
+    expect(both).toEqual(expect.arrayContaining(ids('ort=stockholm')));
+    expect(ids('ort=skane&ort=uppsala')).not.toContain('F100');
+  });
+  it('flera områden visar program för något av dem', () => {
+    const [a, b] = ['cancer', 'barn-och-unga'];
+    const [onlyA, onlyB] = [ids(`amne=${a}`), ids(`amne=${b}`)];
+    expect(onlyA.length).toBeGreaterThan(0);
+    expect(onlyB.some((id) => !onlyA.includes(id))).toBe(true);
+    expect(new Set(ids(`amne=${a}&amne=${b}`))).toEqual(new Set([...onlyA, ...onlyB]));
+  });
   it('nästan alla lokala program har en ort, och varje ort har minst ett program', () => {
     const locals = rows.filter((r) => local.levels.includes(r.program.tags.geo_level));
     expect(locals.filter((r) => r.item.places.ort.length === 0).map((r) => r.program.id)).toEqual(['F113', 'F119']);

@@ -1,7 +1,7 @@
 ---
 import type { Option } from '../lib/listing.ts';
 
-/** En grupp kryssrutor eller radioknappar i filtret. pill = rundade knappar enligt DESIGN.md. */
+/** En grupp kryssrutor eller radioknappar i filtret. pill = rundade knappar enligt DESIGN.md. hideLegend = rubriken finns bara för skärmläsare. */
 interface Props {
   legend: string;
   name: string;
@@ -9,11 +9,12 @@ interface Props {
   type?: 'checkbox' | 'radio';
   pill?: boolean;
   required?: boolean;
+  hideLegend?: boolean;
 }
-const { legend, name, options, type = 'checkbox', pill = false, required = false } = Astro.props;
+const { legend, name, options, type = 'checkbox', pill = false, required = false, hideLegend = false } = Astro.props;
 ---
 <fieldset class:list={{ pills: pill }}>
-  <legend>{legend}</legend>
+  <legend class:list={{ 'visually-hidden': hideLegend }}>{legend}</legend>
   <div class="options">
     {options.map((o) => (
       <label><input type={type} name={name} value={o.value} checked={type === 'radio' && o.value === ''} required={required} /><span>{o.label}</span></label>

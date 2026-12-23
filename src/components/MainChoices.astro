@@ -4,11 +4,13 @@ import { topicGroups } from '../lib/listing.ts';
 import type { Vocabulary } from '../lib/vocabulary.ts';
 import Choices from './Choices.astro';
 import OrtChoice from './OrtChoice.astro';
+import Picker from './Picker.astro';
 
 /**
  * De fyra valen på startsidan och i årshjulet. Student saknas här men finns i filtret på listan.
  * single = ett val per fråga, som på prenumerationssidan där varje kombination har ett eget flöde.
  * Där finns inte heller "Var arbetar du?"; orterna har egna kalendrar längre ned på sidan.
+ * Annars går det att välja flera områden ("Jag forskar om …") och flera orter.
  */
 interface Props { vocabulary: Vocabulary; single?: boolean }
 const { vocabulary, single = false } = Astro.props;
@@ -21,16 +23,23 @@ const maybeAll = single ? [all] : [];
 <Choices legend="… och arbetar kliniskt som" name="yrke" options={[all, ...yrke]} type="radio" pill />
 <Choices legend="Visa anslag som är …" name="niva" options={[...maybeAll, ...niva]} type={many} pill />
 {!single && <OrtChoice vocabulary={vocabulary} />}
-<div class="row">
-  <div class="field">
-    <label for="amne">Jag forskar om …</label>
-    <select id="amne" name="amne">
-      <option value="">Alla områden</option>
-      {topicGroups(vocabulary).map((g) => <optgroup label={g.label}>{g.options.map((o) => <option value={o.value}>{o.label}</option>)}</optgroup>)}
-    </select>
+{single ? (
+  <div class="row">
+    <div class="field">
+      <label for="amne">Jag forskar om …</label>
+      <select id="amne" name="amne">
+        <option value="">Alla områden</option>
+        {topicGroups(vocabulary).map((g) => <optgroup label={g.label}>{g.options.map((o) => <option value={o.value}>{o.label}</option>)}</optgroup>)}
+      </select>
+    </div>
+    <slot />
   </div>
-  <slot />
-</div>
+) : (
+  <>
+    <Picker label="Jag forskar om …" name="amne" none="Alla områden" groups={topicGroups(vocabulary)} hint="Välj ett eller flera områden. Program som är öppna för alla ämnen visas alltid." />
+    <div class="row"><slot /></div>
+  </>
+)}
 
 <style>
   .row { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px; }

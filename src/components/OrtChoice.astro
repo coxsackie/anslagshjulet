@@ -2,10 +2,11 @@
 import { loadDataset } from '../lib/data.ts';
 import { ortOptions } from '../lib/listing.ts';
 import type { Vocabulary } from '../lib/vocabulary.ts';
+import Picker from './Picker.astro';
 
 /**
- * Valet "Var arbetar du?". Syns bara när lokala anslag är valda, eftersom det bara påverkar dem.
- * Nationella och internationella program visas alltid, vilken ort man än väljer.
+ * Valet "Var arbetar du?", med en eller flera orter. Syns bara när lokala anslag är valda, eftersom det bara påverkar dem.
+ * Nationella och internationella program visas alltid, vilka orter man än väljer.
  */
 interface Props { vocabulary: Vocabulary }
 const { vocabulary } = Astro.props;
@@ -13,12 +14,7 @@ const group = vocabulary.geo_groups.find((g) => g.places)!;
 const options = ortOptions(loadDataset());
 ---
 <div class="ort" data-ort={group.id} hidden>
-  <label for="ort">Var arbetar du?</label>
-  <select id="ort" name="ort" aria-describedby="ort-hint">
-    <option value="">Hela Sverige</option>
-    {options.map((o) => <option value={o.value}>{o.label}</option>)}
-  </select>
-  <p class="hint" id="ort-hint">Visar lokala och regionala anslag för den orten. Nationella och internationella anslag visas som vanligt.</p>
+  <Picker label="Var arbetar du?" name="ort" none="Hela Sverige" groups={[{ options }]} hint="Välj en eller flera orter. Då visas bara de lokala och regionala anslag som gäller där. Nationella och internationella anslag visas som vanligt." />
 </div>
 
 <script>
@@ -28,11 +24,11 @@ const options = ortOptions(loadDataset());
    */
   for (const box of document.querySelectorAll<HTMLElement>('[data-ort]')) {
     const form = box.closest('form')!;
-    const select = box.querySelector('select')!;
+    const boxes = [...box.querySelectorAll<HTMLInputElement>('[name="ort"]')];
     const sync = (event?: Event) => {
       const wanted = [...form.querySelectorAll<HTMLInputElement>('[name="niva"]')].some((el) => el.checked && el.value === box.dataset.ort);
-      if (!wanted && (event?.target as HTMLInputElement | null)?.name === 'niva') select.value = '';
-      box.hidden = !wanted && !select.value;
+      if (!wanted && (event?.target as HTMLInputElement | null)?.name === 'niva') for (const el of boxes) el.checked = false;
+      box.hidden = !wanted && !boxes.some((el) => el.checked);
     };
     // Fångas före sidans egen uppdatering, så att den ser det tömda valet.
     form.addEventListener('input', sync, { capture: true });
@@ -44,9 +40,5 @@ const options = ortOptions(loadDataset());
 </script>
 
 <style>
-  .ort { display: flex; flex-direction: column; gap: 8px; max-width: 420px; }
-  label { font-weight: 600; font-size: 0.9375rem; }
-  select { width: 100%; min-height: 48px; padding: 0 12px; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); color: var(--text); font: inherit; }
-  .hint { font-size: 0.875rem; color: var(--text-muted); }
   [hidden] { display: none !important; }
 </style>

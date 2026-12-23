@@ -13,18 +13,18 @@ amount_type: Landsspecifikt
 duration: 3 år
 notes: Inbjuden fullständig ansökan har separat deadline.
 dates:
-  opens_text: 12 mars 2026
-  closes_text: 5 maj 2026 (registrering/LOI enligt 2027-cykel)
-  basis: Ansökningscykel 2027
-  status: Senaste omgång passerad – nästa ej bekräftad
+  opens_text: 10 mars 2027
+  closes_text: 4 maj 2027 kl. 09.00
+  basis: Publicerad omgång 2027
+  status: Bekräftad kommande deadline
   opens_months:
     - 3
   opens_precision: month
   closes_months:
     - 5
   closes_precision: month
-  next_opening: null
-  next_deadline: null
+  next_opening: 2027-03-10
+  next_deadline: 2027-05-04
 tags:
   career:
     - Postdok
@@ -41,8 +41,50 @@ sources:
   - K217
   - K218
 source_status: Delvis kontrollerad
-last_checked: 2026-10-23
-checked_by: import
-next_check: 2027-02-01
-evidence: []
+last_checked: 2026-12-21
+checked_by: agent
+next_check: 2027-02-10
+evidence:
+  - field: dates.opens_text
+    old: 12 mars 2026
+    new: 10 mars 2027
+    date: 2026-12-21
+    by: agent
+    quote: The ProposalCentral application portal will OPEN on March 10, 2027
+    url: https://www.hfsp.org/funding/hfsp-funding/postdoctoral-fellowships
+  - field: dates.next_opening
+    old: null
+    new: 2027-03-10
+    date: 2026-12-21
+    by: agent
+    quote: The ProposalCentral application portal will OPEN on March 10, 2027
+    url: https://www.hfsp.org/funding/hfsp-funding/postdoctoral-fellowships
+  - field: dates.closes_text
+    old: 5 maj 2026 (registrering/LOI enligt 2027-cykel)
+    new: 4 maj 2027 kl. 09.00
+    date: 2026-12-21
+    by: agent
+    quote: Initiation of a Letter of Intent must be completed BEFORE May 4, 2027 at 9:00 am
+    url: https://www.hfsp.org/funding/hfsp-funding/postdoctoral-fellowships
+  - field: dates.next_deadline
+    old: null
+    new: 2027-05-04
+    date: 2026-12-21
+    by: agent
+    quote: Initiation of a Letter of Intent must be completed BEFORE May 4, 2027 at 9:00 am
+    url: https://www.hfsp.org/funding/hfsp-funding/postdoctoral-fellowships
+  - field: dates.status
+    old: Senaste omgång passerad – nästa ej bekräftad
+    new: Bekräftad kommande deadline
+    date: 2026-12-21
+    by: agent
+    quote: Initiation of a Letter of Intent must be completed BEFORE May 4, 2027 at 9:00 am
+    url: https://www.hfsp.org/funding/hfsp-funding/postdoctoral-fellowships
+  - field: dates.basis
+    old: Ansökningscykel 2027
+    new: Publicerad omgång 2027
+    date: 2026-12-21
+    by: agent
+    quote: Initiation of a Letter of Intent must be completed BEFORE May 4, 2027 at 9:00 am
+    url: https://www.hfsp.org/funding/hfsp-funding/postdoctoral-fellowships
 status_history: []

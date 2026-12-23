@@ -45,7 +45,7 @@ sources:
 source_status: Centrala villkor kontrollerade
 last_checked: 2026-10-23
 checked_by: import
-next_check: 2026-12-17
+next_check: 2026-12-28
 evidence:
   - field: tags.support_type
     old: Resa / vistelse
@@ -72,3 +72,4 @@ evidence:
     url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/karolinska-institutets-forskningsbidrag
     note: Godkänt av Fotis 2026-12-15. Nästa utlysningsår enligt källan.
 status_history: []
+attention: unclear

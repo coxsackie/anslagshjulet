@@ -8,8 +8,8 @@ subject: Medicin; naturvetenskap; teknik
 eligibility: Främst antagna doktorander och forskare högst 7 år efter disputation.
 career_level: Doktorand; disputerad högst 7 år
 geography: Enligt fond; Lundanknytning kan prioriteras
-amount: Ej verifierat i offentlig källa
-amount_type: Ej standardiserat
+amount: Upp till 300.000 SEK
+amount_type: Tak
 duration: Projekt/resa
 notes: Många delfonder har egna ändamål; inte alla kräver samma geografiska anknytning.
 dates:
@@ -42,8 +42,22 @@ sources:
   - K144
   - K145
 source_status: Primärkälla; vissa fält återstår
-last_checked: 2026-10-23
-checked_by: import
-next_check: 2027-04-23
-evidence: []
+last_checked: 2026-12-21
+checked_by: agent
+next_check: 2027-06-22
+evidence:
+  - field: amount
+    old: Ej verifierat i offentlig källa
+    new: Upp till 300.000 SEK
+    date: 2026-12-21
+    by: agent
+    quote: Upp till 300.000 SEK är ett rimligt belopp att söka beträffande våra forskningsanslag.
+    url: https://www.fysiografen.se/sv/stipendierochanslag/bestammelser-sallskapets-stipendier/
+  - field: amount_type
+    old: Ej standardiserat
+    new: Tak
+    date: 2026-12-21
+    by: agent
+    quote: Upp till 300.000 SEK är ett rimligt belopp att söka beträffande våra forskningsanslag.
+    url: https://www.fysiografen.se/sv/stipendierochanslag/bestammelser-sallskapets-stipendier/
 status_history: []

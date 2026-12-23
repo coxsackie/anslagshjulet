@@ -44,7 +44,7 @@ sources:
 source_status: Delvis kontrollerad
 last_checked: 2026-12-19
 checked_by: human
-next_check: 2027-09-15
+next_check: 2026-12-28
 evidence:
   - field: sources
     old:
@@ -127,3 +127,4 @@ evidence:
 status_history:
   - date: 2026-12-19
     note: "Omgång 2026: öppen 16 oktober–16 december. Besked i mars 2027."
+attention: unclear

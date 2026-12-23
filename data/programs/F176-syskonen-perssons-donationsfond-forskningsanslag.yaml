@@ -26,7 +26,7 @@ dates:
   next_opening: null
   next_deadline: null
 tags:
-  career: &a1
+  career:
     - Doktorand
     - Alla disputerade
     - Läkare
@@ -44,9 +44,9 @@ status: Aktiv
 sources:
   - K175
 source_status: Delvis kontrollerad
-last_checked: 2026-10-23
-checked_by: import
-next_check: 2027-05-19
+last_checked: 2026-12-21
+checked_by: agent
+next_check: 2027-05-18
 evidence:
   - field: tags.profession_requirement
     old: null
@@ -60,7 +60,10 @@ evidence:
     old:
       - Doktorand
       - Alla disputerade
-    new: *a1
+    new:
+      - Doktorand
+      - Alla disputerade
+      - Läkare
     date: 2026-12-15
     by: human
     quote: kan sökas av läkare verksamma vid Östersunds sjukhus

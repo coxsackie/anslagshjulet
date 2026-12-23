@@ -13,18 +13,18 @@ amount_type: Ej standardiserat
 duration: Ej verifierat i offentlig källa
 notes: Kontrollera vilket exakt datum ansökningssystemet stänger.
 dates:
-  opens_text: 15 januari
-  closes_text: Före 1 mars
-  basis: Årlig period enligt finansiären; kontrollera årets datum
-  status: Återkommande period – ej bekräftad för nästa omgång
+  opens_text: 1 januari 2027
+  closes_text: 1 mars 2027
+  basis: Publicerad omgång 2027
+  status: Bekräftad kommande deadline
   opens_months:
     - 1
   opens_precision: month
-  closes_months: &a1
-    - 2
+  closes_months:
+    - 3
   closes_precision: month
-  next_opening: null
-  next_deadline: null
+  next_opening: 2027-01-01
+  next_deadline: 2027-03-01
 tags:
   career:
     - Tidig forskare
@@ -40,17 +40,69 @@ status: Aktiv
 sources:
   - K082
 source_status: Primärkälla; vissa fält återstår
-last_checked: 2026-10-23
-checked_by: import
-next_check: 2026-12-10
+last_checked: 2026-12-21
+checked_by: agent
+next_check: 2027-02-01
 evidence:
   - field: dates.closes_months
     old:
       - 3
-    new: *a1
+    new:
+      - 2
     date: 2026-12-15
     by: human
     quote: Ansökan ska vara registrerad före den 1 mars.
     url: https://www.kronprinsessanlovisa.se/om-lovisa/
     note: Godkänt av Fotis 2026-12-15. Före 1 mars betyder att sista dagen är i februari.
+  - field: dates.opens_text
+    old: 15 januari
+    new: 1 januari 2027
+    date: 2026-12-21
+    by: agent
+    quote: Ansökningsperioden är 1 januari–1 mars 2027.
+    url: https://www.kronprinsessanlovisa.se/om-lovisa/
+  - field: dates.next_opening
+    old: null
+    new: 2027-01-01
+    date: 2026-12-21
+    by: agent
+    quote: Ansökningsperioden är 1 januari–1 mars 2027.
+    url: https://www.kronprinsessanlovisa.se/om-lovisa/
+  - field: dates.closes_text
+    old: Före 1 mars
+    new: 1 mars 2027
+    date: 2026-12-21
+    by: agent
+    quote: Ansökningsperioden är 1 januari–1 mars 2027.
+    url: https://www.kronprinsessanlovisa.se/om-lovisa/
+  - field: dates.closes_months
+    old:
+      - 2
+    new:
+      - 3
+    date: 2026-12-21
+    by: agent
+    quote: Ansökningsperioden är 1 januari–1 mars 2027.
+    url: https://www.kronprinsessanlovisa.se/om-lovisa/
+  - field: dates.next_deadline
+    old: null
+    new: 2027-03-01
+    date: 2026-12-21
+    by: agent
+    quote: Ansökningsperioden är 1 januari–1 mars 2027.
+    url: https://www.kronprinsessanlovisa.se/om-lovisa/
+  - field: dates.status
+    old: Återkommande period – ej bekräftad för nästa omgång
+    new: Bekräftad kommande deadline
+    date: 2026-12-21
+    by: agent
+    quote: Ansökningsperioden är 1 januari–1 mars 2027.
+    url: https://www.kronprinsessanlovisa.se/om-lovisa/
+  - field: dates.basis
+    old: Årlig period enligt finansiären; kontrollera årets datum
+    new: Publicerad omgång 2027
+    date: 2026-12-21
+    by: agent
+    quote: Ansökningsperioden är 1 januari–1 mars 2027.
+    url: https://www.kronprinsessanlovisa.se/om-lovisa/
 status_history: []

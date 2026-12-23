@@ -29,7 +29,7 @@ tags:
   career:
     - Tidig forskare
     - Alla disputerade
-  topics: &a1
+  topics:
     - Klinisk forskning och behandlingsstudier
     - Öppet ämne inom medicin och hälsa
   support_type: Projekt / drift
@@ -44,14 +44,16 @@ status: Aktiv
 sources:
   - K238
 source_status: Delvis kontrollerad
-last_checked: 2026-10-23
-checked_by: import
-next_check: 2026-12-17
+last_checked: 2026-12-21
+checked_by: agent
+next_check: 2027-03-04
 evidence:
   - field: tags.topics
     old:
       - Klinisk forskning och behandlingsstudier
-    new: *a1
+    new:
+      - Klinisk forskning och behandlingsstudier
+      - Öppet ämne inom medicin och hälsa
     date: 2026-12-15
     by: human
     quote: ALF-projektmedel för yngre forskare kan sökas av disputerade forskare som ännu inte är docenter

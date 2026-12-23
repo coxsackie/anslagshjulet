@@ -146,7 +146,7 @@ describe('RSS', () => {
   it('nytt program märks som nytt', () => {
     const { [base.id]: _, ...programs } = baseline.programs;
     const copy = structuredClone(data);
-    copy.programs[0].data.evidence = [{ field: 'amount', old: null, new: 'A & B <c>', date: '2026-12-20', by: 'human', note: 'x' }];
+    copy.programs[0].data.evidence = [{ field: 'amount', old: null, new: 'A & B <c>', date: '2099-01-01', by: 'human', note: 'x' }];
     const [first] = changesOf(copy, v, { ...baseline, programs });
     expect(first.title).toMatch(/^Nytt program: /);
     expect(first.lines).toEqual(['Belopp: A & B <c>']);

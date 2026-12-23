@@ -8,8 +8,8 @@ subject: Barn/unga med funktionsnedsättning
 eligibility: Medicinsk, social och pedagogisk forskning inom ändamålet.
 career_level: Doktorand via handledare; disputerad
 geography: Sverige
-amount: Omkring högst 350 000 SEK/år
-amount_type: Riktvärde
+amount: maximalt drygt 400 000 kronor
+amount_type: Tak
 duration: 1 år; förnyelse upp till totalt 3 år
 notes: Behörighet för doktorand kräver handledarupplägg.
 dates:
@@ -42,8 +42,22 @@ sources:
   - K083
   - K084
 source_status: Delvis kontrollerad
-last_checked: 2026-10-23
-checked_by: import
-next_check: 2026-12-10
-evidence: []
+last_checked: 2026-12-21
+checked_by: agent
+next_check: 2027-03-04
+evidence:
+  - field: amount
+    old: Omkring högst 350 000 SEK/år
+    new: maximalt drygt 400 000 kronor
+    date: 2026-12-21
+    by: agent
+    quote: Bidrag ges i regel till femton till tjugo projekt med maximalt drygt 400 000 kronor.
+    url: https://sunnerdahls-handikappfond.se/forskning/
+  - field: amount_type
+    old: Riktvärde
+    new: Tak
+    date: 2026-12-21
+    by: agent
+    quote: Bidrag ges i regel till femton till tjugo projekt med maximalt drygt 400 000 kronor.
+    url: https://sunnerdahls-handikappfond.se/forskning/
 status_history: []

@@ -34,7 +34,7 @@ tags:
   funder_type: Nordisk
   geo_level: Norden
   profession_requirement: null
-  institutions: &a1 []
+  institutions: []
   regions: []
 status: Aktiv
 sources:
@@ -42,7 +42,7 @@ sources:
 source_status: Identifierad; detaljvillkor behöver kontrolleras
 last_checked: 2026-10-23
 checked_by: import
-next_check: 2026-12-17
+next_check: 2027-03-04
 evidence:
   - field: dates.opens_kind
     old: null
@@ -55,7 +55,7 @@ evidence:
   - field: tags.institutions
     old:
       - uppsala-universitet
-    new: *a1
+    new: []
     date: 2026-12-15
     by: human
     quote: Olav Thons stiftelse (nordiska projekt i medicin)

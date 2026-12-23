@@ -42,7 +42,7 @@ sources:
 source_status: Delvis kontrollerad
 last_checked: 2026-10-23
 checked_by: import
-next_check: 2026-12-17
+next_check: 2026-12-28
 evidence:
   - field: tags.profession_requirement
     old: unclear
@@ -53,3 +53,4 @@ evidence:
     url: https://swenurse.se/fonder-och-stipendier/doktorandstipendium
     note: Godkänt av Fotis 2026-12-15. Yrkeskravet kontrollerat mot källan.
 status_history: []
+attention: unclear

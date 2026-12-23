@@ -40,8 +40,8 @@ status: Aktiv
 sources:
   - K298
 source_status: Identifierad; detaljvillkor behöver kontrolleras
-last_checked: 2026-12-10
-checked_by: import
-next_check: 2027-05-19
+last_checked: 2026-12-21
+checked_by: agent
+next_check: 2027-05-18
 evidence: []
 status_history: []

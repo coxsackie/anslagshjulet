@@ -8,8 +8,8 @@ subject: Medicin; naturvetenskap; teknik med strategisk relevans
 eligibility: Framstående unga forskningsledare; karriärfönster enligt aktuell omgång.
 career_level: Tidig självständig forskare
 geography: Sverige
-amount: Ej verifierat i offentlig källa
-amount_type: Ej standardiserat
+amount: SEK 15 million each (incl. overhead)
+amount_type: Tak
 duration: 5 år
 notes: Inte årlig utlysning. 240 MSEK är total programbudget, inte individuellt anslag.
 dates:
@@ -43,9 +43,9 @@ status: Aktiv
 sources:
   - K018
 source_status: Delvis kontrollerad
-last_checked: 2026-10-23
-checked_by: import
-next_check: 2026-12-17
+last_checked: 2026-12-21
+checked_by: agent
+next_check: 2027-03-04
 evidence:
   - field: dates.recurrence
     old: null
@@ -55,4 +55,18 @@ evidence:
     quote: The present Call concerns the 9th generation of Future Research Leaders since the program started in the year 2000
     url: https://strategiska.se/forskning/pagaende-forskning/framtidens-forskningsledare-9/
     note: Godkänt av Fotis 2026-12-15. Ingen etablerad årlig utlysning; inga framtida händelser ska beräknas.
+  - field: amount
+    old: Ej verifierat i offentlig källa
+    new: SEK 15 million each (incl. overhead)
+    date: 2026-12-21
+    by: agent
+    quote: up to 16 grants, SEK 15 million each (incl. overhead), covering a period of five years
+    url: https://strategiska.se/forskning/pagaende-forskning/framtidens-forskningsledare-9/
+  - field: amount_type
+    old: Ej standardiserat
+    new: Tak
+    date: 2026-12-21
+    by: agent
+    quote: up to 16 grants, SEK 15 million each (incl. overhead), covering a period of five years
+    url: https://strategiska.se/forskning/pagaende-forskning/framtidens-forskningsledare-9/
 status_history: []

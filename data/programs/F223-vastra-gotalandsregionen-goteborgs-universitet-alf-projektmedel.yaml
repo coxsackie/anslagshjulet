@@ -8,8 +8,8 @@ subject: Klinisk forskning
 eligibility: Huvudutlysning vart tredje år; 2026 kompletterande omgång för vissa nytillkomna/tidigare avslagna sökande.
 career_level: Docent; professor; senior
 geography: VGR / Sahlgrenska; vissa Hallandsanknytningar
-amount: Ej verifierat i offentlig källa
-amount_type: Ej standardiserat
+amount: högsta belopp för tilldelning är 2 000 000 kronor och lägsta belopp är 400 000 kronor
+amount_type: Tak
 duration: 2027 i kompletterande omgång
 notes: Krav på minst 50 % anställning och kliniskt anknuten medsökande kan gälla.
 dates:
@@ -28,7 +28,7 @@ dates:
 tags:
   career:
     - Senior
-  topics: &a1
+  topics:
     - Klinisk forskning och behandlingsstudier
     - Öppet ämne inom medicin och hälsa
   support_type: Projekt / drift
@@ -44,17 +44,33 @@ sources:
   - K239
   - K238
 source_status: Delvis kontrollerad
-last_checked: 2026-10-23
-checked_by: import
-next_check: 2026-12-17
+last_checked: 2026-12-21
+checked_by: agent
+next_check: 2027-03-04
 evidence:
   - field: tags.topics
     old:
       - Klinisk forskning och behandlingsstudier
-    new: *a1
+    new:
+      - Klinisk forskning och behandlingsstudier
+      - Öppet ämne inom medicin och hälsa
     date: 2026-12-15
     by: human
     quote: ALF-projektmedel utlyses vart tredje år med mindre uppföljande utlysningar för nytillkomna sökande årligen.
     url: https://www.vgregion.se/halsa-och-vard/vardgivarwebben/utveckling-och-forskning/fouui/nyhetshallare/kommande-utlysningar-av-alf-medel-varen-2026/
     note: "Godkänt av Fotis 2026-12-15. Ämnestagg tillagd: källan begränsar inte ämnet inom medicin."
+  - field: amount
+    old: Ej verifierat i offentlig källa
+    new: högsta belopp för tilldelning är 2 000 000 kronor och lägsta belopp är 400 000 kronor
+    date: 2026-12-21
+    by: agent
+    quote: högsta belopp för tilldelning är 2 000 000 kronor och lägsta belopp är 400 000 kronor
+    url: https://mellanarkiv-offentlig.vgregion.se/alfresco/s/archive/stream/public/v1/source/available/sofia/su4965-346466157-3330/surrogate
+  - field: amount_type
+    old: Ej standardiserat
+    new: Tak
+    date: 2026-12-21
+    by: agent
+    quote: högsta belopp för tilldelning är 2 000 000 kronor och lägsta belopp är 400 000 kronor
+    url: https://mellanarkiv-offentlig.vgregion.se/alfresco/s/archive/stream/public/v1/source/available/sofia/su4965-346466157-3330/surrogate
 status_history: []

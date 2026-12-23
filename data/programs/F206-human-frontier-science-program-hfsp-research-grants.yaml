@@ -8,21 +8,22 @@ subject: Tvärvetenskaplig grundforskning om levande system
 eligibility: Självständiga forskningsledare i internationellt, tvärdisciplinärt team.
 career_level: Tidig självständig; etablerad; konsortium
 geography: Internationellt
-amount: Beror på teamets storlek; se aktuell riktlinje
-amount_type: Ej standardiserat
+amount: 2-member teams will receive 300,000 USD, 3-member teams 400,000 USD and 4-member teams 500,000 USD annually, if all members have their labs in different countries
+amount_type: Publicerat belopp
 duration: Vanligen 3 år
 notes: Inte generell klinisk behandlingsforskning.
 dates:
   opens_text: Årlig omgång; se call
-  closes_text: LOI först; fullständig ansökan efter inbjudan
-  basis: Återkommande program; exakta datum ej verifierade
-  status: Okänd / per utlysning
+  closes_text: 16 mars 2027 kl. 09.00
+  basis: Publicerad omgång 2027
+  status: Bekräftad kommande deadline
   opens_months: []
   opens_precision: null
-  closes_months: []
-  closes_precision: null
+  closes_months:
+    - 3
+  closes_precision: month
   next_opening: null
-  next_deadline: null
+  next_deadline: 2027-03-16
 tags:
   career:
     - Tidig forskare
@@ -43,6 +44,64 @@ sources:
 source_status: Delvis kontrollerad
 last_checked: 2026-10-23
 checked_by: import
-next_check: 2027-04-23
-evidence: []
+next_check: 2026-12-28
+evidence:
+  - field: dates.closes_text
+    old: LOI först; fullständig ansökan efter inbjudan
+    new: 16 mars 2027 kl. 09.00
+    date: 2026-12-21
+    by: agent
+    quote: Initiate a Letter of Intent, 16 March, 2027, 9:00 AM (Eastern US Time)
+    url: https://www.hfsp.org/funding/hfsp-funding/research-grants
+  - field: dates.closes_months
+    old: []
+    new:
+      - 3
+    date: 2026-12-21
+    by: agent
+    quote: Initiate a Letter of Intent, 16 March, 2027, 9:00 AM (Eastern US Time)
+    url: https://www.hfsp.org/funding/hfsp-funding/research-grants
+  - field: dates.closes_precision
+    old: null
+    new: month
+    date: 2026-12-21
+    by: agent
+    quote: Initiate a Letter of Intent, 16 March, 2027, 9:00 AM (Eastern US Time)
+    url: https://www.hfsp.org/funding/hfsp-funding/research-grants
+  - field: dates.next_deadline
+    old: null
+    new: 2027-03-16
+    date: 2026-12-21
+    by: agent
+    quote: Initiate a Letter of Intent, 16 March, 2027, 9:00 AM (Eastern US Time)
+    url: https://www.hfsp.org/funding/hfsp-funding/research-grants
+  - field: dates.status
+    old: Okänd / per utlysning
+    new: Bekräftad kommande deadline
+    date: 2026-12-21
+    by: agent
+    quote: Initiate a Letter of Intent, 16 March, 2027, 9:00 AM (Eastern US Time)
+    url: https://www.hfsp.org/funding/hfsp-funding/research-grants
+  - field: dates.basis
+    old: Återkommande program; exakta datum ej verifierade
+    new: Publicerad omgång 2027
+    date: 2026-12-21
+    by: agent
+    quote: Initiate a Letter of Intent, 16 March, 2027, 9:00 AM (Eastern US Time)
+    url: https://www.hfsp.org/funding/hfsp-funding/research-grants
+  - field: amount
+    old: Beror på teamets storlek; se aktuell riktlinje
+    new: 2-member teams will receive 300,000 USD, 3-member teams 400,000 USD and 4-member teams 500,000 USD annually, if all members have their labs in different countries
+    date: 2026-12-21
+    by: agent
+    quote: 2-member teams will receive 300,000 USD, 3-member teams 400,000 USD and 4-member teams 500,000 USD annually, if all members have their labs in different countries
+    url: https://www.hfsp.org/sites/default/files/Sciences/Grants/LI%20Guidelines.pdf
+  - field: amount_type
+    old: Ej standardiserat
+    new: Publicerat belopp
+    date: 2026-12-21
+    by: agent
+    quote: 2-member teams will receive 300,000 USD, 3-member teams 400,000 USD and 4-member teams 500,000 USD annually, if all members have their labs in different countries
+    url: https://www.hfsp.org/sites/default/files/Sciences/Grants/LI%20Guidelines.pdf
 status_history: []
+attention: unclear

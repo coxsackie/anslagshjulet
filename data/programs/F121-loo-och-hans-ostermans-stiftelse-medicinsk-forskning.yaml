@@ -13,18 +13,18 @@ amount_type: Publicerat normalintervall
 duration: Enligt beslut
 notes: Öppen även utanför KI; högst tre tilldelningar.
 dates:
-  opens_text: 7 april
-  closes_text: 21 april
-  basis: Datum gäller 2026; nästa omgång måste bekräftas
-  status: Återkommande period – ej bekräftad för nästa omgång
+  opens_text: 6 april 2027
+  closes_text: 20 april 2027
+  basis: Publicerad omgång 2027
+  status: Bekräftad kommande deadline
   opens_months:
     - 4
   opens_precision: month
   closes_months:
     - 4
   closes_precision: month
-  next_opening: null
-  next_deadline: null
+  next_opening: 2027-04-06
+  next_deadline: 2027-04-20
 tags:
   career:
     - Tidig forskare
@@ -40,8 +40,50 @@ status: Aktiv
 sources:
   - K127
 source_status: Centrala villkor kontrollerade
-last_checked: 2026-10-23
-checked_by: import
-next_check: 2026-12-17
-evidence: []
+last_checked: 2026-12-21
+checked_by: agent
+next_check: 2027-03-09
+evidence:
+  - field: dates.opens_text
+    old: 7 april
+    new: 6 april 2027
+    date: 2026-12-21
+    by: agent
+    quote: 6 – 20 april 2027. Ansökan öppnar klockan 10.00 den 6 april
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/loo-och-hans-ostermans-stiftelse-for-medicinsk-forskning
+  - field: dates.next_opening
+    old: null
+    new: 2027-04-06
+    date: 2026-12-21
+    by: agent
+    quote: 6 – 20 april 2027. Ansökan öppnar klockan 10.00 den 6 april
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/loo-och-hans-ostermans-stiftelse-for-medicinsk-forskning
+  - field: dates.closes_text
+    old: 21 april
+    new: 20 april 2027
+    date: 2026-12-21
+    by: agent
+    quote: Formuläret finns tillgänglig i KI Prisma under ansökningsperioden, 6 – 20 april 2027.
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/loo-och-hans-ostermans-stiftelse-for-medicinsk-forskning
+  - field: dates.next_deadline
+    old: null
+    new: 2027-04-20
+    date: 2026-12-21
+    by: agent
+    quote: Formuläret finns tillgänglig i KI Prisma under ansökningsperioden, 6 – 20 april 2027.
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/loo-och-hans-ostermans-stiftelse-for-medicinsk-forskning
+  - field: dates.status
+    old: Återkommande period – ej bekräftad för nästa omgång
+    new: Bekräftad kommande deadline
+    date: 2026-12-21
+    by: agent
+    quote: Formuläret finns tillgänglig i KI Prisma under ansökningsperioden, 6 – 20 april 2027.
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/loo-och-hans-ostermans-stiftelse-for-medicinsk-forskning
+  - field: dates.basis
+    old: Datum gäller 2026; nästa omgång måste bekräftas
+    new: Publicerad omgång 2027
+    date: 2026-12-21
+    by: agent
+    quote: Formuläret finns tillgänglig i KI Prisma under ansökningsperioden, 6 – 20 april 2027.
+    url: https://medarbetare.ki.se/forskarstod/forskningsfinansiering/ki-forskningsbidrag-och-priser/loo-och-hans-ostermans-stiftelse-for-medicinsk-forskning
 status_history: []

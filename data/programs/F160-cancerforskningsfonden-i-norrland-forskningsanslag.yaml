@@ -46,7 +46,7 @@ sources:
 source_status: Delvis kontrollerad
 last_checked: 2026-10-23
 checked_by: import
-next_check: 2027-05-19
+next_check: 2027-05-18
 evidence:
   - field: tags.geo_level
     old: Nationell

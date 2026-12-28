@@ -41,8 +41,8 @@ sources:
   - K215
   - K216
 source_status: Centrala villkor kontrollerade
-last_checked: 2026-10-23
-checked_by: import
-next_check: 2026-12-25
+last_checked: 2026-12-28
+checked_by: agent
+next_check: 2027-06-29
 evidence: []
 status_history: []

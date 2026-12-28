@@ -8,7 +8,7 @@ const { contact_email: email, url } = loadSite();
 const data = loadDataset();
 const funders = new Map(data.funders.map((f) => [f.id, f.name]));
 // Bara namnen behövs, för att fylla i ämnesraden när man kommer från "Rapportera fel" på en programsida.
-const programs = Object.fromEntries(data.programs.map(({ data: p }) => [p.id, { name: `${funders.get(p.funder)}: ${p.name} (${p.id})`, slug: p.slug }]));
+const programs = Object.fromEntries(data.programs.map(({ data: p }) => [p.id, { name: `${funders.get(p.funder)}: ${p.name}`, slug: p.slug }]));
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 /** Ämnesrad och början på mejlet. Besökaren ser och kan ändra allt innan något skickas. */
 const mailto = (subject: string, body: string) => `mailto:${email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;

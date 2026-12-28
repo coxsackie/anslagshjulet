@@ -456,9 +456,10 @@
   link_checked: 2026-12-16
 - id: K080
   title: Stiftelsen Samariten – Forskning – Medarbetare – Uppsala universitet
-  url: https://www.uu.se/medarbetare/ingang/forskning/utlysningar/stiftelsen-samariten
+  url: https://www.stiftelsensamariten.se/
   last_checked: 2026-10-23
-  link_status: Ej kontrollerad
+  link_status: OK
+  link_checked: 2026-12-28
 - id: K081
   title: Forskningsstipendium | Stiftelsen Solstickan
   url: https://www.stiftelsensolstickan.se/forskarstipendium
@@ -581,9 +582,10 @@
   link_checked: 2026-12-16
 - id: K101
   title: Utlysning av medel - CAN
-  url: https://www.can.se/om-can/administration-av-utlysningar/svenska-spels-forskningsrad/utlysning-av-medel/
+  url: https://can.se/om-can/administration-av-utlysningar/svenska-spels-oberoende-forskningsrad
   last_checked: 2026-10-23
-  link_status: Ej kontrollerad
+  link_status: OK
+  link_checked: 2026-12-28
 - id: K102
   title: SLS projekt - Svenska Läkaresällskapet
   url: https://www.sls.se/vetenskap/sok-anslag/sls-projekt
@@ -945,9 +947,10 @@
   link_checked: 2026-12-16
 - id: K164
   title: Påminnelse om utlysning av forskningsmedel till regionala samarbetsprojekt 2027 - Vårdgivarwebben Västra Götalandsregionen
-  url: https://www.vgregion.se/halsa-och-vard/vardgivarwebben/utveckling--uppfoljning/fou/nyhetshallare/pamminnelse-om-utlysning-av-forskningsmedel-till-regionala-samarbetsprojekt-2027/
+  url: https://www.researchweb.org/vgregion
   last_checked: 2026-10-23
-  link_status: Ej kontrollerad
+  link_status: OK
+  link_checked: 2026-12-28
 - id: K165
   title: Ekonomiska stöd från FoU primär och nära vård Göteborg och Södra Bohuslän - fou primar nara vard
   url: https://hh.vgregion.se/f/regionhalsan/FoU-primar-nara-vard/Finansiering-for-forskning/forskningsmedel/
@@ -1800,3 +1803,15 @@
   last_checked: 2026-12-19
   link_status: OK
   link_checked: 2026-12-19
+- id: K309
+  title: Forskningsanslag - Lena Wäpplings stiftelse
+  url: https://www.lenawfoundation.com/sv/applyforagrant
+  last_checked: 2026-12-28
+  link_status: OK
+  link_checked: 2026-12-28
+- id: K310
+  title: Konsolidering inom precisionsmedicin - Vetenskapsrådet (VR)
+  url: https://www.vr.se/english/applying-for-funding/calls/2025-11-27-consolidator-grant-within-precision-medicine.html
+  last_checked: 2026-12-28
+  link_status: OK
+  link_checked: 2026-12-28

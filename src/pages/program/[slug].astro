@@ -102,7 +102,7 @@ const structured = {
       <article>
         <header>
           <h1>{p.name}</h1>
-          <p class="funder"><a href={`${base}/finansiar/${p.funder}`}>{funder}</a> <span>· {p.id}</span></p>
+          <p class="funder"><a href={`${base}/finansiar/${p.funder}`}>{funder}</a></p>
           <ul class="tags" role="list">
             {career.map((t) => <li class="dark">{careerLabel(t, vocabulary)}</li>)}
             {badges.map((t) => <li class="check">{t}</li>)}

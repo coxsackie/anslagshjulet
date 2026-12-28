@@ -25,7 +25,7 @@ dates:
   next_opening: null
   next_deadline: null
 tags:
-  career: &a2
+  career:
     - Alla disputerade
     - Läkare
   topics:
@@ -42,9 +42,9 @@ status: Aktiv
 sources:
   - K170
 source_status: Delvis kontrollerad
-last_checked: 2026-10-23
-checked_by: import
-next_check: 2027-06-18
+last_checked: 2026-12-28
+checked_by: agent
+next_check: 2027-06-17
 evidence:
   - field: tags.profession_requirement
     old: null
@@ -58,7 +58,7 @@ evidence:
     old:
       - Doktorand
       - Alla disputerade
-    new: &a1
+    new:
       - Doktorand
       - Alla disputerade
       - Läkare
@@ -68,8 +68,13 @@ evidence:
     url: https://www.regionvasterbotten.se/utbildningstjanster/st-lakare
     note: "Godkänt av Fotis 2026-12-15. Karriärtaggen Läkare tillagd: källan kräver läkare."
   - field: tags.career
-    old: *a1
-    new: *a2
+    old:
+      - Doktorand
+      - Alla disputerade
+      - Läkare
+    new:
+      - Alla disputerade
+      - Läkare
     date: 2026-12-15
     by: human
     quote: Universitets-ST är en anställning för läkare och forskare som är disputerade

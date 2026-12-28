@@ -13,18 +13,18 @@ amount_type: Ej standardiserat
 duration: Doktorander/disputerade kan söka 2 år
 notes: null
 dates:
-  opens_text: 21 augusti
-  closes_text: 2 oktober 2026
-  basis: Finansiering från 2027
-  status: Senaste omgång passerad – nästa ej bekräftad
+  opens_text: 21 december 2026
+  closes_text: 31 januari 2027
+  basis: Publicerad omgång 2027
+  status: Bekräftad kommande deadline
   opens_months:
-    - 8
+    - 12
   opens_precision: month
   closes_months:
-    - 10
+    - 1
   closes_precision: month
-  next_opening: null
-  next_deadline: null
+  next_opening: 2026-12-21
+  next_deadline: 2027-01-31
 tags:
   career:
     - Doktorand
@@ -43,8 +43,69 @@ status: Aktiv
 sources:
   - K185
 source_status: Delvis kontrollerad
-last_checked: 2026-12-21
+last_checked: 2026-12-28
 checked_by: agent
-next_check: 2027-04-17
-evidence: []
+next_check: 2027-06-29
+evidence:
+  - field: dates.opens_text
+    old: 21 augusti
+    new: 21 december 2026
+    date: 2026-12-28
+    by: agent
+    quote: Ansökan är öppen mellan den 21 december 2026 och den 31 januari 2027.
+    url: https://samverkan.regionsormland.se/utbildning-och-forskning/fou-verksamhet/soka-forskningsmedel-fran-region-sormland/?share=on
+  - field: dates.opens_months
+    old:
+      - 8
+    new:
+      - 12
+    date: 2026-12-28
+    by: agent
+    quote: Ansökan är öppen mellan den 21 december 2026 och den 31 januari 2027.
+    url: https://samverkan.regionsormland.se/utbildning-och-forskning/fou-verksamhet/soka-forskningsmedel-fran-region-sormland/?share=on
+  - field: dates.next_opening
+    old: null
+    new: 2026-12-21
+    date: 2026-12-28
+    by: agent
+    quote: Ansökan är öppen mellan den 21 december 2026 och den 31 januari 2027.
+    url: https://samverkan.regionsormland.se/utbildning-och-forskning/fou-verksamhet/soka-forskningsmedel-fran-region-sormland/?share=on
+  - field: dates.closes_text
+    old: 2 oktober 2026
+    new: 31 januari 2027
+    date: 2026-12-28
+    by: agent
+    quote: Ansökan är öppen mellan den 21 december 2026 och den 31 januari 2027.
+    url: https://samverkan.regionsormland.se/utbildning-och-forskning/fou-verksamhet/soka-forskningsmedel-fran-region-sormland/?share=on
+  - field: dates.closes_months
+    old:
+      - 10
+    new:
+      - 1
+    date: 2026-12-28
+    by: agent
+    quote: Ansökan är öppen mellan den 21 december 2026 och den 31 januari 2027.
+    url: https://samverkan.regionsormland.se/utbildning-och-forskning/fou-verksamhet/soka-forskningsmedel-fran-region-sormland/?share=on
+  - field: dates.next_deadline
+    old: null
+    new: 2027-01-31
+    date: 2026-12-28
+    by: agent
+    quote: Ansökan är öppen mellan den 21 december 2026 och den 31 januari 2027.
+    url: https://samverkan.regionsormland.se/utbildning-och-forskning/fou-verksamhet/soka-forskningsmedel-fran-region-sormland/?share=on
+  - field: dates.status
+    old: Senaste omgång passerad – nästa ej bekräftad
+    new: Bekräftad kommande deadline
+    date: 2026-12-28
+    by: agent
+    quote: Ansökan är öppen mellan den 21 december 2026 och den 31 januari 2027.
+    url: https://samverkan.regionsormland.se/utbildning-och-forskning/fou-verksamhet/soka-forskningsmedel-fran-region-sormland/?share=on
+  - field: dates.basis
+    old: Finansiering från 2027
+    new: Publicerad omgång 2027
+    date: 2026-12-28
+    by: agent
+    quote: Ansökan är öppen mellan den 21 december 2026 och den 31 januari 2027.
+    url: https://samverkan.regionsormland.se/utbildning-och-forskning/fou-verksamhet/soka-forskningsmedel-fran-region-sormland/?share=on
 status_history: []
+attention: differs

@@ -39,11 +39,22 @@ tags:
   regions: []
 status: Aktiv
 sources:
+  - K309
   - K298
 source_status: Identifierad; detaljvillkor behöver kontrolleras
 last_checked: 2026-12-10
 checked_by: import
-next_check: 2026-12-28
-evidence: []
+next_check: 2027-01-04
+evidence:
+  - field: sources
+    old:
+      - K298
+    new:
+      - K309
+      - K298
+    date: 2026-12-28
+    by: human
+    url: https://www.lenawfoundation.com/sv/applyforagrant
+    note: Godkänt av Fotis 2026-12-28 i beslutssessionen.
 status_history: []
 attention: unclear

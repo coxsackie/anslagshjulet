@@ -40,8 +40,8 @@ sources:
   - K282
   - K283
 source_status: Centrala villkor kontrollerade
-last_checked: 2026-12-10
-checked_by: import
-next_check: 2027-12-10
+last_checked: 2026-12-28
+checked_by: agent
+next_check: 2027-12-28
 evidence: []
 status_history: []

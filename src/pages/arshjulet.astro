@@ -1,5 +1,6 @@
 ---
 import MainChoices from '../components/MainChoices.astro';
+import SearchBox from '../components/SearchBox.astro';
 import Base from '../layouts/Base.astro';
 import { loadDataset } from '../lib/data.ts';
 import { MONTHS } from '../lib/dates.ts';
@@ -21,7 +22,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const [year, month] = today.split('-').map(Number);
 const months = MONTHS.map((_, i) => ({ name: MONTHS[(month - 1 + i) % 12], year: year + Math.floor((month - 1 + i) / 12) }));
 const percent = (position: number) => `${((position / 12) * 100).toFixed(2)}%`;
-const items = JSON.stringify(all.map(({ item }) => ({ ...item, text: '', drawn: drawn.has(item.id) }))).replace(/</g, '\\u003c');
+const items = JSON.stringify(all.map(({ item }) => ({ ...item, drawn: drawn.has(item.id) }))).replace(/</g, '\\u003c');
 ---
 <Base title="Årshjulet – Anslagshjulet" description="När forskningsanslag inom medicin och hälsa öppnar och stänger under de kommande tolv månaderna.">
   <section class="wrap intro">
@@ -32,6 +33,7 @@ const items = JSON.stringify(all.map(({ item }) => ({ ...item, text: '', drawn: 
   <form class="wrap" id="choices" autocomplete="off">
     <noscript><p>Valen kräver JavaScript. Alla program visas nedan.</p></noscript>
     <MainChoices vocabulary={vocabulary} />
+    <SearchBox id="q" list="#list" />
     <div class="bar">
       <p id="count" aria-live="polite"><strong>{rows.length}</strong> program med känd period</p>
       <button type="reset" hidden>Rensa val</button>
@@ -48,7 +50,7 @@ const items = JSON.stringify(all.map(({ item }) => ({ ...item, text: '', drawn: 
     <div class="months" aria-hidden="true">
       <div>{months.map((m, i) => <span>{m.name.slice(0, 3)}{(i === 0 || m.name === MONTHS[0]) && <b>{m.year}</b>}</span>)}</div>
     </div>
-    <ol id="list" role="list">
+    <ol id="list" role="list" tabindex="-1" aria-label="Program">
       {rows.map(({ program: p, funder, schedule, bars }) => (
         <li id={p.id}>
           <div class="what">

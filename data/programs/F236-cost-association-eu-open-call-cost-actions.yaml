@@ -44,8 +44,8 @@ sources:
   - K288
   - K289
 source_status: Centrala villkor kontrollerade
-last_checked: 2026-12-10
-checked_by: import
-next_check: 2027-03-18
+last_checked: 2026-12-28
+checked_by: agent
+next_check: 2027-03-17
 evidence: []
 status_history: []

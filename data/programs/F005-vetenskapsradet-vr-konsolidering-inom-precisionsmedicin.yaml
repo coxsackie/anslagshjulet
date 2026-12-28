@@ -38,11 +38,22 @@ tags:
   regions: []
 status: Aktiv
 sources:
+  - K310
   - K004
 source_status: Delvis kontrollerad
 last_checked: 2026-10-23
 checked_by: import
-next_check: 2026-12-28
-evidence: []
+next_check: 2027-01-04
+evidence:
+  - field: sources
+    old:
+      - K004
+    new:
+      - K310
+      - K004
+    date: 2026-12-28
+    by: human
+    url: https://www.vr.se/english/applying-for-funding/calls/2025-11-27-consolidator-grant-within-precision-medicine.html
+    note: Godkänt av Fotis 2026-12-28 i beslutssessionen.
 status_history: []
 attention: unclear
